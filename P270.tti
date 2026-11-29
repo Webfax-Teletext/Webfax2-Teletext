@@ -1,47 +1,28 @@
-PN,27001
-SC,0001
+PN,27000
+SC,0000
 CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F270A1795961948
+PS,8008
+OL,0,        ECIMSBWebfax 2   F270A1795969117
 OL,1,Vzssssss{0Ww;js%7+ j jkjkjijkjk
 OL,2,Vupp=wfff5W-.*,%-. *,*.***&*.**V(,,,,,,,
 OL,3,V}yyy5CSunday
-OL,5,G1405 Total Sport London
-OL,6,     FCoverage of Crystal Palace v Hull
-OL,7,     FCity in the Premier League.
-OL,8,     FKick-off at 4.05pm. UK only.
-OL,9,G1605 Total Sport: The Far Post
-OL,10,     FThe final say on all that's
-OL,11,     Fhappened on the London football
-OL,12,     Fscene.
-OL,13,G1615 The Make a Difference Show
-OL,14,     FGaby Roslin talks to some amazing
-OL,15,     Fpeople making a difference where
-OL,16,     Fwe live.
-OL,17,G1800 Dotun Adebayo
-OL,18,     FDotun Adebayo brings you the best
-OL,19,     Fof community programming from
-OL,20,     Facross England.
-OL,23,VppppppppppppppppppppppppppppppppppG1/2
-OL,24,ANext PageBReg Radio CReg SportFShowreel
-FL,271,250,301,140,0,100
-PN,27002
-SC,0002
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F270A1795961948
-OL,1,Vzssssss{0Ww;js%7+ j jkjkjijkjk
-OL,2,Vupp=wfff5W-.*,%-. *,*.***&*.**V(,,,,,,,
-OL,3,V}yyy5CSunday
-OL,5,G2200 The Late Show
-OL,6,     FAsma speaks to a woman whose baby
-OL,7,     Fwas taken away through forced
-OL,8,     Fadoption.
-OL,9,G0100 Weekday overnights with BBC Radio
-OL,10,G     5 Live
-OL,11,     FLocal BBC Radio joins BBC Radio 5
-OL,12,     FLive through the night on a
-OL,13,     Fweekday.
-OL,23,VppppppppppppppppppppppppppppppppppG2/2
+OL,5,G1615 The Make a Difference Show
+OL,6,     FGaby Roslin talks to some amazing
+OL,7,     Fpeople making a difference where
+OL,8,     Fwe live.
+OL,9,G1800 Dotun Adebayo
+OL,10,     FDotun Adebayo brings you the best
+OL,11,     Fof community programming from
+OL,12,     Facross England.
+OL,13,G2200 The Late Show
+OL,14,     FAsma speaks to a woman whose baby
+OL,15,     Fwas taken away through forced
+OL,16,     Fadoption.
+OL,17,G0100 Weekday overnights with BBC Radio
+OL,18,G     5 Live
+OL,19,     FLocal BBC Radio joins BBC Radio 5
+OL,20,     FLive through the night on a
+OL,21,     Fweekday.
+OL,23,Vppppppppppppppppppppppppppppppppppppppp
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,271,250,301,140,0,100
