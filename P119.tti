@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,7 +24,7 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -53,7 +53,7 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AUniversal Credit back online six days
@@ -81,7 +81,7 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AUniversal Credit back online six days
@@ -98,7 +98,7 @@ PN,11905
 SC,0005
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARepublicans say Huang was evasive in
@@ -122,7 +122,7 @@ PN,11906
 SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARepublicans say Huang was evasive in
@@ -146,7 +146,7 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AInstitute unsure AI-assisted
@@ -173,7 +173,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AInstitute unsure AI-assisted
@@ -192,25 +192,25 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G161FVictims' groups welcome Channel 4
-OL,6,Fdropping Huw Edwards documentary after
-OL,7,FbacklashA01-Dec
+OL,5,G161FSpotify Wrapped: What this year's
+OL,6,Fstreaming stats tell us about the state
+OL,7,Fof musicA02-Dec
 OL,8,G
-OL,9,G162FKatie Razzall: Channel 4's U-turn
-OL,10,Fon Edwards documentary was late and
-OL,11,FdamagingA02-Dec
+OL,9,G162FVictims' groups welcome Channel 4
+OL,10,Fdropping Huw Edwards documentary after
+OL,11,FbacklashA01-Dec
 OL,12,G
-OL,13,G163FSir Michael Caine 'blew the doors
-OL,14,Foff life': Royal Family leads tributes
-OL,15,Fto acting legendA01-Dec
+OL,13,G163FKatie Razzall: Channel 4's U-turn
+OL,14,Fon Edwards documentary was late and
+OL,15,FdamagingA02-Dec
 OL,16,G
-OL,17,G164FWoman speaks out for first time on
-OL,18,Falleged 2006 sexual assault by Russell
-OL,19,FBrandA02-Dec
+OL,17,G164FSir Michael Caine 'blew the doors
+OL,18,Foff life': Royal Family leads tributes
+OL,19,Fto acting legendA01-Dec
 OL,20,G
 OL,21,F
 OL,22,F
@@ -221,7 +221,49 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
+OL,1,W5j 5Q7+j 55"k#j 5w;js1
+OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
+OL,3,ASpotify Wrapped: What this year's
+OL,4,Astreaming stats tell us about the state
+OL,5,Aof music
+OL,6,
+OL,7,FWho's the most-streamed artist in the
+OL,8,Fworld this year? It depends on who you
+OL,9,Fask.
+OL,11,FSpotify has just dropped its hugely
+OL,12,Fanticipated Wrapped campaign - which
+OL,13,Fmeans everyone and their pet dog will
+OL,14,Fget a personalised round-up of the top
+OL,15,Fsongs, artists and genres they've
+OL,16,Flistened to this year.
+OL,18,FAccording to the streaming giant, the
+OL,19,Fworld's most-played artist in 2026 was
+OL,20,FBad Bunny for the second year in a row.
+OL,23,APub: 02-DecQpppppppppppppppppppppG10/19
+OL,24,ANext PageBCultureC Nat RadioFTechnology
+FL,162,160,200,105,0,100
+PN,11911
+SC,0011
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796217860
+OL,1,W5j 5Q7+j 55"k#j 5w;js1
+OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
+OL,3,ASpotify Wrapped: What this year's
+OL,4,Astreaming stats tell us about the state
+OL,5,Aof music
+OL,6,
+OL,7,FBut if you look at its rivals, the
+OL,8,Fanswer changes.
+OL,23,APub: 02-DecQpppppppppppppppppppppG11/19
+OL,24,ANext PageBCultureC Nat RadioFTechnology
+FL,162,160,200,105,0,100
+PN,11912
+SC,0012
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AVictims' groups welcome Channel 4
@@ -238,14 +280,14 @@ OL,13,Fprogramme was planned.
 OL,15,FIt was dropped two hours before it was
 OL,16,Fdue to be broadcast at 21:00 on Tuesday
 OL,17,Fevening.
-OL,23,APub: 01-DecQpppppppppppppppppppppG10/19
+OL,23,APub: 01-DecQpppppppppppppppppppppG12/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,162,160,200,105,0,100
-PN,11911
-SC,0011
+FL,163,160,200,105,0,100
+PN,11913
+SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AVictims' groups welcome Channel 4
@@ -265,14 +307,14 @@ OL,17,F19:00 GMT, the broadcaster's chief
 OL,18,Fexecutive said it was being "paused"
 OL,19,Fafter "unprecedented levels of concern
 OL,20,Fraised by victims' groups".
-OL,23,APub: 01-DecQpppppppppppppppppppppG11/19
+OL,23,APub: 01-DecQpppppppppppppppppppppG13/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,162,160,200,105,0,100
-PN,11912
-SC,0012
+FL,163,160,200,105,0,100
+PN,11914
+SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AKatie Razzall: Channel 4's U-turn on
@@ -289,14 +331,14 @@ OL,15,Fbe "no go areas" for journalism - if
 OL,16,Fyou are going to pull your documentary
 OL,17,Fthat's ventured into that difficult
 OL,18,Fterritory by the evening.
-OL,23,APub: 02-DecQpppppppppppppppppppppG12/19
+OL,23,APub: 02-DecQpppppppppppppppppppppG14/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,163,160,200,105,0,100
-PN,11913
-SC,0013
+FL,164,160,200,105,0,100
+PN,11915
+SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AKatie Razzall: Channel 4's U-turn on
@@ -311,62 +353,14 @@ OL,11,Fresigned the day before over his
 OL,12,Fconcerns about the film - if you are
 OL,13,Fgoing to U-turn a few hours before
 OL,14,Ftransmission.
-OL,23,APub: 02-DecQpppppppppppppppppppppG13/19
-OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,163,160,200,105,0,100
-PN,11914
-SC,0014
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
-OL,1,W5j 5Q7+j 55"k#j 5w;js1
-OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,ASir Michael Caine 'blew the doors off
-OL,4,Alife': Royal Family leads tributes to
-OL,5,Aacting legend
-OL,6,
-OL,7,FTributes have been paid to Sir Michael
-OL,8,FCaine, one of Britain's greatest film
-OL,9,Fstars, who was known for roles in The
-OL,10,FItalian Job, Get Carter and The Dark
-OL,11,FKnight trilogy, following his death at
-OL,12,Fthe age of 93.
-OL,14,FHe also starred in classics including
-OL,15,FZulu, Alfie and Educating Rita, and won
-OL,16,Ftwo Oscars - for Hannah and Her Sisters
-OL,17,Fin 1987, and The Cider House Rules in
-OL,18,F2000.
-OL,23,APub: 01-DecQpppppppppppppppppppppG14/19
-OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,164,160,200,105,0,100
-PN,11915
-SC,0015
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
-OL,1,W5j 5Q7+j 55"k#j 5w;js1
-OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,ASir Michael Caine 'blew the doors off
-OL,4,Alife': Royal Family leads tributes to
-OL,5,Aacting legend
-OL,6,
-OL,7,FA message on behalf of the Royal Family
-OL,8,Fsaid they were "remembering a great
-OL,9,Factor and a great friend of The King's
-OL,10,FTrust who will be much missed by all
-OL,11,Fwho so admired him, near and far".
-OL,13,FReferencing Caine's famous catchphrase
-OL,14,Ffrom 1969 classic The Italian Job, the
-OL,15,Froyal tribute added: "Sir Michael, you
-OL,16,Fonly went and blew the doors off life."
-OL,23,APub: 01-DecQpppppppppppppppppppppG15/19
+OL,23,APub: 02-DecQpppppppppppppppppppppG15/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,164,160,200,105,0,100
 PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CWednesday
@@ -391,7 +385,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CWednesday
@@ -419,7 +413,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CWednesday
@@ -448,7 +442,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796217532
+OL,0,        ECIMSBWebfax 2   F119A1796217860
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CWednesday
