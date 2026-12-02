@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,26 +24,26 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FInstitute unsure AI-assisted
-OL,6,Fmathematician can claim $1m prize
-OL,7,A02-Dec
+OL,5,G106FRepublicans say Huang was evasive
+OL,6,Fin testimony and had 'wilful blindness'
+OL,7,Fin China spy scandalA02-Dec
 OL,8,G
-OL,9,G107FRepublicans say Jensen Huang was
-OL,10,Fevasive in hearing and had 'wilful
-OL,11,Fblindness' in Chinese spy scandal
-OL,12,A02-Dec
-OL,13,G
-OL,14,G108FJensen Huang tells US Congress he
-OL,15,Fdoesn't believe he gave sensitive
-OL,16,Finformation to alleged China spyA01-Dec
-OL,17,G
-OL,18,G109FCould hackers take control of your
-OL,19,Fcar?A02-Dec
-OL,20,G
+OL,9,G107FInstitute unsure AI-assisted
+OL,10,Fmathematician can claim $1m prize
+OL,11,A02-Dec
+OL,12,G
+OL,13,G108FJensen Huang tells US Congress he
+OL,14,Fdoesn't believe he gave sensitive
+OL,15,Finformation to alleged China spyA01-Dec
+OL,16,G
+OL,17,G109FCould hackers take control of your
+OL,18,Fcar?A02-Dec
+OL,19,G
+OL,20,F
 OL,21,F
 OL,22,F
 OL,23,QppppppppppppppppppppppppppppppppppG2/19
@@ -53,7 +53,55 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,ARepublicans say Huang was evasive in
+OL,4,Atestimony and had 'wilful blindness' in
+OL,5,AChina spy scandal
+OL,6,
+OL,7,FRepublicans in Congress who questioned
+OL,8,FNvidia chief executive Jensen Huang at
+OL,9,Flength on Tuesday have said he was
+OL,10,Fevasive and did not come across as
+OL,11,Fcredible at times.
+OL,13,F"I think there is a wilful blindness,
+OL,14,Fbased upon all of the testimonies
+OL,15,Ftoday," said Republican Congressman
+OL,16,FBrian Mast, who heads the House Foreign
+OL,17,FAffairs Committee.
+OL,23,APub: 02-DecQppppppppppppppppppppppG3/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11904
+SC,0004
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796208849
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,ARepublicans say Huang was evasive in
+OL,4,Atestimony and had 'wilful blindness' in
+OL,5,AChina spy scandal
+OL,6,
+OL,7,FHuang was questioned for nearly 12
+OL,8,Fhours behind closed doors by US
+OL,9,Flawmakers and told them that he did not
+OL,10,Fbelieve he gave information about his
+OL,11,Fcompany to a suspected Chinese spy with
+OL,12,Fwhom he had an affair.
+OL,14,F"I do not believe that I ever provided
+OL,15,Fsensitive or confidential information
+OL,16,Fabout Nvidia or anything else to Alice
+OL,17,FHuang," he said in prepared remarks.
+OL,23,APub: 02-DecQppppppppppppppppppppppG4/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AInstitute unsure AI-assisted
@@ -73,14 +121,14 @@ OL,18,FIn November, a maths expert announced
 OL,19,Fhe had used an unreleased version of
 OL,20,FAnthropic's Claude chatbot to finally
 OL,21,Fcrack the problem.
-OL,23,APub: 02-DecQppppppppppppppppppppppG3/19
+OL,23,APub: 02-DecQppppppppppppppppppppppG5/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11904
-SC,0004
+FL,108,105,200,160,0,100
+PN,11906
+SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AInstitute unsure AI-assisted
@@ -92,55 +140,6 @@ OL,8,Fgiven rise to a series of difficult
 OL,9,Fquestions including who deserves the
 OL,10,Fcredit when AI plays a central role in
 OL,11,Fa major new discovery?
-OL,23,APub: 02-DecQppppppppppppppppppppppG4/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11905
-SC,0005
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ARepublicans say Jensen Huang was
-OL,4,Aevasive in hearing and had 'wilful
-OL,5,Ablindness' in Chinese spy scandal
-OL,6,
-OL,7,FRepublicans who questioned Nvidia chief
-OL,8,Fexecutive Jensen Huang in an all-day
-OL,9,Fhearing have said he was evasive and
-OL,10,Fdid not come across as credible at
-OL,11,Ftimes.
-OL,13,F"I think there is a wilful blindness,
-OL,14,Fbased upon all of the testimonies
-OL,15,Ftoday," Republican Congressman Brian
-OL,16,FMast, who heads the House Foreign
-OL,17,FAffairs Committee, said after the
-OL,18,Fhearing.
-OL,23,APub: 02-DecQppppppppppppppppppppppG5/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11906
-SC,0006
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ARepublicans say Jensen Huang was
-OL,4,Aevasive in hearing and had 'wilful
-OL,5,Ablindness' in Chinese spy scandal
-OL,6,
-OL,7,FHuang was questioned for nearly 12
-OL,8,Fhours behind closed doors by US
-OL,9,Flawmakers and told them that he did not
-OL,10,Fbelieve he gave information about his
-OL,11,Fcompany to a suspected Chinese spy with
-OL,12,Fwhom he had an affair.
-OL,14,F"I do not believe that I ever provided
-OL,15,Fsensitive or confidential information
-OL,16,Fabout Nvidia or anything else to Alice
-OL,17,FHuang," he said in prepared remarks.
 OL,23,APub: 02-DecQppppppppppppppppppppppG6/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,108,105,200,160,0,100
@@ -148,7 +147,7 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang tells US Congress he
@@ -174,7 +173,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang tells US Congress he
@@ -198,7 +197,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -227,7 +226,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AVictims' groups welcome Channel 4
@@ -251,7 +250,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AVictims' groups welcome Channel 4
@@ -278,7 +277,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AKatie Razzall: U-turn by Channel 4
@@ -302,7 +301,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AKatie Razzall: U-turn by Channel 4
@@ -324,7 +323,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ASir Michael Caine 'blew the doors off
@@ -349,7 +348,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ASir Michael Caine 'blew the doors off
@@ -372,7 +371,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CWednesday
@@ -400,7 +399,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CWednesday
@@ -424,7 +423,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CWednesday
@@ -452,7 +451,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796208500
+OL,0,        ECIMSBWebfax 2   F119A1796208849
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CWednesday
