@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,28 +24,28 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FCould hackers take control of your
-OL,6,Fcar?A02-Dec
-OL,7,G
-OL,8,G107FJensen Huang tells US Congress he
-OL,9,Fdoesn't believe he gave sensitive
-OL,10,Finformation to alleged China spyA01-Dec
-OL,11,G
-OL,12,G108FCanada warns some public websites
-OL,13,Fmay go offline after AI cyber threats
-OL,14,A01-Dec
-OL,15,G
-OL,16,G109FHow Nvidia became a money-making
-OL,17,Fmachine worth trillionsA01-Dec
-OL,18,G
-OL,19,G110FAnthropic says it has found
-OL,20,Ftheoretical weaknesses in encryption
-OL,21,FtechnologyA01-Dec
-OL,22,G
+OL,5,G106FRepublicans say Jensen Huang was
+OL,6,Fevasive in hearing and had 'willful
+OL,7,Fblindness' in Chinese spy scandal
+OL,8,A02-Dec
+OL,9,G
+OL,10,G107FJensen Huang tells US Congress he
+OL,11,Fdoesn't believe he gave sensitive
+OL,12,Finformation to alleged China spyA01-Dec
+OL,13,G
+OL,14,G108FCould hackers take control of your
+OL,15,Fcar?A02-Dec
+OL,16,G
+OL,17,G109FCanada warns some public websites
+OL,18,Fmay go offline after AI cyber threats
+OL,19,A01-Dec
+OL,20,G
+OL,21,F
+OL,22,F
 OL,23,QppppppppppppppppppppppppppppppppppG2/20
 OL,24,ANext PageB  CultureC Nat RadioF  Rewind
 FL,106,160,200,120,0,100
@@ -53,21 +53,24 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ACould hackers take control of your car?
-OL,4,
-OL,5,FModern cars have more than 100 million
-OL,6,Flines of code, with computers managing
-OL,7,Fall sorts of features, from anti-lock
-OL,8,Fbraking to air conditioning.
-OL,10,F"IT is leaking into automotive," says
-OL,11,FTamas Pentz, head of threat
-OL,12,Fintelligence at PCA Cyber Security.
-OL,14,FThat level of tech leaves cars
-OL,15,Fincreasingly open to hacking,
-OL,16,Fparticularly with the help of AI.
+OL,3,ARepublicans say Jensen Huang was
+OL,4,Aevasive in hearing and had 'willful
+OL,5,Ablindness' in Chinese spy scandal
+OL,6,
+OL,7,FRepublicans who questioned Nvidia chief
+OL,8,Fexecutive Jensen Huang in an all-day
+OL,9,Fhearing have said he was evasive and
+OL,10,Fdid not come across as credible at
+OL,11,Ftimes.
+OL,13,F"I think there is a wilful blindness,
+OL,14,Fbased upon all of the testimonies
+OL,15,Ftoday," Republican Congressman Brian
+OL,16,FMast, who heads the House Foreign
+OL,17,FAffairs Committee, said after the
+OL,18,Fhearing.
 OL,23,APub: 02-DecQppppppppppppppppppppppG3/20
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,107,105,200,160,0,100
@@ -75,17 +78,23 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ACould hackers take control of your car?
-OL,4,
-OL,5,FIn a survey of automotive software
-OL,6,Fdevelopers this year, 83% said they
-OL,7,Fthought it was somewhat, or very
-OL,8,Flikely, that modern vehicles will be a
-OL,9,Fmajor target for cyberattacks within
-OL,10,Fthree years.
+OL,3,ARepublicans say Jensen Huang was
+OL,4,Aevasive in hearing and had 'willful
+OL,5,Ablindness' in Chinese spy scandal
+OL,6,
+OL,7,FHuang was questioned for nearly 12
+OL,8,Fhours behind closed doors by US
+OL,9,Flawmakers and told them that he did not
+OL,10,Fbelieve he gave information about his
+OL,11,Fcompany to a suspected Chinese spy with
+OL,12,Fwhom he had an affair.
+OL,14,F"I do not believe that I ever provided
+OL,15,Fsensitive or confidential information
+OL,16,Fabout Nvidia or anything else to Alice
+OL,17,FHuang," he said in prepared remarks.
 OL,23,APub: 02-DecQppppppppppppppppppppppG4/20
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,107,105,200,160,0,100
@@ -93,7 +102,7 @@ PN,11905
 SC,0005
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang tells US Congress he
@@ -119,18 +128,18 @@ PN,11906
 SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang tells US Congress he
 OL,4,Adoesn't believe he gave sensitive
 OL,5,Ainformation to alleged China spy
 OL,6,
-OL,7,FHuang faces questions from two
-OL,8,Fcongressional committees about his
-OL,9,Fcompany's advanced computer chips
-OL,10,Fpossibly ending up in the hands of
-OL,11,FChina.
+OL,7,FHuang faced nearly 12 hours of
+OL,8,Fquestions from two congressional
+OL,9,Fcommittees about his company's computer
+OL,10,Fchips possibly ending up in the hands
+OL,11,Fof China.
 OL,13,FIt comes after he returned to lead
 OL,14,FNvidia after being forced to resign
 OL,15,Flast month following news of
@@ -143,53 +152,47 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ACanada warns some public websites may
-OL,4,Ago offline after AI cyber threats
-OL,5,
-OL,6,FThe Canadian government has warned it
-OL,7,Fwill be taking some public-facing
-OL,8,Fwebpages offline in response to threats
-OL,9,Ffrom hackers using artificial
-OL,10,Fintelligence to aid their attacks.
-OL,12,FIt said it had "detected unauthorised
-OL,13,Factivity" that seemed to be the result
-OL,14,Fof "malicious cyber threat actors using
-OL,15,FAI-enabled tools".
-OL,17,FForeign Minister Anita Anand said on
-OL,18,FTuesday that her department had become
-OL,19,Faware of a threat on 25 November, and
-OL,20,Fthat efforts to "contain and mitigate"
-OL,21,Fit meant all services had been restored
-OL,22,Fthree days later.
-OL,23,APub: 01-DecQppppppppppppppppppppppG7/20
+OL,3,ACould hackers take control of your car?
+OL,4,
+OL,5,FModern cars have more than 100 million
+OL,6,Flines of code, with computers managing
+OL,7,Fall sorts of features, from anti-lock
+OL,8,Fbraking to air conditioning.
+OL,10,F"IT is leaking into automotive," says
+OL,11,FTamas Pentz, head of threat
+OL,12,Fintelligence at PCA Cyber Security.
+OL,14,FThat level of tech leaves cars
+OL,15,Fincreasingly open to hacking,
+OL,16,Fparticularly with the help of AI.
+OL,23,APub: 02-DecQppppppppppppppppppppppG7/20
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,109,105,200,160,0,100
 PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ACanada warns some public websites may
-OL,4,Ago offline after AI cyber threats
-OL,5,
-OL,6,FIt is the latest in a series of
-OL,7,Fsuspected cyber-attacks on government
-OL,8,Finstitutions, which have become more
-OL,9,Fcommon with the expansion of AI able to
-OL,10,Fexploit weaknesses in IT systems.
-OL,23,APub: 01-DecQppppppppppppppppppppppG8/20
+OL,3,ACould hackers take control of your car?
+OL,4,
+OL,5,FIn a survey of automotive software
+OL,6,Fdevelopers this year, 83% said they
+OL,7,Fthought it was somewhat, or very
+OL,8,Flikely, that modern vehicles will be a
+OL,9,Fmajor target for cyberattacks within
+OL,10,Fthree years.
+OL,23,APub: 02-DecQppppppppppppppppppppppG8/20
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,109,105,200,160,0,100
 PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -218,24 +221,26 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ASir Michael Caine 'blew the doors off
 OL,4,Alife': Royal Family leads tributes to
 OL,5,Aacting legend
 OL,6,
-OL,7,FLegendary actor Sir Michael Caine has
-OL,8,Fdied at the age of 93
-OL,10,FIn a statement, Caine's agent says he
-OL,11,F"died peacefully this morning as he
-OL,12,Fwould have wished; at home, surrounded
-OL,13,Fby his family"
-OL,15,FThe Royal Family says, "Sir Michael,
-OL,16,Fyou only went and blew the doors off
-OL,17,Flife", while the Prince of Wales
-OL,18,Fdescribes Caine as a "true giant of the
-OL,19,Fbig screen"
+OL,7,FTributes have flooded in for legendary
+OL,8,Factor Sir Michael Caine who has died at
+OL,9,Fthe age of 93
+OL,11,FThe Royal Family says "Sir Michael, you
+OL,12,Fonly went and blew the doors off life",
+OL,13,Fwhile the Prince of Wales describes
+OL,14,FCaine as a "true giant of the big
+OL,15,Fscreen"
+OL,17,FHow lucky were we to work with Michael
+OL,18,FCaine?" writes Christopher Nolan,
+OL,19,Fjoining a chorus of collaborators -
+OL,20,Ffrom Sir Anthony Hopkins to Mia Farrow
+OL,21,F- to celebrate his legacy
 OL,23,APub: 02-DecQpppppppppppppppppppppG10/20
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,162,160,200,105,0,100
@@ -243,27 +248,27 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ASir Michael Caine 'blew the doors off
 OL,4,Alife': Royal Family leads tributes to
 OL,5,Aacting legend
 OL,6,
-OL,7,FHow lucky were we to work with Michael
-OL,8,FCaine?" writes Christopher Nolan,
-OL,9,Fjoining a chorus of collaborators -
-OL,10,Ffrom Sir Anthony Hopkins to Mia Farrow
-OL,11,F- to celebrate his legacy
-OL,13,FHe acted into his 90s - take a look
-OL,14,Fback at the actor's most famous roles
-OL,15,Fin his 70-year career, such as The
-OL,16,FItalian Job and the Batman Dark Knight
-OL,17,Ftrilogy
-OL,19,FCaine was in more than 100 films and
-OL,20,Fcollected accolades including a
-OL,21,Fknighthood and an Oscar nomination
-OL,22,Fevery decade from the 1960s to 2000s
+OL,7,FIn a statement, Caine's agent says he
+OL,8,F"died peacefully... as he would have
+OL,9,Fwished; at home, surrounded by his
+OL,10,Ffamily"
+OL,12,FHe acted into his 90s - take a look
+OL,13,Fback at the actor's most famous roles
+OL,14,Fin his 70-year career, such as The
+OL,15,FItalian Job and the Batman Dark Knight
+OL,16,Ftrilogy
+OL,18,FCaine was in more than 100 films,
+OL,19,Fcollecting accolades including a
+OL,20,Fknighthood and at least one Oscar
+OL,21,Fnomination every decade from the 1960s
+OL,22,Fto 2000s
 OL,23,APub: 02-DecQpppppppppppppppppppppG11/20
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,162,160,200,105,0,100
@@ -271,7 +276,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ASir Michael Caine 'blew the doors off
@@ -289,7 +294,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AChannel 4 drops Huw Edwards documentary
@@ -312,7 +317,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AChannel 4 drops Huw Edwards documentary
@@ -335,7 +340,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ATributes paid to 'titan of British
@@ -362,7 +367,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ATributes paid to 'titan of British
@@ -380,7 +385,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CTuesday
@@ -395,7 +400,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CTuesday
@@ -412,7 +417,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CTuesday
@@ -430,7 +435,7 @@ PN,11920
 SC,0020
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796185103
+OL,0,        ECIMSBWebfax 2   F119A1796187260
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CTuesday
