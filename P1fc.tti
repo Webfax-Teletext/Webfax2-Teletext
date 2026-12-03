@@ -1,7 +1,7 @@
 PN,1fc01
 SC,0001
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1796280500
+OL,0,        ECIMSBWebfax 2   F1fcA1796282306
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -13,9 +13,9 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1796280500;
-OL,10,GService: Webfax 2 - 25021 dea31b15ad
-OL,11,FLast Update: 03/12/2026 06:48:20  G1/3
+OL,25,1796282305;
+OL,10,GService: Webfax 2 - 25022 6418b25b18
+OL,11,FLast Update: 03/12/2026 07:18:25  G1/4
 OL,13,AbbcNewsLive                G02/12-14:23
 OL,14,Cbbc_news_papers            G02/12-00:29
 OL,15,Ccharts/singles             G28/11-21:44
@@ -30,7 +30,7 @@ OL,23,CitvSport/border            G25/11-01:24
 PN,1fc02
 SC,0002
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1796280500
+OL,0,        ECIMSBWebfax 2   F1fcA1796282306
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -42,9 +42,9 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1796280500;
-OL,10,GService: Webfax 2 - 25021 dea31b15ad
-OL,11,FLast Update: 03/12/2026 06:48:20  G2/3
+OL,25,1796282305;
+OL,10,GService: Webfax 2 - 25022 6418b25b18
+OL,11,FLast Update: 03/12/2026 07:18:25  G2/4
 OL,13,CitvSport/calendar          G25/11-01:24
 OL,14,CitvSport/central           G25/11-01:24
 OL,15,CitvSport/channel           G30/11-13:48
@@ -59,7 +59,7 @@ OL,23,AitvSport/westcountry       G25/11-01:24
 PN,1fc03
 SC,0003
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1796280500
+OL,0,        ECIMSBWebfax 2   F1fcA1796282306
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -71,13 +71,43 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1796280500;
-OL,10,GService: Webfax 2 - 25021 dea31b15ad
-OL,11,FLast Update: 03/12/2026 06:48:20  G3/3
-OL,13,Cmet_weather/Dumfries, GalloG02/12-04:41
-OL,14,Cmet_weather/Northern IrelanG02/12-04:41
-OL,15,Cmet_weather/Strathclyde    G02/12-04:47
-OL,16,Cmet_weather/Wales          G02/12-04:41
-OL,17,Cmet_weather/national_forecaG02/12-04:41
-OL,18,CiNMS/comments.json         G25/11-01:25
-OL,19,AiNMS/onthisday/            G25/11-01:25
+OL,25,1796282305;
+OL,10,GService: Webfax 2 - 25022 6418b25b18
+OL,11,FLast Update: 03/12/2026 07:18:25  G3/4
+OL,13,Cmet_weather/Central, TaysidG02/12-06:48
+OL,14,Cmet_weather/Dumfries, GalloG02/12-04:41
+OL,15,Cmet_weather/East           G02/12-06:48
+OL,16,Cmet_weather/East Midlands  G02/12-06:48
+OL,17,Cmet_weather/Grampian       G02/12-06:48
+OL,18,Cmet_weather/Highlands & EilG02/12-06:48
+OL,19,Cmet_weather/London & South G02/12-06:48
+OL,20,Cmet_weather/North East     G02/12-06:48
+OL,21,Cmet_weather/North West     G02/12-06:48
+OL,22,Cmet_weather/Northern IrelanG02/12-04:41
+OL,23,Cmet_weather/Orkney & ShetlaG02/12-06:47
+PN,1fc04
+SC,0004
+PS,c018
+OL,0,        ECIMSBWebfax 2   F1fcA1796282306
+OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
+OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
+OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
+OL,4,D]W~!  5=85f3 A\T <,,,,,,,,,,,,,,,,,ljjj
+OL,5,D]Wo0  55 5d: G\T 5C Inserter Info Tjjj.
+OL,6,D]W"}0  `4    G\T 5G%%%%%%%%%%%%%%nTjj.
+OL,7,D]W "+//'     G\T 5GVersion: %%%%%VTj.
+OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
+OL,9,T##############
+OL,12,D```````````````````````````````````````
+OL,13,D                                       
+OL,25,1796282305;
+OL,10,GService: Webfax 2 - 25022 6418b25b18
+OL,11,FLast Update: 03/12/2026 07:18:25  G4/4
+OL,13,Cmet_weather/South West     G02/12-06:48
+OL,14,Cmet_weather/Strathclyde    G02/12-04:47
+OL,15,Cmet_weather/Wales          G02/12-04:41
+OL,16,Cmet_weather/West Midlands  G02/12-06:48
+OL,17,Cmet_weather/Yorkshire & HumG02/12-06:48
+OL,18,Cmet_weather/national_forecaG02/12-04:41
+OL,19,CiNMS/comments.json         G25/11-01:25
+OL,20,AiNMS/onthisday/            G25/11-01:25
