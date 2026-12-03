@@ -1,15 +1,107 @@
-PN,20100
-SC,0000
+PN,20101
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F201A1796271506
+PS,c008
+OL,0,        ECIMSBWebfax 2   F201A1796278811
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
-OL,3,V}yyy5CWednesday
+OL,3,V}yyy5CThursday
 OL,5,G0400 Radio 1 Early Breakfast with Mylo
 OL,6,G     and Rosie
 OL,7,     FFun, games and great music to
 OL,8,     Fstart the day with Mylo and Rosie.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,9,G0658 Radio 1 News
+OL,10,     FThe latest news from around the UK
+OL,11,     Fand around the world.
+OL,12,G0700 Radio 1 Breakfast with Greg James
+OL,13,     FGreg has a dilemma that he needs
+OL,14,     Fthe nation's help with.
+OL,15,G1030 Radio 1 News
+OL,16,     FThe latest news from around the UK
+OL,17,     Fand around the world.
+OL,18,G1033 Charlie and Jerry
+OL,19,     FCan anyone guess the song and join
+OL,20,     Fthe One Second Club?
+OL,23,VppppppppppppppppppppppppppppppppppG1/4
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,202,200,300,120,0,100
+PN,20102
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F201A1796278811
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1245 Newsbeat @ 12:45
+OL,6,     FThe latest news from around the UK
+OL,7,     Fand around the world.
+OL,8,G1300 Radio 1's Biggest Songs of 2026
+OL,9,     FMatt Edmondson counts down the
+OL,10,     Fbiggest songs of 2026.
+OL,11,G1530 Radio 1 News
+OL,12,     FThe latest news from around the UK
+OL,13,     Fand around the world.
+OL,14,G1533 Radio 1's Biggest Songs of 2026
+OL,15,     FKatie Thistleton and Emil Franchi
+OL,16,     Fcount down the biggest songs of
+OL,17,     F2026.
+OL,18,G1745 Newsbeat @ 17:45
+OL,19,     FThe latest news from around the UK
+OL,20,     Fand around the world.
+OL,23,VppppppppppppppppppppppppppppppppppG2/4
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,202,200,300,120,0,100
+PN,20103
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F201A1796278811
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1800 Radio 1's New Music Show with Jack
+OL,6,G     Saunders
+OL,7,     FAshe of Stop The Wedding fame
+OL,8,     Fdrops by, and Freya Skye has a
+OL,9,     Fsurprise for us!
+OL,10,G2000 Radio 1's Rave-Up with Arielle
+OL,11,G     Free
+OL,12,     FArielle raves up your Thursday
+OL,13,     Fnight!
+OL,14,G2200 BBC Introducing on Radio 1 Dance
+OL,15,G     with Jaguar
+OL,16,     FJaguar has a brand new Dancefloor
+OL,17,     FMoment from Sika.
+OL,18,G2300 The Residency on Radio 1 Dance -
+OL,19,G     Kepler
+OL,20,     FKepler starts his Residency with a
+OL,21,     Fshow full of peak time energy and
+OL,22,     FBurnski in the mix!
+OL,23,VppppppppppppppppppppppppppppppppppG3/4
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,202,200,300,120,0,100
+PN,20104
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F201A1796278811
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G0100 Radio 1's Workout Anthems
+OL,6,     FMotivational tunes to get you
+OL,7,     Fmoving!
+OL,8,G0200 Radio 1 Pop Anthems
+OL,9,     FMollie King has huge pop anthems
+OL,10,     Ffrom Radio 1.
+OL,11,G0300 Radio 1 Pop Anthems
+OL,12,     FMollie King has huge pop anthems
+OL,13,     Ffrom Radio 1.
+OL,14,G0400 Radio 1 Early Breakfast with Mylo
+OL,15,G     and Rosie
+OL,16,     FFun, games and great music to
+OL,17,     Fstart the day with Mylo and Rosie.
+OL,23,VppppppppppppppppppppppppppppppppppG4/4
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,202,200,300,120,0,100
