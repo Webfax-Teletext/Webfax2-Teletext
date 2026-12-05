@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,27 +24,27 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FKeep AI under human control or risk
-OL,6,Fextinction, Anthropic investor warns
-OL,7,A05-Dec
+OL,5,G106FOpenAI and Anthropic say their
+OL,6,Fdiscovery prompted US encryption
+OL,7,FwarningA05-Dec
 OL,8,G
-OL,9,G107FThe biggest revelations of Jensen
-OL,10,FHuang's week in WashingtonA02-Dec
-OL,11,G
-OL,12,G108FNvidia shares tumble and US markets
-OL,13,Fslide on ongoing AI concernsA04-Dec
-OL,14,G
-OL,15,G109FTech giants agree to 10 rules for
-OL,16,FAI development after meeting with the
-OL,17,FKingA04-Dec
+OL,9,G107FKeep AI under human control or risk
+OL,10,Fextinction, Anthropic investor warns
+OL,11,A05-Dec
+OL,12,G
+OL,13,G108FThe biggest revelations of Jensen
+OL,14,FHuang's week in WashingtonA02-Dec
+OL,15,G
+OL,16,G109FNvidia shares tumble and US markets
+OL,17,Fslide on ongoing AI concernsA04-Dec
 OL,18,G
-OL,19,G110FJensen Huang says AI chips were
-OL,20,Fsmuggled into China in bruising Senate
-OL,21,FhearingA03-Dec
+OL,19,G110FTech giants agree to 10 rules for
+OL,20,FAI development after meeting with the
+OL,21,FKingA04-Dec
 OL,22,G
 OL,23,QppppppppppppppppppppppppppppppppppG2/19
 OL,24,ANext PageB  CultureC Nat RadioF  Rewind
@@ -53,7 +53,56 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AOpenAI and Anthropic say their
+OL,4,Adiscovery prompted US encryption
+OL,5,Awarning
+OL,6,
+OL,7,FOpenAI and Anthropic have said they
+OL,8,Fwere responsible for discoveries that
+OL,9,Fprompted US National Security Agency
+OL,10,F(NSA) to issue a warning about
+OL,11,Fencryption.
+OL,13,FThe two firms said in a joint statement
+OL,14,Fthat they separately identified
+OL,15,Fweaknesses in some of the systems that
+OL,16,Fprotect sensitive data, which the NSA
+OL,17,Fsaid on Wednesday could pose "a
+OL,18,Fsignificant threat" to online security.
+OL,23,APub: 05-DecQppppppppppppppppppppppG3/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11904
+SC,0004
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796505924
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AOpenAI and Anthropic say their
+OL,4,Adiscovery prompted US encryption
+OL,5,Awarning
+OL,6,
+OL,7,FEight major tech firms urged other
+OL,8,Forganisations to update their security
+OL,9,Fsystems "as soon as possible" - though
+OL,10,Fthe NSA stressed that there was no
+OL,11,F"immediate and widespread threat".
+OL,13,FOpenAI and Anthropic did not reveal how
+OL,14,Fexisting encryption could be
+OL,15,Fundermined, but said the weaknesses had
+OL,16,Fbeen discovered while testing
+OL,17,Funreleased AI models.
+OL,23,APub: 05-DecQppppppppppppppppppppppG4/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AKeep AI under human control or risk
@@ -71,14 +120,14 @@ OL,15,Fno action to stop artificial
 OL,16,Fintelligence from exceeding human
 OL,17,Fcontrol then he expected "extinction in
 OL,18,Fthe next few years".
-OL,23,APub: 05-DecQppppppppppppppppppppppG3/19
+OL,23,APub: 05-DecQppppppppppppppppppppppG5/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11904
-SC,0004
+FL,108,105,200,160,0,100
+PN,11906
+SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AKeep AI under human control or risk
@@ -94,14 +143,14 @@ OL,13,Fof Cambridge's Centre for the Study of
 OL,14,FExistential Risk, is one of a growing
 OL,15,Fnumber of tech industry figures to have
 OL,16,Fcalled for better safeguards.
-OL,23,APub: 05-DecQppppppppppppppppppppppG4/19
+OL,23,APub: 05-DecQppppppppppppppppppppppG6/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11905
-SC,0005
+FL,108,105,200,160,0,100
+PN,11907
+SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AThe biggest revelations of Jensen
@@ -119,14 +168,14 @@ OL,15,Fsuspected spy for China, Huang was
 OL,16,Fpressed on how exactly some of Nvidia's
 OL,17,Fmost advanced computer chips ended up
 OL,18,Fin China.
-OL,23,APub: 02-DecQppppppppppppppppppppppG5/19
+OL,23,APub: 02-DecQppppppppppppppppppppppG7/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11906
-SC,0006
+FL,109,105,200,160,0,100
+PN,11908
+SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AThe biggest revelations of Jensen
@@ -142,60 +191,14 @@ OL,13,FTrump administration went to
 OL,14,Fextraordinary lengths to intervene on
 OL,15,Fhis behalf to ensure he regained his
 OL,16,Fposition as Nvidia's chief executive.
-OL,23,APub: 02-DecQppppppppppppppppppppppG6/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11907
-SC,0007
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ANvidia shares tumble and US markets
-OL,4,Aslide on ongoing AI concerns
-OL,5,
-OL,6,FNvidia shares have tumbled and the
-OL,7,Fbroader US market lost ground as fears
-OL,8,Fintensify around the sustainability of
-OL,9,Fthe artificial intelligence (AI) boom.
-OL,11,FThe tech-heavy Nasdaq Composite Index
-OL,12,Fclosed down 2.4% and the S&P 500 ended
-OL,13,Fthe day down about 1.5%. Nvidia shares
-OL,14,Fwere nearly 9% down at one point in
-OL,15,Fmorning trading, before closing nearly
-OL,16,F8% down.
-OL,23,APub: 04-DecQppppppppppppppppppppppG7/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,109,105,200,160,0,100
-PN,11908
-SC,0008
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ANvidia shares tumble and US markets
-OL,4,Aslide on ongoing AI concerns
-OL,5,
-OL,6,FSeveral key issues in the tech and AI
-OL,7,Fsector weighed on investors' minds,
-OL,8,Fincluding a report in the Wall Street
-OL,9,FJournal, not confirmed by the BBC, that
-OL,10,FOpenAI had missed an internal revenue
-OL,11,Ftarget.
-OL,13,FNvidia's fall comes after the company's
-OL,14,Fchief executive Jensen Huang faced a
-OL,15,Fbruising grilling by a senate committee
-OL,16,Fon Capitol Hill on Thursday.
-OL,23,APub: 04-DecQppppppppppppppppppppppG8/19
+OL,23,APub: 02-DecQppppppppppppppppppppppG8/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,109,105,200,160,0,100
 PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -224,7 +227,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,A15 pop culture moments that defined
@@ -248,7 +251,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,A15 pop culture moments that defined
@@ -272,7 +275,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ACeline Dion announces first UK concerts
@@ -297,7 +300,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ACeline Dion announces first UK concerts
@@ -315,7 +318,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ABBC boss warns of 'real jeopardy' for
@@ -340,7 +343,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ABBC boss warns of 'real jeopardy' for
@@ -362,7 +365,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CSaturday
@@ -388,7 +391,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CSaturday
@@ -415,7 +418,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CSaturday
@@ -439,7 +442,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796505550
+OL,0,        ECIMSBWebfax 2   F119A1796505924
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CSaturday
