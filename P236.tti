@@ -2,7 +2,7 @@ PN,23601
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -31,7 +31,7 @@ PN,23602
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -39,19 +39,18 @@ OL,5,G0900 BBC News
 OL,6,     FThe latest five minute news
 OL,7,     Fbulletin from BBC World Service.
 OL,8,G0906 BBC Conversations
-OL,9,     FHow major news stories are
-OL,10,     Faffecting the lives of people
-OL,11,     Faround the world.
-OL,12,G0930 BBC News Summary
-OL,13,     FThe latest two minute news summary
-OL,14,     Ffrom BBC World Service.
-OL,15,G0932 Americast
-OL,16,     FJoin Americast for insights and
-OL,17,     Fanalysis on what's happening
-OL,18,     Finside Trump's White House.
-OL,19,G1000 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,9,     FWhat do four young voters want
+OL,10,     Ffrom the new government?
+OL,11,G0930 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G0932 Americast
+OL,15,     FJoin Americast for insights and
+OL,16,     Fanalysis on what's happening
+OL,17,     Finside Trump's White House.
+OL,18,G1000 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG2/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -59,7 +58,7 @@ PN,23603
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -86,7 +85,7 @@ PN,23604
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -99,14 +98,13 @@ OL,10,G1200 BBC News
 OL,11,     FThe latest five minute news
 OL,12,     Fbulletin from BBC World Service.
 OL,13,G1206 Artists at Work
-OL,14,     FHow creatives write, perform and
-OL,15,     Fmake art, design and music.
-OL,16,G1300 BBC News
-OL,17,     FThe latest five minute news
-OL,18,     Fbulletin from BBC World Service.
-OL,19,G1306 Newshour
-OL,20,     FInterviews, news and analysis of
-OL,21,     Fthe day's global events.
+OL,14,     FHarriett Gilbert welcomes Rebecca
+OL,15,     FF. Kuang to the studio to talk
+OL,16,     Fabout her bestselling satirical
+OL,17,     Fthriller - Yellowface.
+OL,18,G1300 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG4/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -114,26 +112,26 @@ PN,23605
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1400 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G1406 Sportsworld
-OL,9,     FLive sport from around the world
-OL,10,     Fwith news, interviews and
-OL,11,     Fanalysis.
-OL,12,G1800 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G1806 The Newsroom
-OL,16,     FThe world's Newsroom brings you
-OL,17,     Fglobal events as they happen.
-OL,18,G1830 BBC News Summary
-OL,19,     FThe latest two minute news summary
-OL,20,     Ffrom BBC World Service.
+OL,5,G1306 Newshour
+OL,6,     FInterviews, news and analysis of
+OL,7,     Fthe day's global events.
+OL,8,G1400 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G1406 Sportsworld
+OL,12,     FLive sport from around the world
+OL,13,     Fwith news, interviews and
+OL,14,     Fanalysis.
+OL,15,G1800 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,18,G1806 The Newsroom
+OL,19,     FThe world's Newsroom brings you
+OL,20,     Fglobal events as they happen.
 OL,23,VppppppppppppppppppppppppppppppppppG5/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -141,26 +139,26 @@ PN,23606
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1832 Inheritance
-OL,6,     F6/10. As Gianni Agnelli tries to
-OL,7,     Fregain control of Fiat from
-OL,8,     Fstriking workers, his son and heir
-OL,9,     Fmakes a faltering start to life in
-OL,10,     Fthe family business.
-OL,11,G1850 Sporting Witness
-OL,12,     FSir Michael Caine played football
-OL,13,     Fwith Pele and Sir Bobby Moore in
-OL,14,     Fthe film, Escape To Victory. It's
-OL,15,     Fthe tale of a football match in a
-OL,16,     Fprisoner of war camp in Nazi
-OL,17,     FGermany.
-OL,18,G1900 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G1830 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G1832 Inheritance
+OL,9,     F6/10. As Gianni Agnelli tries to
+OL,10,     Fregain control of Fiat from
+OL,11,     Fstriking workers, his son and heir
+OL,12,     Fmakes a faltering start to life in
+OL,13,     Fthe family business.
+OL,14,G1850 Sporting Witness
+OL,15,     FSir Michael Caine played football
+OL,16,     Fwith Pele and Sir Bobby Moore in
+OL,17,     Fthe film, Escape To Victory. It's
+OL,18,     Fthe tale of a football match in a
+OL,19,     Fprisoner of war camp in Nazi
+OL,20,     FGermany.
 OL,23,VppppppppppppppppppppppppppppppppppG6/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -168,26 +166,26 @@ PN,23607
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1906 The Reith Lectures
-OL,6,     FTo listen online, visit
-OL,7,     Fbbcworldservice.com/reithlectures.
-OL,8,     FThe second of Robert Macfarlane's
-OL,9,     Ffour lectures on the dangers of
-OL,10,     Fthe 'human superiority complex'.
-OL,11,G2000 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G2006 The Arts Hour
-OL,15,     FCynthia Erivo on playing a
-OL,16,     Fbarrister in crisis, in the film,
-OL,17,     FPrima Facie.
-OL,18,G2100 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G1900 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1906 The Reith Lectures
+OL,9,     FTo listen online, visit
+OL,10,     Fbbcworldservice.com/reithlectures.
+OL,11,     FThe second of Robert Macfarlane's
+OL,12,     Ffour lectures on the dangers of
+OL,13,     Fthe 'human superiority complex'.
+OL,14,G2000 BBC News
+OL,15,     FThe latest five minute news
+OL,16,     Fbulletin from BBC World Service.
+OL,17,G2006 The Arts Hour
+OL,18,     FCynthia Erivo on playing a
+OL,19,     Fbarrister in crisis, in the film,
+OL,20,     FPrima Facie.
 OL,23,VppppppppppppppppppppppppppppppppppG7/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -195,28 +193,25 @@ PN,23608
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G2106 Newshour
-OL,6,     FInterviews, news and analysis of
-OL,7,     Fthe day's global events.
-OL,8,G2200 BBC News
-OL,9,     FThe latest five minute news
-OL,10,     Fbulletin from BBC World Service.
-OL,11,G2206 The Newsroom
-OL,12,     FThe world's Newsroom brings you
-OL,13,     Fglobal events as they happen.
-OL,14,G2230 BBC News Summary
-OL,15,     FThe latest two minute news summary
-OL,16,     Ffrom BBC World Service.
-OL,17,G2232 This Is Africa
-OL,18,     FDJ Edu's pan-African music show
-OL,19,     Ffor the BBC World Service.
-OL,20,G2300 BBC News
-OL,21,     FThe latest five minute news
-OL,22,     Fbulletin from BBC World Service.
+OL,5,G2100 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G2106 Newshour
+OL,9,     FInterviews, news and analysis of
+OL,10,     Fthe day's global events.
+OL,11,G2200 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G2206 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G2230 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG8/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -224,27 +219,28 @@ PN,23609
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G2306 Not by the Playbook
-OL,6,     FIn 2021 the Taliban seized control
-OL,7,     Fof Afghanistan, more than 300
-OL,8,     Ffemale players from every age
-OL,9,     Flevel needed to escape. Who would
-OL,10,     Fsave them? Their own captain,
-OL,11,     FFarkhunda Muhtaj.
-OL,12,G0000 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G0006 BBC Conversations
-OL,16,     FHow major news stories are
-OL,17,     Faffecting the lives of people
-OL,18,     Faround the world.
-OL,19,G0030 BBC News Summary
-OL,20,     FThe latest two minute news summary
-OL,21,     Ffrom BBC World Service.
+OL,5,G2232 This Is Africa
+OL,6,     FThis Is Africa pays tribute to one
+OL,7,     Fof East Africa's best loved stars,
+OL,8,     FJose Chameleone, who died suddenly
+OL,9,     Fon 1st December 2026, aged 47.
+OL,10,G2300 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G2306 Not by the Playbook
+OL,14,     FIn 2021 the Taliban seized control
+OL,15,     Fof Afghanistan, more than 300
+OL,16,     Ffemale players from every age
+OL,17,     Flevel needed to escape. Who would
+OL,18,     Fsave them? Their own captain,
+OL,19,     FFarkhunda Muhtaj.
+OL,20,G0000 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG9/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -252,25 +248,28 @@ PN,23610
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0032 The Documentary
-OL,6,     FVictims of Jeffrey Epstein hope an
-OL,7,     Finvestigation in France could
-OL,8,     Ffinally hold those who facilitated
-OL,9,     Fhis crimes to account. But is time
-OL,10,     Frunning out for justice?
-OL,11,G0100 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G0106 The Newsroom
-OL,15,     FThe world's Newsroom brings you
-OL,16,     Fglobal events as they happen.
-OL,17,G0130 BBC News Summary
-OL,18,     FThe latest two minute news summary
-OL,19,     Ffrom BBC World Service.
+OL,5,G0006 BBC Conversations
+OL,6,     FWhat do four young voters want
+OL,7,     Ffrom the new government?
+OL,8,G0030 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0032 The Documentary
+OL,12,     FVictims of Jeffrey Epstein hope an
+OL,13,     Finvestigation in France could
+OL,14,     Ffinally hold those who facilitated
+OL,15,     Fhis crimes to account. But is time
+OL,16,     Frunning out for justice?
+OL,17,G0100 BBC News
+OL,18,     FThe latest five minute news
+OL,19,     Fbulletin from BBC World Service.
+OL,20,G0106 The Newsroom
+OL,21,     FThe world's Newsroom brings you
+OL,22,     Fglobal events as they happen.
 OL,23,VpppppppppppppppppppppppppppppppppG10/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -278,26 +277,26 @@ PN,23611
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0132 Inheritance
-OL,6,     F6/10. As Gianni Agnelli tries to
-OL,7,     Fregain control of Fiat from
-OL,8,     Fstriking workers, his son and heir
-OL,9,     Fmakes a faltering start to life in
-OL,10,     Fthe family business.
-OL,11,G0150 Sporting Witness
-OL,12,     FSir Michael Caine played football
-OL,13,     Fwith Pele and Sir Bobby Moore in
-OL,14,     Fthe film, Escape To Victory. It's
-OL,15,     Fthe tale of a football match in a
-OL,16,     Fprisoner of war camp in Nazi
-OL,17,     FGermany.
-OL,18,G0200 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G0130 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0132 Inheritance
+OL,9,     F6/10. As Gianni Agnelli tries to
+OL,10,     Fregain control of Fiat from
+OL,11,     Fstriking workers, his son and heir
+OL,12,     Fmakes a faltering start to life in
+OL,13,     Fthe family business.
+OL,14,G0150 Sporting Witness
+OL,15,     FSir Michael Caine played football
+OL,16,     Fwith Pele and Sir Bobby Moore in
+OL,17,     Fthe film, Escape To Victory. It's
+OL,18,     Fthe tale of a football match in a
+OL,19,     Fprisoner of war camp in Nazi
+OL,20,     FGermany.
 OL,23,VpppppppppppppppppppppppppppppppppG11/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -305,27 +304,27 @@ PN,23612
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0206 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0230 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0232 Health Check
-OL,12,     FA new Brazilian study finds that
-OL,13,     Fbreeding and releasing mosquitoes
-OL,14,     Finfected with Wolbachia bacteria
-OL,15,     Fslows the spread of dengue by 69%.
-OL,16,G0300 BBC News
-OL,17,     FThe latest five minute news
-OL,18,     Fbulletin from BBC World Service.
-OL,19,G0306 Artists at Work
-OL,20,     FHow creatives write, perform and
-OL,21,     Fmake art, design and music.
+OL,5,G0200 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0206 The Newsroom
+OL,9,     FThe world's Newsroom brings you
+OL,10,     Fglobal events as they happen.
+OL,11,G0230 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G0232 Health Check
+OL,15,     FA new Brazilian study finds that
+OL,16,     Fbreeding and releasing mosquitoes
+OL,17,     Finfected with Wolbachia bacteria
+OL,18,     Fslows the spread of dengue by 69%.
+OL,19,G0300 BBC News
+OL,20,     FThe latest five minute news
+OL,21,     Fbulletin from BBC World Service.
 OL,23,VpppppppppppppppppppppppppppppppppG12/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -333,26 +332,28 @@ PN,23613
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0400 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0406 From Our Own Correspondent
-OL,9,     FInsight, wit and analysis from BBC
-OL,10,     Fcorrespondents, journalists and
-OL,11,     Fwriters from around the world.
-OL,12,G0430 BBC News Summary
-OL,13,     FThe latest two minute news summary
-OL,14,     Ffrom BBC World Service.
-OL,15,G0432 BBC Inside Science
-OL,16,     FEurope's Gaia space telescope
-OL,17,     Fdelivers the greatest map of the
-OL,18,     Fmilky way ever made. Plus the
-OL,19,     Fvoice of the Nobel science prizes
-OL,20,     Fand the mathematics of encryption.
+OL,5,G0306 Artists at Work
+OL,6,     FHarriett Gilbert welcomes Rebecca
+OL,7,     FF. Kuang to the studio to talk
+OL,8,     Fabout her bestselling satirical
+OL,9,     Fthriller - Yellowface.
+OL,10,G0400 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G0406 From Our Own Correspondent
+OL,14,     FDid the Philippines' war on drugs
+OL,15,     Finclude crimes against humanity?
+OL,16,     FUkraine's bleak winter; Spain's
+OL,17,     Fpolitics turn to the right;
+OL,18,     FBuddhists gather in Bhutan to
+OL,19,     Fbuild 108 stupas.
+OL,20,G0430 BBC News Summary
+OL,21,     FThe latest two minute news summary
+OL,22,     Ffrom BBC World Service.
 OL,23,VpppppppppppppppppppppppppppppppppG13/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -360,24 +361,25 @@ PN,23614
 SC,0014
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0500 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0506 The Newsroom
-OL,9,     FThe world's Newsroom brings you
-OL,10,     Fglobal events as they happen.
-OL,11,G0530 BBC News Summary
-OL,12,     FThe latest two minute news summary
-OL,13,     Ffrom BBC World Service.
-OL,14,G0532 Asia Specific
-OL,15,     FPeople are ditching books for
-OL,16,     Fshort-form content and Asian
-OL,17,     Fgovernments are trying to get
-OL,18,     Fpeople to read again.
+OL,5,G0432 BBC Inside Science
+OL,6,     FEurope's Gaia space telescope
+OL,7,     Fdelivers the greatest map of the
+OL,8,     Fmilky way ever made. Plus the
+OL,9,     Fvoice of the Nobel science prizes
+OL,10,     Fand the mathematics of encryption.
+OL,11,G0500 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G0506 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G0530 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VpppppppppppppppppppppppppppppppppG14/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -385,17 +387,22 @@ PN,23615
 SC,0015
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796388604
+OL,0,        ECIMSBWebfax 2   F236A1796433604
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0550 Sporting Witness
-OL,6,     FSir Michael Caine played football
-OL,7,     Fwith Pele and Sir Bobby Moore in
-OL,8,     Fthe film, Escape To Victory. It's
-OL,9,     Fthe tale of a football match in a
-OL,10,     Fprisoner of war camp in Nazi
-OL,11,     FGermany.
+OL,5,G0532 Asia Specific
+OL,6,     FPeople are ditching books for
+OL,7,     Fshort-form content and Asian
+OL,8,     Fgovernments are trying to get
+OL,9,     Fpeople to read again.
+OL,10,G0550 Sporting Witness
+OL,11,     FSir Michael Caine played football
+OL,12,     Fwith Pele and Sir Bobby Moore in
+OL,13,     Fthe film, Escape To Victory. It's
+OL,14,     Fthe tale of a football match in a
+OL,15,     Fprisoner of war camp in Nazi
+OL,16,     FGermany.
 OL,23,VpppppppppppppppppppppppppppppppppG15/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
