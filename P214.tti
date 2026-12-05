@@ -2,28 +2,27 @@ PN,21401
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1796462359
+OL,0,        ECIMSBWebfax 2   F214A1796473103
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G0900 The Saturday Show
-OL,6,     FGyles Brandreth, Kate Hammer and
-OL,7,     FJulie Fleeting join Amy Irons and
-OL,8,     FSteven Mill as they kick-off the
-OL,9,     Fweekend in style.
-OL,10,G1200 Off the Ball
-OL,11,     FThe most petty and ill-informed
-OL,12,     Ffootball show on radio.
-OL,13,G1400 Sportsound
-OL,14,     FScottish Premiership goal action
-OL,15,     Ffrom across the country.
-OL,16,G1455 Sportsound
-OL,17,     FLive football commentary of Celtic
-OL,18,     Fv St Johnstone in the Scottish
-OL,19,     FPremiership.
-OL,20,G1700 Sportsound
-OL,21,     FScottish Premiership goal action
-OL,22,     Ffrom across the country.
+OL,5,G1200 Off the Ball
+OL,6,     FThe most petty and ill-informed
+OL,7,     Ffootball show on radio.
+OL,8,G1400 Sportsound
+OL,9,     FScottish Premiership goal action
+OL,10,     Ffrom across the country.
+OL,11,G1455 Sportsound
+OL,12,     FLive football commentary of Celtic
+OL,13,     Fv St Johnstone in the Scottish
+OL,14,     FPremiership.
+OL,15,G1700 Sportsound
+OL,16,     FScottish Premiership goal action
+OL,17,     Ffrom across the country.
+OL,18,G1715 Sportsound
+OL,19,     FLive football commentary of St
+OL,20,     FMirren v Hearts in the Scottish
+OL,21,     FPremiership.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -31,24 +30,26 @@ PN,21402
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1796462359
+OL,0,        ECIMSBWebfax 2   F214A1796473103
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G1715 Sportsound
+OL,5,G1900 Sportsound
 OL,6,     FLive football commentary of St
 OL,7,     FMirren v Hearts in the Scottish
 OL,8,     FPremiership.
-OL,9,G1900 Sportsound
-OL,10,     FLive football commentary of St
-OL,11,     FMirren v Hearts in the Scottish
-OL,12,     FPremiership.
-OL,13,G1930 Take the Floor
-OL,14,     FGary celebrates the life and work
-OL,15,     Fof the late John Mason MBE, the
-OL,16,     Fco-founder, musical director and
-OL,17,     Fconductor of the Scottish Fiddle
-OL,18,     FOrchestra.
+OL,9,G1930 Take the Floor
+OL,10,     FGary celebrates the life and work
+OL,11,     Fof the late John Mason MBE, the
+OL,12,     Fco-founder, musical director and
+OL,13,     Fconductor of the Scottish Fiddle
+OL,14,     FOrchestra.
+OL,15,G2100 Piping Sounds
+OL,16,     FThe best in pipe music from
+OL,17,     FScotland and around the world.
+OL,18,     FThis week, Ewen features Angus
+OL,19,     FMacColl, Willie McCallum, Joey
+OL,20,     FAbarta and John Wilson.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -56,25 +57,19 @@ PN,21403
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1796462359
+OL,0,        ECIMSBWebfax 2   F214A1796473103
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G2100 Piping Sounds
-OL,6,     FThe best in pipe music from
-OL,7,     FScotland and around the world.
-OL,8,     FThis week, Ewen features Angus
-OL,9,     FMacColl, Willie McCallum, Joey
-OL,10,     FAbarta and John Wilson.
-OL,11,G2200 Roddy Hart's Mix Tape
-OL,12,     FRoddy soundtracks your Saturday
-OL,13,     Fnight with music from Del Amitri,
-OL,14,     FThe Rolling Stones, U2 and Dolly
-OL,15,     FParton. Plus a brand new Christmas
-OL,16,     Fsong from Brogeal and Rianne
-OL,17,     FDowney.
-OL,18,G0000 As BBC Radio 5 Live
-OL,19,     FJoining Radio 5 Live.
+OL,5,G2200 Roddy Hart's Mix Tape
+OL,6,     FRoddy soundtracks your Saturday
+OL,7,     Fnight with music from Del Amitri,
+OL,8,     FThe Rolling Stones, U2 and Dolly
+OL,9,     FParton. Plus a brand new Christmas
+OL,10,     Fsong from Brogeal and Rianne
+OL,11,     FDowney.
+OL,12,G0000 As BBC Radio 5 Live
+OL,13,     FJoining Radio 5 Live.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100

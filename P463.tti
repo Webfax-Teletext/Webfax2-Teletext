@@ -2,74 +2,53 @@ PN,46301
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1796469555
+OL,0,        ECIMSBWebfax 2   F463A1796473103
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
 OL,3,V}yyy5CSaturday
-OL,5,G1100 An tSeachtain le Mairin Ni Ghadhra
-OL,6,     FClar seachtainiuil, a riomhfaidh
-OL,7,     Fscealta na seachtaine: nuacht,
-OL,8,     Fpolaitiocht, cursai reatha go
-OL,9,     Fhaitiuil, go naisiunta agus ar fud
-OL,10,     Fna cruinne, le Mairin Ni Ghadhra
-OL,11,G1200 Priomhscealta na Nuachta agus na
-OL,12,G     Gaeltachta
-OL,13,     FPriomhscealta na Nuachta agus na
-OL,14,     FGaeltachta.
-OL,15,G1208 Togha agus Rogha
-OL,16,     FCeol agus iarratais a chur i
-OL,17,     Flathair ag Slaine Ni Chathallain,
-OL,18,     Fbeo o stiuideo Bhaile na nGall i
-OL,19,     FgContae Chiarrai.
-OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,5,G1208 Togha agus Rogha
+OL,6,     FCeol agus iarratais a chur i
+OL,7,     Flathair ag Slaine Ni Chathallain,
+OL,8,     Fbeo o stiuideo Bhaile na nGall i
+OL,9,     FgContae Chiarrai.
+OL,10,G1300 Nuacht a hAon
+OL,11,     FAn barr is deireanai nuachta
+OL,12,     Fnaisiunta, idirnaisiunta agus
+OL,13,     Faitiuil.
+OL,14,G1320 Togha agus Rogha
+OL,15,     FCeol agus iarratais a chur i
+OL,16,     Flathair ag Slaine Ni Chathallain,
+OL,17,     Fbeo o stiuideo Bhaile na nGall i
+OL,18,     FgContae Chiarrai.
+OL,19,G1400 Sport an tSathairn
+OL,20,     FFaisneis, tuairisci, torthai,
+OL,21,     Fanailis agus trachtaireacht ar
+OL,22,     Fchursai spoirt an tSathairn.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,464,250,301,140,0,100
 PN,46302
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1796469555
+OL,0,        ECIMSBWebfax 2   F463A1796473103
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
 OL,3,V}yyy5CSaturday
-OL,5,G1300 Nuacht a hAon
-OL,6,     FAn barr is deireanai nuachta
-OL,7,     Fnaisiunta, idirnaisiunta agus
-OL,8,     Faitiuil.
-OL,9,G1320 Togha agus Rogha
-OL,10,     FCeol agus iarratais a chur i
-OL,11,     Flathair ag Slaine Ni Chathallain,
-OL,12,     Fbeo o stiuideo Bhaile na nGall i
-OL,13,     FgContae Chiarrai.
-OL,14,G1400 Sport an tSathairn
-OL,15,     FFaisneis, tuairisci, torthai,
-OL,16,     Fanailis agus trachtaireacht ar
-OL,17,     Fchursai spoirt an tSathairn.
-OL,18,G1900 Blas
-OL,19,     FScealta beaga agus mora phobal na
-OL,20,     FGaeilge ar fud an tuaiscirt.
-OL,21,     FLeiriu de chuid BBC Gaeilge
-OL,23,VppppppppppppppppppppppppppppppppppG2/3
-OL,24,ANext PageBReg Radio CReg SportFShowreel
-FL,464,250,301,140,0,100
-PN,46303
-SC,0003
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1796469555
-OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
-OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CSaturday
-OL,5,G1930 Beo on gCuan
-OL,6,     FSraith ceolchoirmeacha taifeadta
-OL,7,     Fbeo i Stiuideo Cuan le plur na
-OL,8,     Fngrupai traidisiunta.
-OL,9,G2100 Rianta
-OL,10,     FClar ceoil ar linne, ceol na
-OL,11,     Fcruinne, ceolta nua agus ceolta
-OL,12,     Fnios sine.
-OL,13,G0000 Scoth na Seachtaine
-OL,14,     FScoth na Seachtaine
-OL,23,VppppppppppppppppppppppppppppppppppG3/3
+OL,5,G1900 Blas
+OL,6,     FScealta beaga agus mora phobal na
+OL,7,     FGaeilge ar fud an tuaiscirt.
+OL,8,     FLeiriu de chuid BBC Gaeilge
+OL,9,G1930 Beo on gCuan
+OL,10,     FSraith ceolchoirmeacha taifeadta
+OL,11,     Fbeo i Stiuideo Cuan le plur na
+OL,12,     Fngrupai traidisiunta.
+OL,13,G2100 Rianta
+OL,14,     FClar ceoil ar linne, ceol na
+OL,15,     Fcruinne, ceolta nua agus ceolta
+OL,16,     Fnios sine.
+OL,17,G0000 Scoth na Seachtaine
+OL,18,     FScoth na Seachtaine
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,464,250,301,140,0,100
