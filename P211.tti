@@ -1,49 +1,29 @@
-PN,21101
-SC,0001
+PN,21100
+SC,0000
 CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1796532538
+PS,8008
+OL,0,        ECIMSBWebfax 2   F211A1796534343
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0432 BBC Inside Science
-OL,6,     FEurope's Gaia space telescope
-OL,7,     Fdelivers the greatest map of the
-OL,8,     Fmilky way ever made. Plus the
-OL,9,     Fvoice of the Nobel science prizes
-OL,10,     Fand the mathematics of encryption.
-OL,11,G0500 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G0506 The Newsroom
-OL,15,     FThe world's Newsroom brings you
-OL,16,     Fglobal events as they happen.
-OL,17,G0530 BBC News Summary
-OL,18,     FThe latest two minute news summary
-OL,19,     Ffrom BBC World Service.
-OL,23,VppppppppppppppppppppppppppppppppppG1/2
-OL,24,ANext Page BNat Radio CNat Sport FRewind
-FL,212,200,300,120,0,100
-PN,21102
-SC,0002
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1796532538
-OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
-OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
-OL,3,V}yyy5CSaturday
-OL,5,G0532 Asia Specific
-OL,6,     FPeople are ditching books for
-OL,7,     Fshort-form content and Asian
-OL,8,     Fgovernments are trying to get
-OL,9,     Fpeople to read again.
-OL,10,G0550 Sporting Witness
-OL,11,     FSir Michael Caine played football
-OL,12,     Fwith Pele and Sir Bobby Moore in
-OL,13,     Fthe film, Escape To Victory. It's
-OL,14,     Fthe tale of a football match in a
-OL,15,     Fprisoner of war camp in Nazi
-OL,16,     FGermany.
-OL,23,VppppppppppppppppppppppppppppppppppG2/2
+OL,5,G0506 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0530 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0532 Asia Specific
+OL,12,     FPeople are ditching books for
+OL,13,     Fshort-form content and Asian
+OL,14,     Fgovernments are trying to get
+OL,15,     Fpeople to read again.
+OL,16,G0550 Sporting Witness
+OL,17,     FSir Michael Caine played football
+OL,18,     Fwith Pele and Sir Bobby Moore in
+OL,19,     Fthe film, Escape To Victory. It's
+OL,20,     Fthe tale of a football match in a
+OL,21,     Fprisoner of war camp in Nazi
+OL,22,     FGermany.
+OL,23,Vppppppppppppppppppppppppppppppppppppppp
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
