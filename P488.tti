@@ -2,12 +2,12 @@ PN,48801
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1796538105
+OL,0,        ECIMSBWebfax 2   F488A1796624474
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CMonday
-OL,5,G0000 Scoth na Seachtaine
-OL,6,     FScoth na Seachtaine
+OL,3,V}yyy5CTuesday
+OL,5,G0100 Scoth an Luain
+OL,6,     FScoth an Luain
 OL,7,G0700 Nead na Fuiseoige
 OL,8,     FClar ceoil a chur i lathair ag
 OL,9,     FGrainne Ni Dhomhnaill.
@@ -20,10 +20,6 @@ OL,15,G0900 Priomhscealta na Nuachta agus na
 OL,16,G     Gaeltachta
 OL,17,     FPriomhscealta na Nuachta agus na
 OL,18,     FGaeltachta.
-OL,19,G0915 Iris Aniar
-OL,20,     FClar irise a chur i lathair o
-OL,21,     Fcheannaras Raidio na Gaeltachta i
-OL,22,     FgCasla.
 OL,23,VppppppppppppppppppppppppppppppppppG1/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
@@ -31,26 +27,28 @@ PN,48802
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1796538105
+OL,0,        ECIMSBWebfax 2   F488A1796624474
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CMonday
-OL,5,G1015 Cuideachta Ceoil
-OL,6,     FClar ceoil a chur i lathair ag
-OL,7,     FEibhlin de Bhailis.
-OL,8,G1055 Tuairisc Spoirt
-OL,9,     FTuairisc Spoirt.
-OL,10,G1100 25 Bliain de Chor Ailigh
-OL,11,     FRinneadh ceiliuradh ar 25 bliain
-OL,12,     Fde Chor Ailigh, Leitir Ceanainn le
-OL,13,     Fgairid. Seoladh leabhar chun an
-OL,14,     Focaid a chomoradh agus beidh
-OL,15,     Fpiosai cainte on seoladh le
-OL,16,     Fcluinstin sa chlar seo.
-OL,17,G1200 Priomhscealta na Nuachta agus na
-OL,18,G     Gaeltachta
-OL,19,     FPriomhscealta na Nuachta agus na
-OL,20,     FGaeltachta.
+OL,3,V}yyy5CTuesday
+OL,5,G0915 Iris Aniar
+OL,6,     FBeidh Iris Aniar ag craoladh beo o
+OL,7,     FScoil Naisiunta Cholmcille, an
+OL,8,     FTulach, inniu, agus tus a chur le
+OL,9,     Fseasur na Nollag ar RTE Raidio na
+OL,10,     FGaeltachta.
+OL,11,G1015 Cuideachta Ceoil
+OL,12,     FClar ceoil a chur i lathair ag
+OL,13,     FEibhlin de Bhailis.
+OL,14,G1055 Tuairisc Spoirt
+OL,15,     FTuairisc Spoirt.
+OL,16,G1100 Barrscealta
+OL,17,     FClar irise a chur i lathair beo o
+OL,18,     Fstiuideo na nDoiri Beaga.
+OL,19,G1200 Priomhscealta na Nuachta agus na
+OL,20,G     Gaeltachta
+OL,21,     FPriomhscealta na Nuachta agus na
+OL,22,     FGaeltachta.
 OL,23,VppppppppppppppppppppppppppppppppppG2/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
@@ -58,10 +56,10 @@ PN,48803
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1796538105
+OL,0,        ECIMSBWebfax 2   F488A1796624474
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G1208 An Saol o Dheas
 OL,6,     FClar irise, a chur i lathair beo o
 OL,7,     FBhaile na nGall.
@@ -71,13 +69,12 @@ OL,10,     Fnaisiunta, idirnaisiunta agus
 OL,11,     Faitiuil.
 OL,12,G1400 Tuairisc Spoirt
 OL,13,     FTuairisc Spoirt.
-OL,14,G1405 Mar a Cheile Muid
-OL,15,     FTabharfar saothar Johnny Choil
-OL,16,     FMhaidhc chun cuimhne nuair a
-OL,17,     Fchraolfar caint a thug se nar
-OL,18,     Fcraoladh riamh roimhe seo chomh
-OL,19,     Fmaith leis an drama raidio 'Mar a
-OL,20,     FCheile Muid'.
+OL,14,G1405 Leagan Cainte
+OL,15,     FPle ar leaganacha cainte agus ar
+OL,16,     Fsheanfhocail faoi Chathaoirleacht
+OL,17,     FLiam Mhic Con Iomaire. Seo sraith
+OL,18,     Fclaracha a craoladh ar dtus sna
+OL,19,     Fnaochaidi.
 OL,23,VppppppppppppppppppppppppppppppppppG3/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
@@ -85,18 +82,18 @@ PN,48804
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1796538105
+OL,0,        ECIMSBWebfax 2   F488A1796624474
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CMonday
-OL,5,G1430 Coisir Cheoil
+OL,3,V}yyy5CTuesday
+OL,5,G1435 Coisir Cheoil
 OL,6,     FClar ceoil a chur i lathair ag
 OL,7,     FDonall Mac Ruairi o stiuideo na
 OL,8,     FnDoiri Beaga, i nDun na nGall.
 OL,9,G1700 Tus Aite
 OL,10,     FClar cursai reatha agus nuachta a
-OL,11,     Fchur i lathair ag Aonghus O
-OL,12,     FLochlainn.
+OL,11,     Fchur i lathair ag Fachtna O
+OL,12,     FDrisceoil.
 OL,13,G1755 Tuairisc Spoirt
 OL,14,     FTuairisc Spoirt.
 OL,15,G1800 Nuacht a Se
@@ -113,23 +110,24 @@ PN,48805
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1796538105
+OL,0,        ECIMSBWebfax 2   F488A1796624474
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G1900 Ceol Binn o na Beanna
 OL,6,     FCeol traidisiunta den scoth, idir
 OL,7,     Fsean agus nua a chur i lathair ag
 OL,8,     FNeansai Ni Choisdealbha.
-OL,9,G2100 An Bothar go Nashville
-OL,10,     FSraith faoi na hamhranaithe is mo
-OL,11,     Fle ra sa cheol tire le Jo Ni
-OL,12,     FCheide.
-OL,13,G2300 An Taobh Tuathail
-OL,14,     FCeol nua eagsuil do chach, a chur
-OL,15,     Fi lathair ag Cian O Ciobhain.
-OL,16,G0100 Scoth an Luain
-OL,17,     FScoth an Luain
+OL,9,G2100 Ri-Ra ar RnaG
+OL,10,     FCeol agus amhrain o na cairteanna,
+OL,11,     Far Ri-Ra ar RnaG, ag cur tus
+OL,12,     Fbriomhar le craoladh Anocht FM i
+OL,13,     Frith na seachtaine.
+OL,14,G2200 An Taobh Tuathail
+OL,15,     FCeol nua eagsuil do chach, a chur
+OL,16,     Fi lathair ag Cian O Ciobhain.
+OL,17,G0000 Scoth na Mairte
+OL,18,     FScoth na Mairte
 OL,23,VppppppppppppppppppppppppppppppppppG5/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
