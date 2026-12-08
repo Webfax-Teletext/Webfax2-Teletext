@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,16 +24,16 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FSocial media ban will be 'emergency
-OL,6,Fbrake' for online harms, government
-OL,7,FsaysA08-Dec
-OL,8,G
-OL,9,G107FWorld on borrowed time with AI
-OL,10,Fsafety, Microsoft warnsA08-Dec
+OL,5,G106FWorld on borrowed time with AI
+OL,6,Fsafety, Microsoft warnsA08-Dec
+OL,7,G
+OL,8,G107FSocial media ban will be 'emergency
+OL,9,Fbrake' for online harm to children,
+OL,10,Fgovernment saysA08-Dec
 OL,11,G
 OL,12,G108FRetail giant Woolworths and
 OL,13,FAustralia Post hit by suspected
@@ -53,22 +53,24 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ASocial media ban will be 'emergency
-OL,4,Abrake' for online harms, government
-OL,5,Asays
-OL,6,
-OL,7,FForcing under-16s off social media will
-OL,8,Fact as an "emergency brake" on the
-OL,9,Fonline harms they currently face, the
-OL,10,FCulture Secretary has said.
-OL,12,FLisa Nandy made the comments in
-OL,13,FParliament following the announcement
-OL,14,Fthat children will be banned from
-OL,15,Fnumerous popular platforms from
-OL,16,FWednesday 26 May.
+OL,3,AWorld on borrowed time with AI safety,
+OL,4,AMicrosoft warns
+OL,5,
+OL,6,FMicrosoft is calling for urgent global
+OL,7,Faction to reduce the risks posed by AI,
+OL,8,Fwarning the BBC that unchecked the tech
+OL,9,Fcould cause problems such as a
+OL,10,Fcyber-attack on a city's water supply
+OL,11,Fas soon as 2027.
+OL,13,FThis year has seen concerns about AI
+OL,14,Frapidly escalate, with fears it could
+OL,15,Fbreak the encryption that protects data
+OL,16,Fonline, fuel a new wave of damaging
+OL,17,Fcyber-attacks or even end humanity
+OL,18,Fitself.
 OL,23,APub: 08-DecQppppppppppppppppppppppG3/18
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,107,105,200,160,0,100
@@ -76,12 +78,57 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AWorld on borrowed time with AI safety,
+OL,4,AMicrosoft warns
+OL,5,
+OL,6,FThe leading AI firms have indicated
+OL,7,Fthey favour tighter regulation but US
+OL,8,FPresident Donald Trump has dismissed
+OL,9,Fthe idea.
+OL,11,F"I think if we stay on our current
+OL,12,Fcourse, if we continue to do too
+OL,13,Flittle, then we're increasingly living
+OL,14,Fon some borrowed time," Microsoft
+OL,15,FPresident Brad Smith told BBC News.
+OL,23,APub: 08-DecQppppppppppppppppppppppG4/18
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ASocial media ban will be 'emergency
-OL,4,Abrake' for online harms, government
-OL,5,Asays
+OL,4,Abrake' for online harm to children,
+OL,5,Agovernment says
+OL,6,
+OL,7,FForcing under-16s off social media will
+OL,8,Fact as an "emergency brake" on the
+OL,9,Fonline harms they currently face, the
+OL,10,Fculture secretary has said.
+OL,12,FLisa Nandy made the comments in
+OL,13,FParliament following the announcement
+OL,14,Fthat children will be banned from
+OL,15,Fnumerous popular platforms from
+OL,16,FWednesday 26 May.
+OL,23,APub: 08-DecQppppppppppppppppppppppG5/18
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,108,105,200,160,0,100
+PN,11906
+SC,0006
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796752503
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,ASocial media ban will be 'emergency
+OL,4,Abrake' for online harm to children,
+OL,5,Agovernment says
 OL,6,
 OL,7,FNandy directed part of her comments
 OL,8,Ftowards the bereaved parents who have
@@ -94,52 +141,6 @@ OL,15,Fservices in total, including TikTok,
 OL,16,FYouTube and Instagram, could meet its
 OL,17,Fcriteria and become unavailable to
 OL,18,Fchildren.
-OL,23,APub: 08-DecQppppppppppppppppppppppG4/18
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11905
-SC,0005
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AWorld on borrowed time with AI safety,
-OL,4,AMicrosoft warns
-OL,5,
-OL,6,FMicrosoft is calling for urgent global
-OL,7,Faction to reduce the risks posed by AI,
-OL,8,Fwarning the power of the technology is
-OL,9,Fcurrently "moving faster than its
-OL,10,Fsafety".
-OL,12,FThis year has seen concerns about AI
-OL,13,Frapidly escalate, with fears it could
-OL,14,Fbreak the encryption that protects data
-OL,15,Fonline, fuel a new wave of damaging
-OL,16,Fcyber-attacks or even end humanity
-OL,17,Fitself.
-OL,19,FThe leading AI firms have indicated
-OL,20,Fthey favour tighter regulation but US
-OL,21,FPresident Donald Trump has dismissed
-OL,22,Fthe idea.
-OL,23,APub: 08-DecQppppppppppppppppppppppG5/18
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11906
-SC,0006
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AWorld on borrowed time with AI safety,
-OL,4,AMicrosoft warns
-OL,5,
-OL,6,F"I think if we stay on our current
-OL,7,Fcourse, if we continue to do too
-OL,8,Flittle, then we're increasingly living
-OL,9,Fon some borrowed time," Microsoft
-OL,10,FPresident Brad Smith told BBC News.
 OL,23,APub: 08-DecQppppppppppppppppppppppG6/18
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,108,105,200,160,0,100
@@ -147,7 +148,7 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARetail giant Woolworths and Australia
@@ -174,7 +175,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARetail giant Woolworths and Australia
@@ -191,7 +192,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -220,7 +221,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ALauren Laverne to step down as Desert
@@ -247,7 +248,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ABatman and Daredevil comic book author
@@ -257,8 +258,8 @@ OL,6,FFrank Miller, the cartoonist and comic
 OL,7,Fbook writer who wrote stories for the
 OL,8,FBatman and Daredevil series has died at
 OL,9,Fthe age of 69.
-OL,11,FMiller, best known for his works like
-OL,12,FSin City and 300, died from
+OL,11,FMiller, best known for his works
+OL,12,Fincluding Sin City and 300, died from
 OL,13,Fatherosclerotic cardiovascular disease,
 OL,14,Fhis family said in a statement.
 OL,16,F"My little brother showed me how dreams
@@ -271,7 +272,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ABatman and Daredevil comic book author
@@ -289,7 +290,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AI'm A Celebrity 2026 winner crowned in
@@ -314,7 +315,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AI'm A Celebrity 2026 winner crowned in
@@ -332,7 +333,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CTuesday
@@ -360,7 +361,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CTuesday
@@ -387,7 +388,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CTuesday
@@ -413,7 +414,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796752146
+OL,0,        ECIMSBWebfax 2   F119A1796752503
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CTuesday
