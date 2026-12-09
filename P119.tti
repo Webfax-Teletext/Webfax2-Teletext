@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,28 +24,28 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FNI numbers stolen in Hargreaves
-OL,6,FLansdown cyber attackA09-Dec
-OL,7,G
-OL,8,G107FAI warning from doctors as families
-OL,9,Fblame ChatGPT for sons' deathsA08-Dec
-OL,10,G
-OL,11,G108FAnthropic tries to block Claude AI
-OL,12,Ffrom being used to crack security
-OL,13,FsystemsA09-Dec
-OL,14,G
-OL,15,G109FTikTok first company to be fined
-OL,16,Funder Australia's social media ban
-OL,17,A09-Dec
+OL,5,G106FMegaspeed denies links to man
+OL,6,Faccused of diverting Nvidia chips to
+OL,7,FChinaA09-Dec
+OL,8,G
+OL,9,G107FBusinesses told to patch systems
+OL,10,Fover vulnerability in Microsoft
+OL,11,FsoftwareA09-Dec
+OL,12,G
+OL,13,G108FNI numbers stolen in Hargreaves
+OL,14,FLansdown cyber attackA09-Dec
+OL,15,G
+OL,16,G109FAI warning from doctors as families
+OL,17,Fblame ChatGPT for sons' deathsA08-Dec
 OL,18,G
-OL,19,G110FHacking suspects face online curbs
-OL,20,Fin UK cyber crime action planA09-Dec
-OL,21,G
-OL,22,F
+OL,19,G110FAnthropic tries to block Claude AI
+OL,20,Ffrom being used to crack security
+OL,21,FsystemsA09-Dec
+OL,22,G
 OL,23,QppppppppppppppppppppppppppppppppppG2/18
 OL,24,ANext PageB  CultureC Nat RadioF  Rewind
 FL,106,160,200,120,0,100
@@ -53,7 +53,80 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AMegaspeed denies links to man accused
+OL,4,Aof diverting Nvidia chips to China
+OL,5,
+OL,6,FMegaspeed has denied it has any ties to
+OL,7,Fa man accused of smuggling billions of
+OL,8,Fdollars worth of Nvidia chips into
+OL,9,FChina.
+OL,11,FThe Singaporean technology firm is at
+OL,12,Fthe centre of the ongoing scandal
+OL,13,Fsurrounding Nvidia and its chief
+OL,14,Fexecutive Jensen Huang - who had an
+OL,15,Faffair with its former executive, a
+OL,16,Fsuspected Chinese intelligence asset.
+OL,18,FUS federal attorneys on Monday charged
+OL,19,Fa Chinese national, Shuwei "Sam" Shao,
+OL,20,Fwith diverting Nvidia chips on behalf
+OL,21,Fof Megaspeed for the benefit of its
+OL,22,Fcustomers in China.
+OL,23,APub: 09-DecQppppppppppppppppppppppG3/18
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11904
+SC,0004
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796838915
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AMegaspeed denies links to man accused
+OL,4,Aof diverting Nvidia chips to China
+OL,5,
+OL,6,FTan Yong Pong, Megaspeed's chairman and
+OL,7,Fchief executive, rejected the claims,
+OL,8,Fsaying the firm had "never authorized
+OL,9,FShao to act on its behalf in any
+OL,10,Fcapacity".
+OL,23,APub: 09-DecQppppppppppppppppppppppG4/18
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796838915
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,ABusinesses told to patch systems over
+OL,4,Avulnerability in Microsoft software
+OL,5,
+OL,6,FBusinesses in the UK have been told to
+OL,7,Ftake "immediate action" over a
+OL,8,F"critical vulnerability" with a
+OL,9,FMicrosoft software platform.
+OL,11,FThe National Cyber Security Centre said
+OL,12,Fthe weakness with Microsoft.Net
+OL,13,FFramework could allow malicious actors
+OL,14,Fto remotely execute code on a computer.
+OL,16,FIt said it was aware of "active
+OL,17,Fexploitation" of the vulnerability.
+OL,19,FMicrosoft has told customers to apply
+OL,20,Fthe latest security update to servers
+OL,21,Frunning affected versions of.Net "as
+OL,22,Fsoon as possible".
+OL,23,APub: 09-DecQppppppppppppppppppppppG5/18
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,108,105,200,160,0,100
+PN,11906
+SC,0006
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ANI numbers stolen in Hargreaves
@@ -69,14 +142,14 @@ OL,13,Fand investments were "safe". Other
 OL,14,Fpersonal information of some clients,
 OL,15,Fincluding names and dates of birth,
 OL,16,Fhave been accessed.
-OL,23,APub: 09-DecQppppppppppppppppppppppG3/18
+OL,23,APub: 09-DecQppppppppppppppppppppppG6/18
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11904
-SC,0004
+FL,109,105,200,160,0,100
+PN,11907
+SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ANI numbers stolen in Hargreaves
@@ -93,78 +166,6 @@ OL,14,Ffirm found "no evidence" that "bank
 OL,15,Faccount details, copies of identity
 OL,16,Fdocuments, or client passwords" were
 OL,17,Fstolen.
-OL,23,APub: 09-DecQppppppppppppppppppppppG4/18
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11905
-SC,0005
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AAI warning from doctors as families
-OL,4,Ablame ChatGPT for sons' deaths
-OL,5,
-OL,6,FWarning: This article contains details
-OL,7,Fsome readers may find distressing
-OL,9,FSenior doctors have warned of their
-OL,10,F"real concerns" about people using AI
-OL,11,Fto get advice on physical or mental
-OL,12,Fhealth.
-OL,14,FThe president of the Royal College of
-OL,15,FGPs said chatbots can give "seemingly
-OL,16,Fconvincing" diagnoses that are
-OL,17,Finaccurate or harmful.
-OL,19,FIt comes as two families have told the
-OL,20,FBBC about the role they claim ChatGPT
-OL,21,Fplayed in their sons' deaths.
-OL,23,APub: 08-DecQppppppppppppppppppppppG5/18
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11906
-SC,0006
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AAnthropic tries to block Claude AI from
-OL,4,Abeing used to crack security systems
-OL,5,
-OL,6,FArtificial intelligence (AI) giant
-OL,7,FAnthropic has announced safety measures
-OL,8,Fto try to stop its Claude models from
-OL,9,Fbeing used to find ways to break into
-OL,10,Fcrucial digital security systems.
-OL,12,FAnthropic and rival OpenAI have both
-OL,13,Frecently warned that AI could be used
-OL,14,Fto target newly discovered
-OL,15,Fvulnerabilities across the internet and
-OL,16,Fcalled for urgent action.
-OL,18,FSam McCandlish, Anthropic's chief
-OL,19,Farchitect, said that AI's capabilities
-OL,20,Fin maths and cryptography were
-OL,21,F"improving rapidly" and its safeguards
-OL,22,F"need to keep pace".
-OL,23,APub: 09-DecQppppppppppppppppppppppG6/18
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,109,105,200,160,0,100
-PN,11907
-SC,0007
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AAnthropic tries to block Claude AI from
-OL,4,Abeing used to crack security systems
-OL,5,
-OL,6,FCryptography uses complex maths to
-OL,7,Fprotect data from unauthorised access,
-OL,8,Fincluding information stored or
-OL,9,Ftransmitted by banking apps and online
-OL,10,Fdatabases.
 OL,23,APub: 09-DecQppppppppppppppppppppppG7/18
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,109,105,200,160,0,100
@@ -172,7 +173,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -201,7 +202,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ACouncils warn adding BBC levy to
@@ -229,7 +230,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ACouncils warn adding BBC levy to
@@ -247,7 +248,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ADiana's iconic 'revenge dress' sells
@@ -261,11 +262,11 @@ OL,11,FSotheby's had expected it to fetch up
 OL,12,Fto $300,000 (#230,000) - with fees, the
 OL,13,Fauction house says the buyer will pay
 OL,14,F$7.1m (#5.5m)
-OL,16,FThe auction house says there were 10
-OL,17,Fbidders and the winner is an
-OL,18,Finstitution that will "preserve its
-OL,19,Fhistorical heritage" - a Glasgow-based
-OL,20,Fcouple paid #39,098 for it back in 1997
+OL,16,FIt says there were 10 bidders and the
+OL,17,Fwinner is an institution that will
+OL,18,F"preserve its historical heritage" - a
+OL,19,FGlasgow-based couple paid #39,098 for
+OL,20,Fit back in 1997
 OL,23,APub: 09-DecQpppppppppppppppppppppG11/18
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,163,160,200,105,0,100
@@ -273,25 +274,27 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ADiana's iconic 'revenge dress' sells
 OL,4,Afor $5.8m at New York auction
 OL,5,
-OL,6,FThe strapless evening dress was worn by
-OL,7,Fthe late princess to a dinner in 1994,
-OL,8,Fhours after the then-Prince Charles
-OL,9,Fadmitted to an affair during their
-OL,10,Fmarriage
-OL,12,FPrincess Diana's arrival at the event
-OL,13,Fthat night became a cultural sensation,
-OL,14,Fcementing the dress in history - take a
-OL,15,Fcloser look at the dress
-OL,17,FDid the princess intend for it to make
-OL,18,Fa statement? Her stylist and private
-OL,19,Fsecretary have offered differing
-OL,20,Faccounts
+OL,6,FThey will donate a portion of the
+OL,7,Fearnings to the Royal Edinburgh
+OL,8,FHospital via the NHS Lothian Charity -
+OL,9,Fthe charity director says they're
+OL,10,F"excited to see the positive impact it
+OL,11,Fwill have on patients"
+OL,13,FThe strapless evening dress was worn by
+OL,14,Fthe late princess to a dinner in 1994,
+OL,15,Fhours after the then-Prince Charles
+OL,16,Fadmitted to an affair during their
+OL,17,Fmarriage
+OL,19,FPrincess Diana's arrival at the event
+OL,20,Fthat night became a cultural sensation,
+OL,21,Fcementing the dress in history - take a
+OL,22,Fcloser look at the dress
 OL,23,APub: 09-DecQpppppppppppppppppppppG12/18
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,163,160,200,105,0,100
@@ -299,7 +302,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,A'Please keep the secrets of Avengers:
@@ -322,7 +325,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,A'Please keep the secrets of Avengers:
@@ -349,7 +352,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CWednesday
@@ -373,7 +376,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CWednesday
@@ -402,7 +405,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CWednesday
@@ -428,7 +431,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796838547
+OL,0,        ECIMSBWebfax 2   F119A1796838915
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CWednesday
