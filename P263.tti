@@ -1,16 +1,53 @@
-PN,26300
-SC,0000
+PN,26301
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F263A1796779223
+PS,c008
+OL,0,        ECIMSBWebfax 2   F263A1796797275
 OL,1,Vzssssss{0Ww;js%7+ jzjjjkkj;jsj;jsjjijs
 OL,2,Vupp=wfff5W-.*,%-. ***.****.*,**(.**&*,
-OL,3,V}yyy5CTuesday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CWednesday
+OL,5,G0600 Kofi Smiles
+OL,6,     FBreakfast with a smile.
+OL,7,G1000 Carla Greene
+OL,8,     FCarla entertains through
+OL,9,     Fmid-morning with conversation,
+OL,10,     Fyour stories and The Rewind.
+OL,11,G1400 Richard Stead on BBC Radio
+OL,12,G     Humberside
+OL,13,     FEntertainment through the
+OL,14,     Fafternoon and updates on the day's
+OL,15,     Fevents with Richard.
+OL,16,G1800 Humberside Sport
+OL,17,     FLeo Joslin has the big local sport
+OL,18,     Fstories and build up to
+OL,19,     FScunthorpe's evening game.
+OL,20,G1900 Humberside Sport
+OL,21,     FOllie Turner has the build up to
+OL,22,     FScunthorpe United v Fylde.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,264,250,301,140,0,100
+PN,26302
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F263A1796797275
+OL,1,Vzssssss{0Ww;js%7+ jzjjjkkj;jsj;jsjjijs
+OL,2,Vupp=wfff5W-.*,%-. ***.****.*,**(.**&*,
+OL,3,V}yyy5CWednesday
+OL,5,G1940 Humberside Sport Live
+OL,6,     FCoverage of Scunthorpe United v
+OL,7,     FFylde in the National League.
+OL,8,     FKick-off at 7.45pm.
+OL,9,G2200 The Late Show
+OL,10,     FBecky chats to a filmmaker who
+OL,11,     Flanded a movie star via social
+OL,12,     Fmedia.
+OL,13,G0100 Weekday overnights with BBC Radio
+OL,14,G     5 Live
+OL,15,     FLocal BBC Radio joins BBC Radio 5
+OL,16,     FLive through the night on a
+OL,17,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,264,250,301,140,0,100
