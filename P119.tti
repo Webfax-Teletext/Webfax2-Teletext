@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,12 +24,12 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FUK investigates breach appearing to
-OL,6,Fexpose royals and ex-PMs' passports
+OL,5,G106FHarry, Meghan and ex-PMs' passports
+OL,6,Fappear to have been exposed in breach
 OL,7,A11-Dec
 OL,8,G
 OL,9,G107FWho is Time Person of The Year
@@ -53,11 +53,11 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AUK investigates breach appearing to
-OL,4,Aexpose royals and ex-PMs' passports
+OL,3,AHarry, Meghan and ex-PMs' passports
+OL,4,Aappear to have been exposed in breach
 OL,5,
 OL,6,FThe government has said it is "urgently
 OL,7,Finvestigating" after a security
@@ -78,11 +78,11 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AUK investigates breach appearing to
-OL,4,Aexpose royals and ex-PMs' passports
+OL,3,AHarry, Meghan and ex-PMs' passports
+OL,4,Aappear to have been exposed in breach
 OL,5,
 OL,6,FRedacted documents he shared also
 OL,7,Fincluded those appearing to belong to
@@ -100,7 +100,7 @@ PN,11905
 SC,0005
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AWho is Time Person of The Year Dario
@@ -125,7 +125,7 @@ PN,11906
 SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AWho is Time Person of The Year Dario
@@ -146,7 +146,7 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AWhy packaging is becoming collectable
@@ -172,7 +172,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AWhy packaging is becoming collectable
@@ -186,23 +186,23 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G161FJustice: 'We made more music for
-OL,6,FGTA 6 than all our previous albums
-OL,7,Fcombined'A11-Dec
-OL,8,G
-OL,9,G162FDon McLean, singer of American Pie,
-OL,10,Fdies at 81A10-Dec
+OL,5,G161FDon McLean, singer of American Pie,
+OL,6,Fdies at 81A10-Dec
+OL,7,G
+OL,8,G162FJustice: 'We made more music for
+OL,9,FGTA 6 than all our previous albums
+OL,10,Fcombined'A11-Dec
 OL,11,G
-OL,12,G163FTributes pour in for TV presenter
-OL,13,FEamonn Holmes after he dies aged 67
-OL,14,A10-Dec
+OL,12,G163FGTA 6 sweeps 2027 Game Awards...
+OL,13,Fand Lady Gaga makes a surprise
+OL,14,FappearanceA11-Dec
 OL,15,G
-OL,16,G164FEamonn Holmes: The Belfast charmer
-OL,17,Fwho made broadcasting look effortless
+OL,16,G164FTributes pour in for TV presenter
+OL,17,FEamonn Holmes after he dies aged 67
 OL,18,A10-Dec
 OL,19,G
 OL,20,F
@@ -215,51 +215,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
-OL,1,W5j 5Q7+j 55"k#j 5w;js1
-OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,AJustice: 'We made more music for GTA 6
-OL,4,Athan all our previous albums combined'
-OL,5,
-OL,6,FIt's a chilly, overcast November
-OL,7,Fafternoon in Paris, and Xavier de
-OL,8,FRosnay and Gaspard Auge of Justice
-OL,9,Farrive at the synth-strewn Motorbass
-OL,10,FStudio determinedly wearing sunglasses.
-OL,12,FYou'd expect nothing less from the
-OL,13,Fstylishly nonchalant duo - one of the
-OL,14,Fbiggest dance acts in the world.
-OL,16,FBut today they have good reason to
-OL,17,Fshield their eyes, having just flown in
-OL,18,Ffrom a festival in Miami marking the
-OL,19,Flaunch of Grand Theft Auto Vl.
-OL,23,APub: 11-DecQpppppppppppppppppppppG10/19
-OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,162,160,200,105,0,100
-PN,11911
-SC,0011
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
-OL,1,W5j 5Q7+j 55"k#j 5w;js1
-OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,AJustice: 'We made more music for GTA 6
-OL,4,Athan all our previous albums combined'
-OL,5,
-OL,6,FThe latest edition of the crime-satire
-OL,7,Fvideo game was lauded by critics as a
-OL,8,F"masterpiece" on its arrival.
-OL,9,FFinancially-speaking, it was the
-OL,10,Fbiggest launch in entertainment
-OL,11,Fhistory.
-OL,23,APub: 11-DecQpppppppppppppppppppppG11/19
-OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,162,160,200,105,0,100
-PN,11912
-SC,0012
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ADon McLean, singer of American Pie,
@@ -280,14 +236,14 @@ OL,19,Fstatement said. "His extraordinary
 OL,20,Ftalent, timeless music, and enduring
 OL,21,Flegacy will continue to inspire
 OL,22,Fgenerations to come."
-OL,23,APub: 10-DecQpppppppppppppppppppppG12/19
+OL,23,APub: 10-DecQpppppppppppppppppppppG10/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
-FL,163,160,200,105,0,100
-PN,11913
-SC,0013
+FL,162,160,200,105,0,100
+PN,11911
+SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ADon McLean, singer of American Pie,
@@ -296,55 +252,104 @@ OL,5,
 OL,6,FHe died of cardiac arrest brought on by
 OL,7,Fcomplications of heart disease, the
 OL,8,Fstatement added.
-OL,23,APub: 10-DecQpppppppppppppppppppppG13/19
+OL,23,APub: 10-DecQpppppppppppppppppppppG11/19
+OL,24,ANext PageBCultureC Nat RadioFTechnology
+FL,162,160,200,105,0,100
+PN,11912
+SC,0012
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796973914
+OL,1,W5j 5Q7+j 55"k#j 5w;js1
+OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
+OL,3,AJustice: 'We made more music for GTA 6
+OL,4,Athan all our previous albums combined'
+OL,5,
+OL,6,FIt's a chilly, overcast November
+OL,7,Fafternoon in Paris, and Xavier de
+OL,8,FRosnay and Gaspard Auge of Justice
+OL,9,Farrive at the synth-strewn Motorbass
+OL,10,FStudio determinedly wearing sunglasses.
+OL,12,FYou'd expect nothing less from the
+OL,13,Fstylishly nonchalant duo - one of the
+OL,14,Fbiggest dance acts in the world.
+OL,16,FBut today they have good reason to
+OL,17,Fshield their eyes, having just flown in
+OL,18,Ffrom a festival in Miami marking the
+OL,19,Flaunch of Grand Theft Auto Vl.
+OL,23,APub: 11-DecQpppppppppppppppppppppG12/19
+OL,24,ANext PageBCultureC Nat RadioFTechnology
+FL,163,160,200,105,0,100
+PN,11913
+SC,0013
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1796973914
+OL,1,W5j 5Q7+j 55"k#j 5w;js1
+OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
+OL,3,AJustice: 'We made more music for GTA 6
+OL,4,Athan all our previous albums combined'
+OL,5,
+OL,6,FThe latest edition of the crime-satire
+OL,7,Fvideo game was lauded by critics as a
+OL,8,F"masterpiece" on its arrival.
+OL,9,FFinancially-speaking, it was the
+OL,10,Fbiggest launch in entertainment
+OL,11,Fhistory.
+OL,23,APub: 11-DecQpppppppppppppppppppppG13/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,163,160,200,105,0,100
 PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,ATributes pour in for TV presenter
-OL,4,AEamonn Holmes after he dies aged 67
+OL,3,AGTA 6 sweeps 2027 Game Awards... and
+OL,4,ALady Gaga makes a surprise appearance
 OL,5,
-OL,6,FTributes have poured in for one of the
-OL,7,FUK's best-known breakfast and daytime
-OL,8,FTV presenters Eamonn Holmes who has
-OL,9,Fdied aged 67.
-OL,11,FBelfast-born Holmes co-presented ITV's
-OL,12,Fbreakfast programme GMTV from 1993 to
-OL,13,F2005, before presenting Sunrise on Sky
-OL,14,FNews between 2005 and 2016.
-OL,16,FHe also co-hosted ITV's This Morning
-OL,17,Fwith then-partner Ruth Langsford from
-OL,18,F2006 to 2021, and from 2022 anchored
-OL,19,Fthe breakfast show on GB News.
-OL,23,APub: 10-DecQpppppppppppppppppppppG14/19
+OL,6,FGrand Theft Auto 6 has been named game
+OL,7,Fof the year at this year's Game Awards.
+OL,9,FThe blockbuster dominated the ceremony
+OL,10,Fin Los Angeles, picking up eight prizes
+OL,11,Fit was nominated for, including best
+OL,12,Fscore and music, best narrative and
+OL,13,Fbest audio design.
+OL,15,FActress Manni L Perez won the best
+OL,16,Fperformance award for her portrayal of
+OL,17,FLucia, one of the game's two
+OL,18,Fprotagonists and praised developer
+OL,19,FRockstar games for the "human" effort
+OL,20,Fbehind the record-breaking success.
+OL,23,APub: 11-DecQpppppppppppppppppppppG14/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,164,160,200,105,0,100
 PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
-OL,3,ATributes pour in for TV presenter
-OL,4,AEamonn Holmes after he dies aged 67
+OL,3,AGTA 6 sweeps 2027 Game Awards... and
+OL,4,ALady Gaga makes a surprise appearance
 OL,5,
-OL,6,FIn April 2026, the network announced
-OL,7,Fthat Holmes had suffered a stroke and
-OL,8,Fwas recovering in hospital.
-OL,23,APub: 10-DecQpppppppppppppppppppppG15/19
+OL,6,FAs ever, The Game Awards was also
+OL,7,Fpacked with reveals and teases for
+OL,8,Fupcoming releases, including a remake
+OL,9,Fof The Simpsons: Hit and Run, a
+OL,10,FBioshock sequel, and details of Lady
+OL,11,FGaga's surprise role in the upcoming
+OL,12,FWitcher 4.
+OL,23,APub: 11-DecQpppppppppppppppppppppG15/19
 OL,24,ANext PageBCultureC Nat RadioFTechnology
 FL,164,160,200,105,0,100
 PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CFriday
@@ -370,7 +375,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CFriday
@@ -398,7 +403,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CFriday
@@ -426,7 +431,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1796973557
+OL,0,        ECIMSBWebfax 2   F119A1796973914
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CFriday
