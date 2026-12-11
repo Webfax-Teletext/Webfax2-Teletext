@@ -2,11 +2,11 @@ PN,24101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F241A1796970079
+OL,0,        ECIMSBWebfax 2   F241A1796995190
 OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
 OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
 OL,3,V}yyy5CSaturday
-OL,5,G0000 As BBC Radio 5 Live
+OL,5,G0300 As BBC Radio 5 Live
 OL,6,     FSee listings for BBC Radio 5 Live
 OL,7,     Fon BBC Sounds.
 OL,8,G0700 Radio Wales Breakfast
@@ -29,7 +29,7 @@ PN,24102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F241A1796970079
+OL,0,        ECIMSBWebfax 2   F241A1796995190
 OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
 OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
 OL,3,V}yyy5CSaturday
@@ -42,13 +42,15 @@ OL,10,     FLive Challenge Cup rugby
 OL,11,     Fcommentary of Sharks v Scarlets.
 OL,12,     FKick-off 5.30pm.
 OL,13,G1945 Bethan Elfyn
-OL,14,     FTop tunes, classic and new, for
-OL,15,     Fyour Saturday night. Plus the
-OL,16,     FWales Mix.
-OL,17,G2100 BBC Introducing with Adam Walton
-OL,18,     FThe best in new Welsh music,
-OL,19,     Fexclusive sessions, interviews and
-OL,20,     Fdemos.
+OL,14,     FBethan shares highlights of 2026
+OL,15,     Fwith a special Best of the Year
+OL,16,     FWales Mix, plus standout live
+OL,17,     Fmusic moments from Melin Melyn and
+OL,18,     FDafydd Owain.
+OL,19,G2100 BBC Introducing with Adam Walton
+OL,20,     FAdam shares a live set from Joe
+OL,21,     FWebb Trio and Lacross Club stop by
+OL,22,     Ffor a chat.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,242,200,300,120,0,100
@@ -56,7 +58,7 @@ PN,24103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F241A1796970079
+OL,0,        ECIMSBWebfax 2   F241A1796995190
 OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
 OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
 OL,3,V}yyy5CSaturday

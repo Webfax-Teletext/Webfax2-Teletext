@@ -2,7 +2,7 @@ PN,23601
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -31,7 +31,7 @@ PN,23602
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -59,7 +59,7 @@ PN,23603
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -86,7 +86,7 @@ PN,23604
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -98,14 +98,15 @@ OL,9,G1200 BBC News
 OL,10,     FThe latest five minute news
 OL,11,     Fbulletin from BBC World Service.
 OL,12,G1206 World Questions
-OL,13,     FGermany has long been famous for
-OL,14,     Fits stability and strong economic
-OL,15,     Foutput but as voters shift towards
-OL,16,     Fthe political extremes, what is
-OL,17,     Fnext for Germany?
-OL,18,G1300 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,13,     FAs voters shift towards the
+OL,14,     Fpolitical extremes, what is next
+OL,15,     Ffor Germany?
+OL,16,G1300 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
+OL,19,G1306 Newshour
+OL,20,     FInterviews, news and analysis of
+OL,21,     Fthe day's global events.
 OL,23,VppppppppppppppppppppppppppppppppppG4/14
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -113,26 +114,26 @@ PN,23605
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1306 Newshour
-OL,6,     FInterviews, news and analysis of
-OL,7,     Fthe day's global events.
-OL,8,G1400 BBC News
-OL,9,     FThe latest five minute news
-OL,10,     Fbulletin from BBC World Service.
-OL,11,G1406 Sportsworld
-OL,12,     FLive sport from around the world
-OL,13,     Fwith news, interviews and
-OL,14,     Fanalysis.
-OL,15,G1800 BBC News
-OL,16,     FThe latest five minute news
-OL,17,     Fbulletin from BBC World Service.
-OL,18,G1806 The Newsroom
-OL,19,     FThe world's Newsroom brings you
-OL,20,     Fglobal events as they happen.
+OL,5,G1400 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1406 Sportsworld
+OL,9,     FLive sport from around the world
+OL,10,     Fwith news, interviews and
+OL,11,     Fanalysis.
+OL,12,G1800 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1806 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G1830 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG5/14
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -140,27 +141,24 @@ PN,23606
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1830 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G1832 Inheritance
-OL,9,     F7/10. Gianni is forced to look for
-OL,10,     Fa new heir to take on a struggling
-OL,11,     FFiat, after the Agnelli family is
-OL,12,     Fhit by tragedy.
-OL,13,G1850 Sporting Witness
-OL,14,     FWhen Lithuanian Valdas Dambrauskas
-OL,15,     Fwon money on his country's
-OL,16,     Fequivalent of Who Wants to Be a
-OL,17,     FMillionaire, he used it to
-OL,18,     Fkick-start his coaching career.
-OL,19,G1900 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G1832 Inheritance
+OL,6,     F7/10. Gianni is forced to look for
+OL,7,     Fa new heir to take on a struggling
+OL,8,     FFiat, after the Agnelli family is
+OL,9,     Fhit by tragedy.
+OL,10,G1850 Sporting Witness
+OL,11,     FWhen Lithuanian Valdas Dambrauskas
+OL,12,     Fwon money on his country's
+OL,13,     Fequivalent of Who Wants to Be a
+OL,14,     FMillionaire, he used it to
+OL,15,     Fkick-start his coaching career.
+OL,16,G1900 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG6/14
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -168,7 +166,7 @@ PN,23607
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -195,7 +193,7 @@ PN,23608
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -224,7 +222,7 @@ PN,23609
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -252,7 +250,7 @@ PN,23610
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -281,7 +279,7 @@ PN,23611
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -307,7 +305,7 @@ PN,23612
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
@@ -319,14 +317,16 @@ OL,9,G0300 BBC News
 OL,10,     FThe latest five minute news
 OL,11,     Fbulletin from BBC World Service.
 OL,12,G0306 World Questions
-OL,13,     FGermany has long been famous for
-OL,14,     Fits stability and strong economic
-OL,15,     Foutput but as voters shift towards
-OL,16,     Fthe political extremes, what is
-OL,17,     Fnext for Germany?
-OL,18,G0400 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,13,     FAs voters shift towards the
+OL,14,     Fpolitical extremes, what is next
+OL,15,     Ffor Germany?
+OL,16,G0400 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
+OL,19,G0406 From Our Own Correspondent
+OL,20,     FInsight, wit and analysis from BBC
+OL,21,     Fcorrespondents, journalists and
+OL,22,     Fwriters from around the world.
 OL,23,VpppppppppppppppppppppppppppppppppG12/14
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -334,27 +334,26 @@ PN,23613
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0406 From Our Own Correspondent
-OL,6,     FInsight, wit and analysis from BBC
-OL,7,     Fcorrespondents, journalists and
-OL,8,     Fwriters from around the world.
-OL,9,G0430 BBC News Summary
-OL,10,     FThe latest two minute news summary
-OL,11,     Ffrom BBC World Service.
-OL,12,G0432 BBC Inside Science
-OL,13,     FNews from the 2026 American
-OL,14,     FGeophysical Union meeting
-OL,15,     Fincluding Arctic temperature data,
-OL,16,     Fa new lunar rover design, and how
-OL,17,     Fcicadas use pure maths in more
-OL,18,     Fways than we thought.
-OL,19,G0500 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G0430 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0432 BBC Inside Science
+OL,9,     FNews from the 2026 American
+OL,10,     FGeophysical Union meeting
+OL,11,     Fincluding Arctic temperature data,
+OL,12,     Fa new lunar rover design, and how
+OL,13,     Fcicadas use pure maths in more
+OL,14,     Fways than we thought.
+OL,15,G0500 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,18,G0506 The Newsroom
+OL,19,     FThe world's Newsroom brings you
+OL,20,     Fglobal events as they happen.
 OL,23,VpppppppppppppppppppppppppppppppppG13/14
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,237,200,300,120,0,100
@@ -362,20 +361,20 @@ PN,23614
 SC,0014
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F236A1796970080
+OL,0,        ECIMSBWebfax 2   F236A1796995191
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0506 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0530 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0532 Asia Specific
-OL,12,     FEssential insights and
-OL,13,     Fconversations on the stories
-OL,14,     Fshaping the Asia-Pacific region.
+OL,5,G0530 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0532 Asia Specific
+OL,9,     F'Kidults', a term coined to
+OL,10,     Fdescribe adults who buy and play
+OL,11,     Fkids toys, are growing in numbers.
+OL,12,     FWhy do toys have such a grip on
+OL,13,     Fadults and what makes certain toys
+OL,14,     Fevergreen?
 OL,15,G0550 Sporting Witness
 OL,16,     FWhen Lithuanian Valdas Dambrauskas
 OL,17,     Fwon money on his country's
