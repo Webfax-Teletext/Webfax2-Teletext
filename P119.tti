@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,12 +24,12 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FRyanair reports data breach
-OL,6,Faffecting 500,000 passengersA11-Dec
+OL,5,G106FRyanair and Jet2 hit by data breach
+OL,6,Fon 575,000 passengersA11-Dec
 OL,7,G
 OL,8,G107FJensen Huang was unsure if he had
 OL,9,Fsecurity clearance. How is that
@@ -53,26 +53,23 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ARyanair reports data breach affecting
-OL,4,A500,000 passengers
+OL,3,ARyanair and Jet2 hit by data breach on
+OL,4,A575,000 passengers
 OL,5,
-OL,6,FRyanair, Gumtree, and Wizz Air have
-OL,7,Fbecome the latest companies to report
-OL,8,Fthat customer data has been compromised
-OL,9,Fin a cyber-security incident.
-OL,11,FThe low-cost Irish airline Ryanair said
-OL,12,Fon Friday that a data breach at
-OL,13,Fthird-party payment service APEXX had
+OL,6,FRyanair and Jet2 are among the latest
+OL,7,Fcompanies to have been hit a
+OL,8,Fcyber-security incident where customer
+OL,9,Fdata has been compromised.
+OL,11,FLow-cost Irish airline Ryanair said on
+OL,12,FFriday that a data breach at
+OL,13,Fthird-party payment service Apexx had
 OL,14,Faffected the personal information of
 OL,15,Fabout 500,000 passengers, but no
 OL,16,Fpayment information had been accessed,
 OL,17,Fit said.
-OL,19,FUK sales platform Gumtree also reported
-OL,20,Fa "cyber-security incident" on Friday
-OL,21,Faffecting private customer information.
 OL,23,APub: 11-DecQppppppppppppppppppppppG3/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,107,105,200,160,0,100
@@ -80,18 +77,22 @@ PN,11904
 SC,0004
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,ARyanair reports data breach affecting
-OL,4,A500,000 passengers
+OL,3,ARyanair and Jet2 hit by data breach on
+OL,4,A575,000 passengers
 OL,5,
-OL,6,FThe breaches follow multiple similar
-OL,7,Fproblems, including several days of
-OL,8,Fdisruption at the Department for Work
-OL,9,Fand Pensions last month, and a string
-OL,10,Fof other events in the UK and worldwide
-OL,11,Fsince.
+OL,6,FJet2 said 75,000 customers had their
+OL,7,F"limited personal data" impacted, while
+OL,8,F23 customers - who have all been
+OL,9,Fcontacted - had payment details
+OL,10,Faccessed.
+OL,12,FApexx confirmed to the BBC it had
+OL,13,Fidentified a "security incident" that
+OL,14,Fhad affected Ryanair and Jet2
+OL,15,Fcustomers, but said it was "quickly
+OL,16,Fcontained".
 OL,23,APub: 11-DecQppppppppppppppppppppppG4/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,107,105,200,160,0,100
@@ -99,7 +100,7 @@ PN,11905
 SC,0005
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang was unsure if he had
@@ -126,7 +127,7 @@ PN,11906
 SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang was unsure if he had
@@ -145,7 +146,7 @@ PN,11907
 SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AHarry, Meghan and ex-PMs' passports
@@ -168,7 +169,7 @@ PN,11908
 SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AHarry, Meghan and ex-PMs' passports
@@ -193,7 +194,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -222,7 +223,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AGod, drugs and rock 'n' roll - the true
@@ -250,7 +251,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059948
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AGod, drugs and rock 'n' roll - the true
@@ -275,7 +276,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AJustice: 'We made more music for GTA 6
@@ -300,7 +301,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AJustice: 'We made more music for GTA 6
@@ -319,7 +320,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AGTA 6 sweeps 2026 Game Awards... and
@@ -345,7 +346,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AGTA 6 sweeps 2026 Game Awards... and
@@ -365,7 +366,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CSaturday
@@ -394,7 +395,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CSaturday
@@ -419,7 +420,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CSaturday
@@ -445,7 +446,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797059949
+OL,0,        ECIMSBWebfax 2   F119A1797062100
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CSaturday
