@@ -2,85 +2,123 @@ PN,48801
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1797005975
+OL,0,        ECIMSBWebfax 2   F488A1797056427
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CSaturday
-OL,5,G0000 Scoth na hAoine
-OL,6,     FScoth na hAoine
-OL,7,G0730 Beal Maidine
+OL,3,V}yyy5CSunday
+OL,5,G0000 Scoth na Seachtaine
+OL,6,     FScoth na Seachtaine
+OL,7,G0800 Beal Maidine
 OL,8,     FClar ceoil a chur i lathair ag
-OL,9,     FCaoimhin O Se.
-OL,10,G0900 Rogha na Seachtaine
-OL,11,     FSuil siar ar scothchraoladh na
-OL,12,     Fseachtaine le Jo Ni Cheide.
-OL,13,G1000 Cas Ceirnin
-OL,14,     FCeol agus iarratais, a chur i
-OL,15,     Flathair ag Padraig O Braonain.
-OL,16,G1100 An tSeachtain le Mairin Ni Ghadhra
-OL,17,     FClar seachtainiuil, a riomhfaidh
-OL,18,     Fscealta na seachtaine: nuacht,
-OL,19,     Fpolaitiocht, cursai reatha go
-OL,20,     Fhaitiuil, go naisiunta agus ar fud
-OL,21,     Fna cruinne, le Mairin Ni Ghadhra
-OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,9,     FNeansai Ni Choisdealbha.
+OL,10,G1000 Priomhscealta na Nuachta agus na
+OL,11,G     Gaeltachta
+OL,12,     FPriomhscealta na Nuachta agus na
+OL,13,     FGaeltachta.
+OL,14,G1008 Cartlann Bhothar na Leinsi
+OL,15,     FGlortha o chartlann Bhothar na
+OL,16,     FLeinsi idir chaint, cheol, spoirt,
+OL,17,     Ffiliocht, leachtai agus go leor
+OL,18,     Feile.
+OL,23,VppppppppppppppppppppppppppppppppppG1/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
 PN,48802
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1797005975
+OL,0,        ECIMSBWebfax 2   F488A1797056427
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CSaturday
-OL,5,G1200 Priomhscealta na Nuachta agus na
-OL,6,G     Gaeltachta
-OL,7,     FPriomhscealta na Nuachta agus na
-OL,8,     FGaeltachta.
-OL,9,G1208 Togha agus Rogha
-OL,10,     FCeol agus iarratais a chur i
-OL,11,     Flathair ag Dara O Cinneide, beo o
-OL,12,     Fstiuideo Bhaile na nGall i gContae
-OL,13,     FChiarrai.
-OL,14,G1300 Nuacht a hAon
-OL,15,     FAn barr is deireanai nuachta
-OL,16,     Fnaisiunta, idirnaisiunta agus
-OL,17,     Faitiuil.
-OL,18,G1320 Togha agus Rogha
-OL,19,     FCeol agus iarratais a chur i
-OL,20,     Flathair ag Dara O Cinneide, beo o
-OL,21,     Fstiuideo Bhaile na nGall i gContae
-OL,22,     FChiarrai.
-OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,3,V}yyy5CSunday
+OL,5,G1040 Focal ar Fhocal
+OL,6,     FSa tsraith claracha cartlainne
+OL,7,     F'Focar ar Fhocal' cloisfidh muid
+OL,8,     Fsleachta on leabhar 'Mo Bhealach
+OL,9,     FFhein' a scriobh Seosamh Mac
+OL,10,     FGrianna a leamh ag Noel O
+OL,11,     FGallchoir.
+OL,12,G1100 Aifreann an Domhnaigh
+OL,13,     FAifreann an Domhnaigh o Eaglais
+OL,14,     FDhraighnean i bparoiste Sord,
+OL,15,     FBaile Atha Cliath.
+OL,16,G1145 Togha agus Rogha
+OL,17,     FClar iarratais cheoil agus amhrain
+OL,18,     Fa chur i lathair beo o stiuideo
+OL,19,     FChasla gach maidin Domhnaigh.
+OL,23,VppppppppppppppppppppppppppppppppppG2/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
 PN,48803
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1797005975
+OL,0,        ECIMSBWebfax 2   F488A1797056427
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CSaturday
-OL,5,G1400 Sport an tSathairn
-OL,6,     FFaisneis, tuairisci, torthai,
-OL,7,     Fanailis agus trachtaireacht ar
-OL,8,     Fchursai spoirt an tSathairn.
-OL,9,G1900 Blas
-OL,10,     FScealta beaga agus mora phobal na
-OL,11,     FGaeilge ar fud an tuaiscirt.
-OL,12,     FLeiriu de chuid BBC Gaeilge
-OL,13,G1930 Beo on gCuan
-OL,14,     FSraith ceolchoirmeacha taifeadta
-OL,15,     Fbeo i Stiuideo Cuan le plur na
-OL,16,     Fngrupai traidisiunta.
-OL,17,G2100 Rianta
-OL,18,     FClar ceoil ar linne, ceol na
-OL,19,     Fcruinne, ceolta nua agus ceolta
-OL,20,     Fnios sine.
-OL,21,G0000 Scoth na Seachtaine
-OL,22,     FScoth na Seachtaine
-OL,23,VppppppppppppppppppppppppppppppppppG3/3
+OL,3,V}yyy5CSunday
+OL,5,G1300 Nuacht a hAon
+OL,6,     FAn barr is deireanai nuachta
+OL,7,     Fnaisiunta, idirnaisiunta agus
+OL,8,     Faitiuil.
+OL,9,G1315 Togha agus Rogha
+OL,10,     FClar iarratais cheoil agus amhrain
+OL,11,     Fa chur i lathair beo o stiuideo
+OL,12,     FChasla gach maidin Domhnaigh.
+OL,13,G1350 Sport an Lae
+OL,14,     FTuairisci, torthai agus anailis ar
+OL,15,     Fchursai spoirt an lae.
+OL,16,G1800 Nuacht a Se
+OL,17,     FAn barr is deireanai nuachta
+OL,18,     Fnaisiunta, idirnaisiunta agus
+OL,19,     Faitiuil.
+OL,23,VppppppppppppppppppppppppppppppppppG3/5
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,489,250,301,140,0,100
+PN,48804
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F488A1797056427
+OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
+OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
+OL,3,V}yyy5CSunday
+OL,5,G1830 An Cuinne Dana
+OL,6,     FSpleachadh ar na healaiona le
+OL,7,     FTristan Rosenstock, idir
+OL,8,     Fdhramaiocht, litriocht, scannain
+OL,9,     Fis ceol. Agallaimh le
+OL,10,     Fmorealaiontoiri na tire,
+OL,11,     Fleirmheasanna, agus go leor eile.
+OL,12,G1900 Eist le Seo
+OL,13,     FClar ceol agus amhrain Ultacha a
+OL,14,     Fchur i lathair ag Brian Danny
+OL,15,     FMinnie O Domhnaill.
+OL,16,G2000 An Braon Gaelach
+OL,17,     FClar ceoil a chur i lathair ag
+OL,18,     FNicole Ni Dhubhshlaine.
+OL,23,VppppppppppppppppppppppppppppppppppG4/5
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,489,250,301,140,0,100
+PN,48805
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F488A1797056427
+OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
+OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
+OL,3,V}yyy5CSunday
+OL,5,G2100 Tequila Tire
+OL,6,     FSa tsraith seo cloistear an chuid
+OL,7,     Fis fearr de cheol tire, as Eirinn,
+OL,8,     FMeiricea, Ceanada, an Bhreatain
+OL,9,     Fagus nios faide o bhaile.
+OL,10,G2300 Siulach Scealach
+OL,11,     FSeanchas, scealaiocht agus leargas
+OL,12,     Far oidhreacht na Gaeilge ar Radio
+OL,13,     FEireann on chead la anall.
+OL,14,G0000 Scoth na Seachtaine
+OL,15,     FScoth na Seachtaine
+OL,23,VppppppppppppppppppppppppppppppppppG5/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
