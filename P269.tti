@@ -1,16 +1,75 @@
-PN,26900
-SC,0000
+PN,26901
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F269A1797124756
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1797142900
 OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
 OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
-OL,3,V}yyy5CSaturday
-OL,5,G0100 Weekend overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekend.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CSunday
+OL,5,G0600 Fiona Mills on BBC Radio
+OL,6,G     Lincolnshire
+OL,7,     FFiona has a bright start to your
+OL,8,     Fday and gardening with Doug and
+OL,9,     FPaul after 9.
+OL,10,G1000 Sean Dunderdale on BBC Radio
+OL,11,G     Lincolnshire
+OL,12,     FSean livens up your weekend with
+OL,13,     Fgreat guests, conversation and
+OL,14,     Fmusic.
+OL,15,G1300 Hope and Glory: Pre-match
+OL,16,     FAll the build-up and interviews
+OL,17,     Fahead of Lincoln City and our
+OL,18,     Fother teams' matches.
+OL,19,G1400 Hope and Glory: Live
+OL,20,     FCoverage of Lincoln City v Norwich
+OL,21,     FCity in the Championship. Kick-off
+OL,22,     Fat 2pm. NOT online.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,270,250,301,140,0,100
+PN,26902
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1797142900
+OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
+OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
+OL,3,V}yyy5CSunday
+OL,5,G1600 Hope and Glory: Analysis
+OL,6,     FMatch reports, manager and player
+OL,7,     Finterviews, and your views on
+OL,8,     Ftoday's games.
+OL,9,G1700 The Make a Difference Show
+OL,10,     FGaby Roslin talks to some amazing
+OL,11,     Fpeople making a difference where
+OL,12,     Fwe live.
+OL,13,G1800 Lincolnshire Farmwatch
+OL,14,     FYour weekly round-up of rural life
+OL,15,     Fin Lincolnshire with Sean
+OL,16,     FDunderdale.
+OL,17,G1900 Tim Walker's Folk
+OL,18,     FThe best folk music from
+OL,19,     FLincolnshire and beyond with Tim
+OL,20,     FWalker.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,270,250,301,140,0,100
+PN,26903
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1797142900
+OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
+OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
+OL,3,V}yyy5CSunday
+OL,5,G2200 The Late Show
+OL,6,     FDean talks to a cancer survivor
+OL,7,     Fbacking family genetic screening.
+OL,8,G0100 Weekday overnights with BBC Radio
+OL,9,G     5 Live
+OL,10,     FLocal BBC Radio joins BBC Radio 5
+OL,11,     FLive through the night on a
+OL,12,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,270,250,301,140,0,100
