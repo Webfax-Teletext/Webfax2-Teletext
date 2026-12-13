@@ -2,7 +2,7 @@ PN,11901
 SC,0001
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W|4|h4|||h||4|||h||4|4|
 OL,2,W5j5u3jz%u3jz5ou?C        Teletext
 OL,3,W5j57qjk47!jk5~7}C      on the web
@@ -24,27 +24,27 @@ PN,11902
 SC,0002
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,GMAIN STORIESAfrom BBC News
-OL,5,G106FRyanair and Jet2 hit by data breach
-OL,6,Fon 575,000 passengersA11-Dec
+OL,5,G106FShould India's bank customers be
+OL,6,Fworried about their money?A13-Dec
 OL,7,G
-OL,8,G107FJensen Huang was unsure if he had
-OL,9,Fsecurity clearance. How is that
-OL,10,Fpossible?A11-Dec
-OL,11,G
-OL,12,G108FHarry, Meghan and ex-PMs' passports
-OL,13,Fappear to have been exposed in breach
-OL,14,A11-Dec
-OL,15,G
-OL,16,G109FFlaws exposed by an 'ethical
-OL,17,Fhacker' highlight increasingly
-OL,18,Ffragile-looking cyber systemsA11-Dec
-OL,19,G
-OL,20,G110FAcorn Computers co-founder Chris
-OL,21,FCurry dies aged 80A11-Dec
+OL,8,G107FRyanair and Jet2 hit by data breach
+OL,9,Fon 575,000 passengersA11-Dec
+OL,10,G
+OL,11,G108FJensen Huang was unsure if he had
+OL,12,Fsecurity clearance. How is that
+OL,13,Fpossible?A11-Dec
+OL,14,G
+OL,15,G109FHarry, Meghan and ex-PMs' passports
+OL,16,Fappear to have been exposed in breach
+OL,17,A11-Dec
+OL,18,G
+OL,19,G110FFlaws exposed by an 'ethical
+OL,20,Fhacker' highlight increasingly
+OL,21,Ffragile-looking cyber systemsA11-Dec
 OL,22,G
 OL,23,QppppppppppppppppppppppppppppppppppG2/19
 OL,24,ANext PageB  CultureC Nat RadioF  Rewind
@@ -53,7 +53,59 @@ PN,11903
 SC,0003
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AShould India's bank customers be
+OL,4,Aworried about their money?
+OL,5,
+OL,6,F"The news about cyber-threats and scams
+OL,7,Ffrom around the world is worrying. I
+OL,8,Fwonder how safe our money is in the
+OL,9,Fbanks," said Navin (name changed), a
+OL,10,Fretired banker himself.
+OL,12,FWhile many of his peers opted to
+OL,13,Fconsolidate their banking with a single
+OL,14,Finstitution after retirement for
+OL,15,Fconvenience, Navin has retained
+OL,16,Faccounts with several banks as a
+OL,17,Fsafeguard against unforeseen
+OL,18,Feventualities.
+OL,23,APub: 13-DecQppppppppppppppppppppppG3/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11904
+SC,0004
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1797206163
+OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
+OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
+OL,3,AShould India's bank customers be
+OL,4,Aworried about their money?
+OL,5,
+OL,6,F"The realisation that cyber-threats to
+OL,7,Fbanks and digital scams are real is
+OL,8,Fhappening to people now...I wonder if
+OL,9,Four banking system is strong enough to
+OL,10,Fwithstand these risks," he said.
+OL,12,FLast month, Indian government agencies,
+OL,13,Fthe Indian Cybercrime Coordination
+OL,14,FCentre (I4C) and the Indian Computer
+OL,15,FEmergency Response Team (CERT-In),
+OL,16,Fwarned banks, non-banking financial
+OL,17,Fcompanies and fintech firms that
+OL,18,Fartificial intelligence-powered attacks
+OL,19,Fcould target payment systems at machine
+OL,20,Fspeed by exploiting security gaps.
+OL,23,APub: 13-DecQppppppppppppppppppppppG4/19
+OL,24,ANext PageBTechnologyC Nat RadioFCulture
+FL,107,105,200,160,0,100
+PN,11905
+SC,0005
+CT,25,T
+PS,c000
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARyanair and Jet2 hit by data breach on
@@ -70,14 +122,14 @@ OL,14,Fabout 500,000 passengers, but no
 OL,15,Fpayment information had been accessed.
 OL,16,FVirgin Atlantic had about 100 customers
 OL,17,Faffected.
-OL,23,APub: 11-DecQppppppppppppppppppppppG3/19
+OL,23,APub: 11-DecQppppppppppppppppppppppG5/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11904
-SC,0004
+FL,108,105,200,160,0,100
+PN,11906
+SC,0006
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,ARyanair and Jet2 hit by data breach on
@@ -93,14 +145,14 @@ OL,13,Fidentified a "security incident" that
 OL,14,Fhad affected Ryanair and Jet2
 OL,15,Fcustomers, but said it was "quickly
 OL,16,Fcontained".
-OL,23,APub: 11-DecQppppppppppppppppppppppG4/19
+OL,23,APub: 11-DecQppppppppppppppppppppppG6/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,107,105,200,160,0,100
-PN,11905
-SC,0005
+FL,108,105,200,160,0,100
+PN,11907
+SC,0007
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang was unsure if he had
@@ -120,14 +172,14 @@ OL,18,FNvidia, into turmoil, it has
 OL,19,Fpotentially given China access to
 OL,20,Fcomputer technology that the US
 OL,21,Fconsiders crucial to national security.
-OL,23,APub: 11-DecQppppppppppppppppppppppG5/19
+OL,23,APub: 11-DecQppppppppppppppppppppppG7/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11906
-SC,0006
+FL,109,105,200,160,0,100
+PN,11908
+SC,0008
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
 OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
 OL,3,AJensen Huang was unsure if he had
@@ -139,54 +191,6 @@ OL,8,Fcomputer in the presence of his
 OL,9,Fmistress. He kept the relationship
 OL,10,Fsecret from everyone, including the US
 OL,11,Fgovernment.
-OL,23,APub: 11-DecQppppppppppppppppppppppG6/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,108,105,200,160,0,100
-PN,11907
-SC,0007
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AHarry, Meghan and ex-PMs' passports
-OL,4,Aappear to have been exposed in breach
-OL,5,
-OL,6,FA US security researcher has released
-OL,7,Fphotos online which appear to be
-OL,8,Fredacted passports belonging to
-OL,9,Fhigh-profile figures, including the
-OL,10,FDuke and Duchess of Sussex.
-OL,12,FEaton Zveare told the BBC he had
-OL,13,Fexploited flaws in six countries'
-OL,14,Fimmigration systems to access the
-OL,15,Fdetails of millions of people, adding
-OL,16,Fthese weaknesses had now been fixed.
-OL,23,APub: 11-DecQppppppppppppppppppppppG7/19
-OL,24,ANext PageBTechnologyC Nat RadioFCulture
-FL,109,105,200,160,0,100
-PN,11908
-SC,0008
-CT,25,T
-PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
-OL,1,W5j 5Q#7!wsj#%uzj#57kj  7kjc1uz
-OL,2,W//%*// //%Q % -,*,%%** %-.*,$-.*,%,. (,
-OL,3,AHarry, Meghan and ex-PMs' passports
-OL,4,Aappear to have been exposed in breach
-OL,5,
-OL,6,FHe also shared passports appearing to
-OL,7,Fbelong to former prime ministers Sir
-OL,8,FTony Blair and Boris Johnson, which he
-OL,9,Fsaid he accessed through Nigeria, and
-OL,10,Fvisa applications for French President
-OL,11,FEmmanuel Macron and OpenAI founder Sam
-OL,12,FAltman.
-OL,14,FNigeria said it had strengthened its
-OL,15,Fsystems after the 2025 breach, while
-OL,16,FPrime Minister Andy Burnham said the
-OL,17,Fhack had "implications for British
-OL,18,Fsecurity".
 OL,23,APub: 11-DecQppppppppppppppppppppppG8/19
 OL,24,ANext PageBTechnologyC Nat RadioFCulture
 FL,109,105,200,160,0,100
@@ -194,7 +198,7 @@ PN,11909
 SC,0009
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,GMAIN STORIESAfrom BBC News
@@ -223,7 +227,7 @@ PN,11910
 SC,0010
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ALacey Turner quit Strictly with
@@ -250,7 +254,7 @@ PN,11911
 SC,0011
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ALacey Turner quit Strictly with
@@ -268,7 +272,7 @@ PN,11912
 SC,0012
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ATV actor Lee Majors dies aged 87
@@ -296,7 +300,7 @@ PN,11913
 SC,0013
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,ATV actor Lee Majors dies aged 87
@@ -312,7 +316,7 @@ PN,11914
 SC,0014
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AMerit in BBC being funded by everyone
@@ -340,7 +344,7 @@ PN,11915
 SC,0015
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,W5j 5Q7+j 55"k#j 5w;js1
 OL,2,W//%*// //%Q-.*,%-,* *,%%**,$ ,,,,,,,,,,
 OL,3,AMerit in BBC being funded by everyone
@@ -360,7 +364,7 @@ PN,11916
 SC,0016
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k "5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.  %V,,,,,,
 OL,3,V}yyy5CSunday
@@ -386,7 +390,7 @@ PN,11917
 SC,0017
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. *,$V,,,,,
 OL,3,V}yyy5CSunday
@@ -410,7 +414,7 @@ PN,11918
 SC,0018
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
 OL,3,V}yyy5CSunday
@@ -435,7 +439,7 @@ PN,11919
 SC,0019
 CT,25,T
 PS,c000
-OL,0,        ECIMSBWebfax 2   F119A1797205792
+OL,0,        ECIMSBWebfax 2   F119A1797206163
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k jp4
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-.   %V,,,,,
 OL,3,V}yyy5CSunday
