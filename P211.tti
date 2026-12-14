@@ -2,28 +2,25 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
-OL,5,G0606 Newsday
+OL,5,G0706 Newsday
 OL,6,     FLive news, business and sport from
 OL,7,     Faround the world.
-OL,8,G0700 BBC News
+OL,8,G0800 BBC News
 OL,9,     FThe latest five minute news
 OL,10,     Fbulletin from BBC World Service.
-OL,11,G0706 Newsday
-OL,12,     FLive news, business and sport from
-OL,13,     Faround the world.
-OL,14,G0800 BBC News
-OL,15,     FThe latest five minute news
-OL,16,     Fbulletin from BBC World Service.
-OL,17,G0806 The Interview
-OL,18,     FBooking.com CEO Glenn Fogel on how
-OL,19,     Frising fuel costs and higher
-OL,20,     Fairfares are weakening demand for
-OL,21,     Finternational travel, as domestic
-OL,22,     Ftourism grows faster.
+OL,11,G0806 The Interview
+OL,12,     FBooking.com CEO Glenn Fogel on how
+OL,13,     Frising fuel costs and higher
+OL,14,     Fairfares are weakening demand for
+OL,15,     Finternational travel, as domestic
+OL,16,     Ftourism grows faster.
+OL,17,G0830 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG1/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -31,27 +28,27 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
-OL,5,G0830 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0832 Business Daily
-OL,9,     FAs the US tightens restrictions on
-OL,10,     Fadvanced AI chips, Ed Butler
-OL,11,     Fexplores how China is investing in
-OL,12,     Frobotics, drone taxis and other
-OL,13,     Fhigh-tech industries to stay
-OL,14,     Fcompetitive.
-OL,15,G0850 Witness History
-OL,16,     FOn 12 December 1901, Italian
-OL,17,     Finventor Guglielmo Marconi sent
-OL,18,     Fthe world's first transatlantic
-OL,19,     Fwireless message - a radio signal
-OL,20,     Ffrom Poldhu, in England, to St
-OL,21,     FJohn's, in Canada.
+OL,5,G0832 Business Daily
+OL,6,     FAs the US tightens restrictions on
+OL,7,     Fadvanced AI chips, Ed Butler
+OL,8,     Fexplores how China is investing in
+OL,9,     Frobotics, drone taxis and other
+OL,10,     Fhigh-tech industries to stay
+OL,11,     Fcompetitive.
+OL,12,G0850 Witness History
+OL,13,     FOn 12 December 1901, Italian
+OL,14,     Finventor Guglielmo Marconi sent
+OL,15,     Fthe world's first transatlantic
+OL,16,     Fwireless message - a radio signal
+OL,17,     Ffrom Poldhu, in England, to St
+OL,18,     FJohn's, in Canada.
+OL,19,G0900 BBC News
+OL,20,     FThe latest five minute news
+OL,21,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG2/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -59,28 +56,25 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
-OL,5,G0900 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0906 The Newsroom
-OL,9,     FThe world's Newsroom brings you
-OL,10,     Fglobal events as they happen.
-OL,11,G0930 BBC News Summary
-OL,12,     FThe latest two minute news summary
-OL,13,     Ffrom BBC World Service.
-OL,14,G0932 CrowdScience
-OL,15,     FIs sand a solid or a liquid?
-OL,16,     FCrowdScience listener Samuel in
-OL,17,     FUganda has observed it behaving
-OL,18,     Flike both - so is sand a solid, or
-OL,19,     Fis the answer more fluid?
-OL,20,G1000 BBC News
-OL,21,     FThe latest five minute news
-OL,22,     Fbulletin from BBC World Service.
+OL,5,G0906 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0930 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0932 CrowdScience
+OL,12,     FIs sand a solid or a liquid?
+OL,13,     FCrowdScience listener Samuel in
+OL,14,     FUganda has observed it behaving
+OL,15,     Flike both - so is sand a solid, or
+OL,16,     Fis the answer more fluid?
+OL,17,G1000 BBC News
+OL,18,     FThe latest five minute news
+OL,19,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG3/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -88,7 +82,7 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -116,7 +110,7 @@ PN,21105
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -145,7 +139,7 @@ PN,21106
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -173,7 +167,7 @@ PN,21107
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -196,7 +190,7 @@ PN,21108
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -225,7 +219,7 @@ PN,21109
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -251,7 +245,7 @@ PN,21110
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -278,7 +272,7 @@ PN,21111
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -307,7 +301,7 @@ PN,21112
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -334,7 +328,7 @@ PN,21113
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -358,7 +352,7 @@ PN,21114
 SC,0014
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -386,7 +380,7 @@ PN,21115
 SC,0015
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -414,7 +408,7 @@ PN,21116
 SC,0016
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -441,7 +435,7 @@ PN,21117
 SC,0017
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -470,7 +464,7 @@ PN,21118
 SC,0018
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
@@ -497,7 +491,7 @@ PN,21119
 SC,0019
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797229325
+OL,0,        ECIMSBWebfax 2   F211A1797232811
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CMonday
