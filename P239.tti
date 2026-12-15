@@ -2,10 +2,10 @@ PN,23901
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1797229326
+OL,0,        ECIMSBWebfax 2   F239A1797315653
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
+OL,3,V}yyy5CWednesday
 OL,5,G0600 Radio Scotland Breakfast
 OL,6,     FNews from across Scotland and the
 OL,7,     Fworld, plus sport, weather,
@@ -19,9 +19,6 @@ OL,14,G1200 Lunchtime Live
 OL,15,     FNews updates from Scotland and
 OL,16,     Fbeyond, plus all your lunchtime
 OL,17,     Fsport, travel and weather.
-OL,18,G1330 Radio Scotland Afternoons
-OL,19,     FThe best music, guests and arts
-OL,20,     Fcoverage.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
@@ -29,26 +26,27 @@ PN,23902
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1797229326
+OL,0,        ECIMSBWebfax 2   F239A1797315653
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
-OL,5,G1600 Drivetime
-OL,6,     FBreaking down the day's talking
-OL,7,     Fpoints with comment and opinion,
-OL,8,     Fplus sport, travel and weather.
-OL,9,G1800 Get It On with Bryan Burnett
-OL,10,     FThe big countdown is on, and
-OL,11,     Ftonight, we want to compile the
-OL,12,     Fultimate Christmas playlist. Which
-OL,13,     Ffestive song gets a 10 out of 10
-OL,14,     Ffrom you?
-OL,15,G2000 Another Country with Ricky Ross
-OL,16,     FRicky Ross showcases his favourite
-OL,17,     Fmusic of the year, as played on
-OL,18,     FAnother Country. A guide to the
-OL,19,     Fbest country and Americana
-OL,20,     Freleases of 2026.
+OL,3,V}yyy5CWednesday
+OL,5,G1330 Radio Scotland Afternoons
+OL,6,     FArlene Stuart welcomes well known
+OL,7,     Fand emerging Scottish artists for
+OL,8,     Fa live music session where they
+OL,9,     Fperform three tracks showcasing
+OL,10,     Ftheir music.
+OL,11,G1600 Drivetime
+OL,12,     FBreaking down the day's talking
+OL,13,     Fpoints with comment and opinion,
+OL,14,     Fplus sport, travel and weather.
+OL,15,G1800 Get It On with Bryan Burnett
+OL,16,     FIt's the songs about winter
+OL,17,     F-whether it's taking a walk out
+OL,18,     Finto the season, David Essex
+OL,19,     Ftelling us a Winter's tale or you
+OL,20,     Fthink it's as Cold As Ice - it's
+OL,21,     Fsongs that sing winter.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
@@ -56,22 +54,28 @@ PN,23903
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1797229326
+OL,0,        ECIMSBWebfax 2   F239A1797315653
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
-OL,5,G2200 Up Late
-OL,6,     FThe best company to end the day,
-OL,7,     Fwith lively chat and some of your
-OL,8,     Ffavourite tunes.
-OL,9,G0000 Scotcast
-OL,10,     FMartin Geissler and the team bring
-OL,11,     Fyou thoughtful conversation and
-OL,12,     Fexpert analysis covering the most
-OL,13,     Finteresting news stories in
-OL,14,     FScotland.
-OL,15,G0030 As BBC Radio 5 Live
-OL,16,     FJoining Radio 5 Live.
+OL,3,V}yyy5CWednesday
+OL,5,G2000 The Quay Sessions
+OL,6,     FGet into the winter swing with
+OL,7,     FGeorgia Cecile's Christmas at the
+OL,8,     FQuay session from 2025. Georgia
+OL,9,     Fcelebrates the season in style
+OL,10,     Fwith some classic Christmas tunes.
+OL,11,G2200 Up Late
+OL,12,     FThe best company to end the day,
+OL,13,     Fwith lively chat and some of your
+OL,14,     Ffavourite tunes.
+OL,15,G0000 Scotcast
+OL,16,     FMartin Geissler and the team bring
+OL,17,     Fyou thoughtful conversation and
+OL,18,     Fexpert analysis covering the most
+OL,19,     Finteresting news stories in
+OL,20,     FScotland.
+OL,21,G0030 As BBC Radio 5 Live
+OL,22,     FJoining Radio 5 Live.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
