@@ -2,23 +2,28 @@ PN,21401
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1797402128
+OL,0,        ECIMSBWebfax 2   F214A1797412813
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CWednesday
-OL,5,G0600 Radio Scotland Breakfast
-OL,6,     FNews from across Scotland and the
-OL,7,     Fworld, plus sport, weather,
-OL,8,     Fentertainment and big name
-OL,9,     Finterviews.
-OL,10,G0900 Mornings
-OL,11,     FConnie McLaughlin gets to the
-OL,12,     Fheart of the stories making the
-OL,13,     Fnews.
-OL,14,G1200 Lunchtime Live
-OL,15,     FNews updates from Scotland and
-OL,16,     Fbeyond, plus all your lunchtime
-OL,17,     Fsport, travel and weather.
+OL,5,G0900 Mornings
+OL,6,     FConnie McLaughlin gets to the
+OL,7,     Fheart of the stories making the
+OL,8,     Fnews.
+OL,9,G1200 Lunchtime Live
+OL,10,     FNews updates from Scotland and
+OL,11,     Fbeyond, plus all your lunchtime
+OL,12,     Fsport, travel and weather.
+OL,13,G1330 Radio Scotland Afternoons
+OL,14,     FArlene Stuart welcomes well known
+OL,15,     Fand emerging Scottish artists for
+OL,16,     Fa live music session where they
+OL,17,     Fperform three tracks showcasing
+OL,18,     Ftheir music.
+OL,19,G1600 Drivetime
+OL,20,     FBreaking down the day's talking
+OL,21,     Fpoints with comment and opinion,
+OL,22,     Fplus sport, travel and weather.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -26,27 +31,27 @@ PN,21402
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1797402128
+OL,0,        ECIMSBWebfax 2   F214A1797412813
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CWednesday
-OL,5,G1330 Radio Scotland Afternoons
-OL,6,     FArlene Stuart welcomes well known
-OL,7,     Fand emerging Scottish artists for
-OL,8,     Fa live music session where they
-OL,9,     Fperform three tracks showcasing
-OL,10,     Ftheir music.
-OL,11,G1600 Drivetime
-OL,12,     FBreaking down the day's talking
-OL,13,     Fpoints with comment and opinion,
-OL,14,     Fplus sport, travel and weather.
-OL,15,G1800 Get It On with Bryan Burnett
-OL,16,     FIt's the songs about winter
-OL,17,     F-whether it's taking a walk out
-OL,18,     Finto the season, David Essex
-OL,19,     Ftelling us a Winter's tale or you
-OL,20,     Fthink it's as Cold As Ice - it's
-OL,21,     Fsongs that sing winter.
+OL,5,G1800 Get It On with Bryan Burnett
+OL,6,     FIt's the songs about winter
+OL,7,     F-whether it's taking a walk out
+OL,8,     Finto the season, David Essex
+OL,9,     Ftelling us a Winter's tale or you
+OL,10,     Fthink it's as Cold As Ice - it's
+OL,11,     Fsongs that sing winter.
+OL,12,G2000 The Quay Sessions
+OL,13,     FGet into the winter swing with
+OL,14,     FGeorgia Cecile's Christmas at the
+OL,15,     FQuay session from 2025. Georgia
+OL,16,     Fcelebrates the season in style
+OL,17,     Fwith some classic Christmas tunes.
+OL,18,G2200 Up Late
+OL,19,     FThe best company to end the day,
+OL,20,     Fwith lively chat and some of your
+OL,21,     Ffavourite tunes.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -54,28 +59,18 @@ PN,21403
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1797402128
+OL,0,        ECIMSBWebfax 2   F214A1797412813
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CWednesday
-OL,5,G2000 The Quay Sessions
-OL,6,     FGet into the winter swing with
-OL,7,     FGeorgia Cecile's Christmas at the
-OL,8,     FQuay session from 2025. Georgia
-OL,9,     Fcelebrates the season in style
-OL,10,     Fwith some classic Christmas tunes.
-OL,11,G2200 Up Late
-OL,12,     FThe best company to end the day,
-OL,13,     Fwith lively chat and some of your
-OL,14,     Ffavourite tunes.
-OL,15,G0000 Scotcast
-OL,16,     FMartin Geissler and the team bring
-OL,17,     Fyou thoughtful conversation and
-OL,18,     Fexpert analysis covering the most
-OL,19,     Finteresting news stories in
-OL,20,     FScotland.
-OL,21,G0030 As BBC Radio 5 Live
-OL,22,     FJoining Radio 5 Live.
+OL,5,G0000 Scotcast
+OL,6,     FMartin Geissler and the team bring
+OL,7,     Fyou thoughtful conversation and
+OL,8,     Fexpert analysis covering the most
+OL,9,     Finteresting news stories in
+OL,10,     FScotland.
+OL,11,G0030 As BBC Radio 5 Live
+OL,12,     FJoining Radio 5 Live.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
