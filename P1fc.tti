@@ -1,7 +1,7 @@
 PN,1fc01
 SC,0001
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797518996
+OL,0,        ECIMSBWebfax 2   F1fcA1797520806
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -13,9 +13,9 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797518996;
-OL,10,GService: Webfax 2 - 25989 42ab2523a5
-OL,11,FLast Update: 17/12/2026 14:49:56  G1/3
+OL,25,1797520805;
+OL,10,GService: Webfax 2 - 25990 336db6ae64
+OL,11,FLast Update: 17/12/2026 15:20:05  G1/3
 OL,13,CbbcSport/Horse Racing      G14/12-12:15
 OL,14,CbbcSport/Tennis            G16/12-09:34
 OL,15,Ccharts/singles             G12/12-05:24
@@ -30,7 +30,7 @@ OL,23,Cgeneric/weather_warnings   G04/12-08:00
 PN,1fc02
 SC,0002
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797518996
+OL,0,        ECIMSBWebfax 2   F1fcA1797520806
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -42,9 +42,9 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797518996;
-OL,10,GService: Webfax 2 - 25989 42ab2523a5
-OL,11,FLast Update: 17/12/2026 14:49:56  G2/3
+OL,25,1797520805;
+OL,10,GService: Webfax 2 - 25990 336db6ae64
+OL,11,FLast Update: 17/12/2026 15:20:05  G2/3
 OL,13,CitvSport/border            G25/11-01:24
 OL,14,CitvSport/calendar          G25/11-01:24
 OL,15,CitvSport/central           G25/11-01:24
@@ -52,14 +52,14 @@ OL,16,CitvSport/granada           G11/12-17:19
 OL,17,CitvSport/london            G25/11-01:24
 OL,18,CitvSport/meridian          G25/11-01:24
 OL,19,AitvSport/national          G25/11-01:24
-OL,20,CitvSport/utv               G25/11-01:24
-OL,21,CitvSport/wales             G11/12-13:19
-OL,22,AitvSport/westcountry       G25/11-01:24
-OL,23,CiNMS/comments.json         G25/11-01:25
+OL,20,CitvSport/tyne-tees         G16/12-14:50
+OL,21,CitvSport/utv               G25/11-01:24
+OL,22,CitvSport/wales             G11/12-13:19
+OL,23,AitvSport/westcountry       G25/11-01:24
 PN,1fc03
 SC,0003
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797518996
+OL,0,        ECIMSBWebfax 2   F1fcA1797520806
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -71,6 +71,7 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797518996;
-OL,10,GService: Webfax 2 - 25989 42ab2523a5
-OL,11,FLast Update: 17/12/2026 14:49:56  G3/3
+OL,25,1797520805;
+OL,10,GService: Webfax 2 - 25990 336db6ae64
+OL,11,FLast Update: 17/12/2026 15:20:05  G3/3
+OL,13,CiNMS/comments.json         G25/11-01:25
