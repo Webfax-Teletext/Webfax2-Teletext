@@ -1,55 +1,29 @@
-PN,21101
-SC,0001
+PN,21100
+SC,0000
 CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797477603
+PS,8008
+OL,0,        ECIMSBWebfax 2   F211A1797481251
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CWednesday
-OL,5,G0306 Outlook
-OL,6,     FDr Liz O'Riordan was a successful
-OL,7,     Fbreast cancer surgeon, but being
-OL,8,     Fdiagnosed with the disease herself
-OL,9,     Fchallenged everything she thought
-OL,10,     Fshe knew about cancer.
-OL,11,G0350 Witness History
-OL,12,     FIn January 1979, John Paul II
-OL,13,     Fvisited Mexico, one of the world's
-OL,14,     Fmost Catholic countries, despite a
-OL,15,     Fcentury-long lack of diplomatic
-OL,16,     Fties with the Vatican.
-OL,17,G0400 BBC News
+OL,5,G0406 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0430 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0432 The Food Chain
+OL,12,     FSome like it hot. Others,
+OL,13,     Fpositively punishing. Ruth
+OL,14,     FAlexander asks why we love to eat
+OL,15,     Fthe chilli pepper - a food that
+OL,16,     Fcauses us pain.
+OL,17,G0500 BBC News
 OL,18,     FThe latest five minute news
 OL,19,     Fbulletin from BBC World Service.
-OL,20,G0406 The Newsroom
-OL,21,     FThe world's Newsroom brings you
-OL,22,     Fglobal events as they happen.
-OL,23,VppppppppppppppppppppppppppppppppppG1/2
-OL,24,ANext Page BNat Radio CNat Sport FRewind
-FL,212,200,300,120,0,100
-PN,21102
-SC,0002
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797477603
-OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
-OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
-OL,3,V}yyy5CWednesday
-OL,5,G0430 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0432 The Food Chain
-OL,9,     FSome like it hot. Others,
-OL,10,     Fpositively punishing. Ruth
-OL,11,     FAlexander asks why we love to eat
-OL,12,     Fthe chilli pepper - a food that
-OL,13,     Fcauses us pain.
-OL,14,G0500 BBC News
-OL,15,     FThe latest five minute news
-OL,16,     Fbulletin from BBC World Service.
-OL,17,G0506 Newsday
-OL,18,     FLive news, business and sport from
-OL,19,     Faround the world.
-OL,23,VppppppppppppppppppppppppppppppppppG2/2
+OL,20,G0506 Newsday
+OL,21,     FLive news, business and sport from
+OL,22,     Faround the world.
+OL,23,Vppppppppppppppppppppppppppppppppppppppp
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
