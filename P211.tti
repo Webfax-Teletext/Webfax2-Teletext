@@ -2,28 +2,25 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
-OL,5,G0606 Newsday
+OL,5,G0706 Newsday
 OL,6,     FLive news, business and sport from
 OL,7,     Faround the world.
-OL,8,G0700 BBC News
+OL,8,G0800 BBC News
 OL,9,     FThe latest five minute news
 OL,10,     Fbulletin from BBC World Service.
-OL,11,G0706 Newsday
-OL,12,     FLive news, business and sport from
-OL,13,     Faround the world.
-OL,14,G0800 BBC News
-OL,15,     FThe latest five minute news
-OL,16,     Fbulletin from BBC World Service.
-OL,17,G0806 The Inquiry
-OL,18,     FAs climate change increases the
-OL,19,     Frisk of extreme weather, can
-OL,20,     Fartificial intelligence improve
-OL,21,     Fdisaster forecasting and help
-OL,22,     Fprotect vulnerable communities?
+OL,11,G0806 The Inquiry
+OL,12,     FAs climate change increases the
+OL,13,     Frisk of extreme weather, can
+OL,14,     Fartificial intelligence improve
+OL,15,     Fdisaster forecasting and help
+OL,16,     Fprotect vulnerable communities?
+OL,17,G0830 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG1/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -31,26 +28,26 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
-OL,5,G0830 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0832 Business Daily
-OL,9,     FCould Li-Ning be the biggest
-OL,10,     Fsports brand you've never heard
-OL,11,     Fof? The athlete-founded sneaker
-OL,12,     Fmaker signed a mega-deal with
-OL,13,     FNBA's Steph Curry. Will a new face
-OL,14,     Flure US shoppers?
-OL,15,G0850 Witness History
-OL,16,     FProducer Scott Millaney recalls
-OL,17,     Fthe making of Rio, one of several
-OL,18,     Fmusic videos that helped Duran
-OL,19,     FDuran become one of the defining
-OL,20,     Fpop bands of the 1980s.
+OL,5,G0832 Business Daily
+OL,6,     FCould Li-Ning be the biggest
+OL,7,     Fsports brand you've never heard
+OL,8,     Fof? The athlete-founded sneaker
+OL,9,     Fmaker signed a mega-deal with
+OL,10,     FNBA's Steph Curry. Will a new face
+OL,11,     Flure US shoppers?
+OL,12,G0850 Witness History
+OL,13,     FProducer Scott Millaney recalls
+OL,14,     Fthe making of Rio, one of several
+OL,15,     Fmusic videos that helped Duran
+OL,16,     FDuran become one of the defining
+OL,17,     Fpop bands of the 1980s.
+OL,18,G0900 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG2/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -58,25 +55,26 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
-OL,5,G0900 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0906 The Newsroom
-OL,9,     FThe world's Newsroom brings you
-OL,10,     Fglobal events as they happen.
-OL,11,G0930 BBC News Summary
-OL,12,     FThe latest two minute news summary
-OL,13,     Ffrom BBC World Service.
-OL,14,G0932 The Documentary
-OL,15,     FWhat's it like to be a child in
-OL,16,     FGaza?
-OL,17,G1000 BBC News
-OL,18,     FThe latest five minute news
-OL,19,     Fbulletin from BBC World Service.
+OL,5,G0906 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0930 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0932 The Documentary
+OL,12,     FWhat's it like to be a child in
+OL,13,     FGaza?
+OL,14,G1000 BBC News
+OL,15,     FThe latest five minute news
+OL,16,     Fbulletin from BBC World Service.
+OL,17,G1006 The Explanation
+OL,18,     FWhere the world is explained.
+OL,19,     FMaking sense of the big stories -
+OL,20,     Flooking behind the spin.
 OL,23,VppppppppppppppppppppppppppppppppppG3/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -84,27 +82,26 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
-OL,5,G1006 The Explanation
-OL,6,     FWhere the world is explained.
-OL,7,     FMaking sense of the big stories -
-OL,8,     Flooking behind the spin.
-OL,9,G1030 BBC News Summary
-OL,10,     FThe latest two minute news summary
-OL,11,     Ffrom BBC World Service.
-OL,12,G1032 Over to You
-OL,13,     FJon Zilkha, controller of BBC
-OL,14,     FWorld Service English reflects on
-OL,15,     Fthe challenges of 2026 and looks
-OL,16,     Fat plans for the future. Plus,
-OL,17,     Fdigital editor Anna Doble on
-OL,18,     Faudiences and content.
-OL,19,G1100 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G1030 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G1032 Over to You
+OL,9,     FJon Zilkha, controller of BBC
+OL,10,     FWorld Service English reflects on
+OL,11,     Fthe challenges of 2026 and looks
+OL,12,     Fat plans for the future. Plus,
+OL,13,     Fdigital editor Anna Doble on
+OL,14,     Faudiences and content.
+OL,15,G1100 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,18,G1106 The Newsroom
+OL,19,     FThe world's Newsroom brings you
+OL,20,     Fglobal events as they happen.
 OL,23,VppppppppppppppppppppppppppppppppppG4/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -112,28 +109,25 @@ PN,21105
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
-OL,5,G1106 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G1130 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G1132 The Global Story
-OL,12,     F.
-OL,13,G1200 BBC News
-OL,14,     FThe latest five minute news
-OL,15,     Fbulletin from BBC World Service.
-OL,16,G1206 Outlook
-OL,17,     FPeter Marinker on starring in
-OL,18,     FSamuel Beckett's play Krapp's Last
-OL,19,     FTapes with an Alzheimer's
-OL,20,     Fdiagnosis; and South Korean actor
-OL,21,     FLee Jung-eun on why acting was her
-OL,22,     Fform of rebellion.
+OL,5,G1130 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G1132 The Global Story
+OL,9,     F.
+OL,10,G1200 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G1206 Outlook
+OL,14,     FPeter Marinker on starring in
+OL,15,     FSamuel Beckett's play Krapp's Last
+OL,16,     FTapes with an Alzheimer's
+OL,17,     Fdiagnosis; and South Korean actor
+OL,18,     FLee Jung-eun on why acting was her
+OL,19,     Fform of rebellion.
 OL,23,VppppppppppppppppppppppppppppppppppG5/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -141,7 +135,7 @@ PN,21106
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -167,7 +161,7 @@ PN,21107
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -193,7 +187,7 @@ PN,21108
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -220,7 +214,7 @@ PN,21109
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -249,7 +243,7 @@ PN,21110
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -276,7 +270,7 @@ PN,21111
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -304,7 +298,7 @@ PN,21112
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -331,7 +325,7 @@ PN,21113
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -358,7 +352,7 @@ PN,21114
 SC,0014
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -387,7 +381,7 @@ PN,21115
 SC,0015
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -415,7 +409,7 @@ PN,21116
 SC,0016
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -443,7 +437,7 @@ PN,21117
 SC,0017
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -471,7 +465,7 @@ PN,21118
 SC,0018
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
@@ -497,7 +491,7 @@ PN,21119
 SC,0019
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797488506
+OL,0,        ECIMSBWebfax 2   F211A1797491956
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CThursday
