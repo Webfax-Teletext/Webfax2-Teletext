@@ -1,15 +1,56 @@
-PN,21500
-SC,0000
+PN,21501
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F215A1797639599
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1797661242
 OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
 OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
-OL,3,V}yyy5CFriday
+OL,3,V}yyy5CSaturday
 OL,5,G0000 Mar Radio Alba
 OL,6,     FTha BBC Radio nan Gaidheal mar BBC
 OL,7,     FRadio Alba. BBC Radio nan Gaidheal
 OL,8,     Fjoins BBC Radio Scotland.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,9,G0900 Spors na Seachdain
+OL,10,     FSpors ionadail, nC iseanta agus
+OL,11,     Fbho air feadh an t-saoghail comhla
+OL,12,     Fri Iain Moireasdan. Local,
+OL,13,     Fnational and international sport
+OL,14,     Fpresented by John Morrison.
+OL,15,G1000 FC ilt' air an Duthaich aig
+OL,16,G     Nollaig
+OL,17,     FTaghadh de dh'orain aithnichte
+OL,18,     FNollaige le dreach duthchail,
+OL,19,     Flaoidh no dhC  agus orain nas
+OL,20,     Fuire, a bharrachd air clasaig no
+OL,21,     FdhC . A choice of Christmas music
+OL,22,     Fwith a country twist.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21502
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1797661242
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CSaturday
+OL,5,G1100 Na Trads
+OL,6,     FCalum Domhnallach le suil air ais
+OL,7,     Fair oidhche Na Trads 2026. A look
+OL,8,     Fback at some of the live acts
+OL,9,     Fwhich performed at the 2026 Trad
+OL,10,     Fawards.
+OL,11,G1200 Fonn
+OL,12,     FProgram de cheol Ceilteach
+OL,13,     Fur-nosach C  Alba is Eirinn le
+OL,14,     FDonall MacRuairi agus Joy Dunlop.
+OL,15,     FNew Celtic music from Scotland and
+OL,16,     FIreland.
+OL,17,G1300 Mar Radio Alba
+OL,18,     FTha BBC Radio nan Gaidheal mar BBC
+OL,19,     FRadio Alba. BBC Radio nan Gaidheal
+OL,20,     Fjoins BBC Radio Scotland.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,216,200,300,120,0,100
