@@ -1,43 +1,28 @@
-PN,46301
-SC,0001
+PN,46300
+SC,0000
 CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1797704440
+PS,8008
+OL,0,        ECIMSBWebfax 2   F463A1797706228
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
 OL,3,V}yyy5CSaturday
-OL,5,G1800 Nuacht a Se
-OL,6,     FAn barr is deireanai nuachta
-OL,7,     Fnaisiunta, idirnaisiunta agus
-OL,8,     Faitiuil.
-OL,9,G1830 Blas
-OL,10,     FScealta beaga agus mora phobal na
-OL,11,     FGaeilge ar fud an tuaiscirt.
-OL,12,     FLeiriu de chuid BBC Gaeilge
-OL,13,G1900 Beo on gCuan
-OL,14,     FSraith ceolchoirmeacha taifeadta
-OL,15,     Fbeo i Stiuideo Cuan le plur na
-OL,16,     Fngrupai traidisiunta.
-OL,17,G2030 An Cuinne Ceoil
-OL,18,     FClar ceoil a chur i lathair ag
-OL,19,     FTristan Rosenstock.
-OL,23,VppppppppppppppppppppppppppppppppppG1/2
-OL,24,ANext PageBReg Radio CReg SportFShowreel
-FL,464,250,301,140,0,100
-PN,46302
-SC,0002
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1797704440
-OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
-OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CSaturday
-OL,5,G2100 Rianta
-OL,6,     FClar ceoil ar linne, ceol na
-OL,7,     Fcruinne, ceolta nua agus ceolta
-OL,8,     Fnios sine.
-OL,9,G0000 Scoth na Seachtaine
-OL,10,     FScoth na Seachtaine
-OL,23,VppppppppppppppppppppppppppppppppppG2/2
+OL,5,G1830 Blas
+OL,6,     FScealta beaga agus mora phobal na
+OL,7,     FGaeilge ar fud an tuaiscirt.
+OL,8,     FLeiriu de chuid BBC Gaeilge
+OL,9,G1900 Beo on gCuan
+OL,10,     FSraith ceolchoirmeacha taifeadta
+OL,11,     Fbeo i Stiuideo Cuan le plur na
+OL,12,     Fngrupai traidisiunta.
+OL,13,G2030 An Cuinne Ceoil
+OL,14,     FClar ceoil a chur i lathair ag
+OL,15,     FTristan Rosenstock.
+OL,16,G2100 Rianta
+OL,17,     FClar ceoil ar linne, ceol na
+OL,18,     Fcruinne, ceolta nua agus ceolta
+OL,19,     Fnios sine.
+OL,20,G0000 Scoth na Seachtaine
+OL,21,     FScoth na Seachtaine
+OL,23,Vppppppppppppppppppppppppppppppppppppppp
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,464,250,301,140,0,100
