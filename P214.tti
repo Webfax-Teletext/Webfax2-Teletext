@@ -1,13 +1,80 @@
-PN,21400
-SC,0000
+PN,21401
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F214A1797726006
+PS,c008
+OL,0,        ECIMSBWebfax 2   F214A1797747735
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CSaturday
+OL,3,V}yyy5CSunday
 OL,5,G0000 As BBC Radio 5 Live
 OL,6,     FJoining Radio 5 Live.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,7,G0700 Scotcast
+OL,8,     FThe best bits from the past seven
+OL,9,     Fdays of the BBC's Scottish news
+OL,10,     Fpodcast, with Martin Geissler.
+OL,11,G0730 New Every Sunday
+OL,12,     FAct of Worship marking the final
+OL,13,     Fweek of Advent with Rev Bryan Kerr
+OL,14,     Fof Kilmacolm Parish Church.
+OL,15,G0800 Sunday Morning
+OL,16,     FTwo hours of music and
+OL,17,     Fconversation with a faith and
+OL,18,     Fethical perspective. Taking the
+OL,19,     Fweek's events to ask what they say
+OL,20,     Fabout our values and beliefs.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,215,200,300,120,0,100
+PN,21402
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F214A1797747735
+OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
+OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
+OL,3,V}yyy5CSunday
+OL,5,G1000 The Sunday Show
+OL,6,     FNews, discussion and interviews
+OL,7,     Ffrom politics and beyond.
+OL,8,G1130 Sportsound
+OL,9,     FLive football commentary of
+OL,10,     FAberdeen v Celtic in the Scottish
+OL,11,     FPremiership.
+OL,12,G1400 Sportsound
+OL,13,     FLive football commentary of
+OL,14,     FRangers v Hearts in the Scottish
+OL,15,     FPremiership.
+OL,16,G1700 Your Requests with Gary Innes
+OL,17,     FJoin Gary as he shares your
+OL,18,     Fspecial messages and dedications
+OL,19,     Fand plays your favourite Scottish
+OL,20,     FMusic requests.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,215,200,300,120,0,100
+PN,21403
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F214A1797747735
+OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
+OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
+OL,3,V}yyy5CSunday
+OL,5,G1900 Classical Now
+OL,6,     FA festive release from Earthtones
+OL,7,     FTrio, the original unabridged
+OL,8,     FStory of the Snowman with music by
+OL,9,     FHoward Blake and Jamie's favourite
+OL,10,     Fcarols.
+OL,11,G2100 Roddy Hart's Mix Tape
+OL,12,     FSettle in as Roddy Hart plays
+OL,13,     Fhandpicked tracks curated to help
+OL,14,     Fyou slow down and unwind.
+OL,15,     FIncluding music from Jeff Buckley,
+OL,16,     FSam Cooke, Mitski, Orla Noble,
+OL,17,     FPippa Blundell and more.
+OL,18,G2300 As BBC Radio 5 Live
+OL,19,     FJoining Radio 5 Live.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
