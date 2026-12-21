@@ -2,10 +2,10 @@ PN,48501
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F485A1797747735
+OL,0,        ECIMSBWebfax 2   F485A1797833999
 OL,1,Vzssssss{0Ww;"k#js1 w;js57ijj#5 k
 OL,2,Vupp=wfff5W%* * *,$ %** %-&**,% *V(,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G0530 Rising Time
 OL,6,     FMornings with melody, featuring
 OL,7,     Fclassic cuts and the best of new
@@ -30,10 +30,10 @@ PN,48502
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F485A1797747735
+OL,0,        ECIMSBWebfax 2   F485A1797833999
 OL,1,Vzssssss{0Ww;"k#js1 w;js57ijj#5 k
 OL,2,Vupp=wfff5W%* * *,$ %** %-&**,% *V(,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G1300 News At One
 OL,6,     FNews, sport, business and
 OL,7,     Finterviews presented by Rachael
@@ -58,10 +58,10 @@ PN,48503
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F485A1797747735
+OL,0,        ECIMSBWebfax 2   F485A1797833999
 OL,1,Vzssssss{0Ww;"k#js1 w;js57ijj#5 k
 OL,2,Vupp=wfff5W%* * *,$ %** %-&**,% *V(,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G1600 Drivetime
 OL,6,     FKatie Hannon and Colm O Mongain
 OL,7,     Fkeep you company on your evening
@@ -87,25 +87,28 @@ PN,48504
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F485A1797747735
+OL,0,        ECIMSBWebfax 2   F485A1797833999
 OL,1,Vzssssss{0Ww;"k#js1 w;js57ijj#5 k
 OL,2,Vupp=wfff5W%* * *,$ %** %-&**,% *V(,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
 OL,5,G2000 The John Creedon Show
 OL,6,     FFrom our Cork studios, John
 OL,7,     FCreedon curates a two-hour blend
 OL,8,     Fof music's finest and weaves the
 OL,9,     Fperfect soundtrack to your
 OL,10,     Fevening.
-OL,11,G2200 Mooney Goes Wild
-OL,12,     FDerek Mooney and guests explore
-OL,13,     Fthe natural world in all its
-OL,14,     Fforms.
-OL,15,G2300 Late Date
-OL,16,     FThe perfect musical end to the
-OL,17,     Fday, presented by Cathal Murray.
-OL,18,G0200 RTE Gold on RTE Radio 1
-OL,19,     FThe greatest hits of all time.
+OL,11,G2200 Waiting For Snow
+OL,12,     FWaiting for Snow explores the
+OL,13,     Fseason of Winter through a series
+OL,14,     Fof new essays that capture
+OL,15,     Fpersonal childhood memories of 8
+OL,16,     Fof Ireland's most exciting
+OL,17,     Fcontemporary writers.
+OL,18,G2230 Sounding Ireland
+OL,19,     FThe first programme in a new
+OL,20,     Fseries on a century of RTE radio.
+OL,21,     FThis edition looks at sounds
+OL,22,     Fsynonymous with RTE radio.
 OL,23,VppppppppppppppppppppppppppppppppppG4/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,486,250,301,140,0,100
@@ -113,14 +116,19 @@ PN,48505
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F485A1797747735
+OL,0,        ECIMSBWebfax 2   F485A1797833999
 OL,1,Vzssssss{0Ww;"k#js1 w;js57ijj#5 k
 OL,2,Vupp=wfff5W%* * *,$ %** %-&**,% *V(,,,,,
-OL,3,V}yyy5CMonday
-OL,5,G0530 Rising Time
-OL,6,     FMornings with melody, featuring
-OL,7,     Fclassic cuts and the best of new
-OL,8,     Fmusic presented by Shay Byrne.
+OL,3,V}yyy5CTuesday
+OL,5,G2300 Late Date
+OL,6,     FThe perfect musical end to the
+OL,7,     Fday, presented by Cathal Murray.
+OL,8,G0200 RTE Gold on RTE Radio 1
+OL,9,     FThe greatest hits of all time.
+OL,10,G0530 Rising Time
+OL,11,     FMornings with melody, featuring
+OL,12,     Fclassic cuts and the best of new
+OL,13,     Fmusic presented by Shay Byrne.
 OL,23,VppppppppppppppppppppppppppppppppppG5/5
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,486,250,301,140,0,100
