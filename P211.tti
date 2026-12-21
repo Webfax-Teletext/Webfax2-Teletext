@@ -2,27 +2,23 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797812409
+OL,0,        ECIMSBWebfax 2   F211A1797814159
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSunday
-OL,5,G0006 From Our Own Correspondent
-OL,6,     FA factory explosion that rattled
-OL,7,     FEurope; Gambian migrants'
-OL,8,     Fdangerous voyage to the Canary
-OL,9,     FIslands; Israel's new government
-OL,10,     Ftakes shape; why a pear is a love
-OL,11,     Ftoken in the Dolomites.
-OL,12,G0030 BBC News Summary
-OL,13,     FThe latest two minute news summary
-OL,14,     Ffrom BBC World Service.
-OL,15,G0032 BBC Inside Science
-OL,16,     FBackstage at the Ig Nobel Prizes
-OL,17,     Fwhere science first makes you
-OL,18,     Flaugh, then makes you think.
-OL,19,G0100 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G0032 BBC Inside Science
+OL,6,     FBackstage at the Ig Nobel Prizes
+OL,7,     Fwhere science first makes you
+OL,8,     Flaugh, then makes you think.
+OL,9,G0100 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G0106 The Newsroom
+OL,13,     FThe world's Newsroom brings you
+OL,14,     Fglobal events as they happen.
+OL,15,G0130 BBC News Summary
+OL,16,     FThe latest two minute news summary
+OL,17,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG1/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -30,26 +26,26 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797812409
+OL,0,        ECIMSBWebfax 2   F211A1797814159
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSunday
-OL,5,G0106 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0130 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0132 Discovery
-OL,12,     FProfessional wrestler Mark Andrews
-OL,13,     Fexplores the history of
-OL,14,     Fconcussions in wrestling and if
-OL,15,     Fchanging attitudes to head
-OL,16,     Finjuries mean it's now the example
-OL,17,     Fother sports should follow.
-OL,18,G0200 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G0132 Discovery
+OL,6,     FProfessional wrestler Mark Andrews
+OL,7,     Fexplores the history of
+OL,8,     Fconcussions in wrestling and if
+OL,9,     Fchanging attitudes to head
+OL,10,     Finjuries mean it's now the example
+OL,11,     Fother sports should follow.
+OL,12,G0200 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0206 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G0230 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG2/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -57,28 +53,25 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797812409
+OL,0,        ECIMSBWebfax 2   F211A1797814159
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSunday
-OL,5,G0206 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0230 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0232 CrowdScience
-OL,12,     FCan we read messages written on
-OL,13,     Ffragile, ancient papyrus scrolls
-OL,14,     Fwithout destroying them? And
-OL,15,     Fwhat's the best way to preserve
-OL,16,     Fpaper documents for the future?
-OL,17,G0300 BBC News
-OL,18,     FThe latest five minute news
-OL,19,     Fbulletin from BBC World Service.
-OL,20,G0306 People Fixing The World
-OL,21,     FHow we can all become better at
-OL,22,     Fdoing sums.
+OL,5,G0232 CrowdScience
+OL,6,     FCan we read messages written on
+OL,7,     Ffragile, ancient papyrus scrolls
+OL,8,     Fwithout destroying them? And
+OL,9,     Fwhat's the best way to preserve
+OL,10,     Fpaper documents for the future?
+OL,11,G0300 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G0306 People Fixing The World
+OL,15,     FHow we can all become better at
+OL,16,     Fdoing sums.
+OL,17,G0330 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG3/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -86,26 +79,26 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797812409
+OL,0,        ECIMSBWebfax 2   F211A1797814159
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSunday
-OL,5,G0330 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0332 The Happy Pod
-OL,9,     FMessages from around the world
-OL,10,     Farrive at the school in Missouri
-OL,11,     Ffrom where Jerry the gingerbread
-OL,12,     Fman went missing after being put
-OL,13,     Fin the oven. He left the children
-OL,14,     Fa note.
-OL,15,G0400 BBC News
-OL,16,     FThe latest five minute news
-OL,17,     Fbulletin from BBC World Service.
-OL,18,G0406 The Newsroom
-OL,19,     FThe world's Newsroom brings you
-OL,20,     Fglobal events as they happen.
+OL,5,G0332 The Happy Pod
+OL,6,     FMessages from around the world
+OL,7,     Farrive at the school in Missouri
+OL,8,     Ffrom where Jerry the gingerbread
+OL,9,     Fman went missing after being put
+OL,10,     Fin the oven. He left the children
+OL,11,     Fa note.
+OL,12,G0400 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0406 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G0430 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG4/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -113,24 +106,21 @@ PN,21105
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797812409
+OL,0,        ECIMSBWebfax 2   F211A1797814159
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSunday
-OL,5,G0430 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0432 A History Of The United States In
-OL,9,G     100 Objects
-OL,10,     FA boy's 1982 disappearance put his
-OL,11,     Fface on a milk carton - and
-OL,12,     Fchanged America.
-OL,13,G0500 BBC News
-OL,14,     FThe latest five minute news
-OL,15,     Fbulletin from BBC World Service.
-OL,16,G0506 Newsday
-OL,17,     FLive news, business and sport from
-OL,18,     Faround the world.
+OL,5,G0432 A History Of The United States In
+OL,6,G     100 Objects
+OL,7,     FA boy's 1982 disappearance put his
+OL,8,     Fface on a milk carton - and
+OL,9,     Fchanged America.
+OL,10,G0500 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G0506 Newsday
+OL,14,     FLive news, business and sport from
+OL,15,     Faround the world.
 OL,23,VppppppppppppppppppppppppppppppppppG5/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
