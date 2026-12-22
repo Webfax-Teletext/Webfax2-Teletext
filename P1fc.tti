@@ -1,7 +1,7 @@
 PN,1fc01
 SC,0001
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797974354
+OL,0,        ECIMSBWebfax 2   F1fcA1797976189
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -13,24 +13,24 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797974353;
-OL,10,GService: Webfax 2 - 26300 359dd6a77c
-OL,11,FLast Update: 22/12/2026 21:19:13  G1/3
-OL,13,CbbcSport/Formula 1         G18/12-19:59
-OL,14,CbbcSport/Horse Racing      G19/12-17:49
-OL,15,Ccharts/singles             G19/12-16:03
-OL,16,Cgeneric/championship       G19/12-17:17
-OL,17,Ageneric/f1                 G18/12-19:59
-OL,18,Cgeneric/league-one         G19/12-17:49
-OL,19,Cgeneric/league-two         G20/12-15:24
-OL,20,Ageneric/lottery            G18/12-19:59
-OL,21,Ageneric/pollen_forecast    G18/12-19:59
-OL,22,Cgeneric/weather_warnings   G21/12-13:10
-OL,23,CitvSport/border            G18/12-19:59
+OL,25,1797976188;
+OL,10,GService: Webfax 2 - 26301 ee00652d59
+OL,11,FLast Update: 22/12/2026 21:49:48  G1/3
+OL,13,AbbcNewsLive                G22/12-21:22
+OL,14,CbbcSport/Formula 1         G18/12-19:59
+OL,15,CbbcSport/Horse Racing      G19/12-17:49
+OL,16,Ccharts/singles             G19/12-16:03
+OL,17,Cgeneric/championship       G19/12-17:17
+OL,18,Ageneric/f1                 G18/12-19:59
+OL,19,Cgeneric/league-one         G19/12-17:49
+OL,20,Cgeneric/league-two         G20/12-15:24
+OL,21,Ageneric/lottery            G18/12-19:59
+OL,22,Ageneric/pollen_forecast    G18/12-19:59
+OL,23,Cgeneric/weather_warnings   G21/12-13:10
 PN,1fc02
 SC,0002
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797974354
+OL,0,        ECIMSBWebfax 2   F1fcA1797976189
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -42,24 +42,24 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797974353;
-OL,10,GService: Webfax 2 - 26300 359dd6a77c
-OL,11,FLast Update: 22/12/2026 21:19:13  G2/3
-OL,13,CitvSport/calendar          G18/12-19:59
-OL,14,CitvSport/central           G18/12-19:59
-OL,15,CitvSport/channel           G18/12-19:59
-OL,16,CitvSport/london            G18/12-19:59
-OL,17,CitvSport/meridian          G18/12-19:59
-OL,18,AitvSport/national          G18/12-19:59
-OL,19,CitvSport/tyne-tees         G18/12-19:59
-OL,20,CitvSport/utv               G18/12-19:59
-OL,21,CitvSport/wales             G18/12-19:59
-OL,22,AitvSport/westcountry       G18/12-19:59
-OL,23,CiNMS/comments.json         G18/12-19:59
+OL,25,1797976188;
+OL,10,GService: Webfax 2 - 26301 ee00652d59
+OL,11,FLast Update: 22/12/2026 21:49:48  G2/3
+OL,13,CitvSport/border            G18/12-19:59
+OL,14,CitvSport/calendar          G18/12-19:59
+OL,15,CitvSport/central           G18/12-19:59
+OL,16,CitvSport/channel           G18/12-19:59
+OL,17,CitvSport/london            G18/12-19:59
+OL,18,CitvSport/meridian          G18/12-19:59
+OL,19,AitvSport/national          G18/12-19:59
+OL,20,CitvSport/tyne-tees         G18/12-19:59
+OL,21,CitvSport/utv               G18/12-19:59
+OL,22,CitvSport/wales             G18/12-19:59
+OL,23,AitvSport/westcountry       G18/12-19:59
 PN,1fc03
 SC,0003
 PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1797974354
+OL,0,        ECIMSBWebfax 2   F1fcA1797976189
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -71,6 +71,7 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1797974353;
-OL,10,GService: Webfax 2 - 26300 359dd6a77c
-OL,11,FLast Update: 22/12/2026 21:19:13  G3/3
+OL,25,1797976188;
+OL,10,GService: Webfax 2 - 26301 ee00652d59
+OL,11,FLast Update: 22/12/2026 21:49:48  G3/3
+OL,13,CiNMS/comments.json         G18/12-19:59
