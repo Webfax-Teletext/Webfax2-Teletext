@@ -2,26 +2,23 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797988854
+OL,0,        ECIMSBWebfax 2   F211A1797990613
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0106 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0130 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0132 The Global Story
-OL,12,     FFrance, Italy and Poland are among
-OL,13,     FEuropean countries holding votes
-OL,14,     Fin the next year.
-OL,15,G0200 BBC News
-OL,16,     FThe latest five minute news
-OL,17,     Fbulletin from BBC World Service.
-OL,18,G0206 The Newsroom
-OL,19,     FThe world's Newsroom brings you
-OL,20,     Fglobal events as they happen.
+OL,5,G0132 The Global Story
+OL,6,     FFrance, Italy and Poland are among
+OL,7,     FEuropean countries holding votes
+OL,8,     Fin the next year.
+OL,9,G0200 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G0206 The Newsroom
+OL,13,     FThe world's Newsroom brings you
+OL,14,     Fglobal events as they happen.
+OL,15,G0230 BBC News Summary
+OL,16,     FThe latest two minute news summary
+OL,17,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG1/4
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -29,23 +26,27 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797988854
+OL,0,        ECIMSBWebfax 2   F211A1797990613
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0230 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0232 The Climate Question
-OL,9,     FTrees can't walk. So how are they
-OL,10,     Fmoving up mountains to escape
-OL,11,     Frising temperatures? And could an
-OL,12,     Funderground vault containing
-OL,13,     Fbillions of seeds help save
-OL,14,     Fspecies from extinction?
-OL,15,G0300 BBC News
-OL,16,     FThe latest five minute news
-OL,17,     Fbulletin from BBC World Service.
+OL,5,G0232 The Climate Question
+OL,6,     FTrees can't walk. So how are they
+OL,7,     Fmoving up mountains to escape
+OL,8,     Frising temperatures? And could an
+OL,9,     Funderground vault containing
+OL,10,     Fbillions of seeds help save
+OL,11,     Fspecies from extinction?
+OL,12,G0300 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0306 Outlook
+OL,16,     FNo one showed up to Paul Weiland's
+OL,17,     Fcoming-of-age party, because it
+OL,18,     Ftook place on the same day as
+OL,19,     FEngland's historic 1966 World Cup
+OL,20,     Fwin. Decades later he made a film
+OL,21,     Fabout it.
 OL,23,VppppppppppppppppppppppppppppppppppG2/4
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -53,27 +54,27 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797988854
+OL,0,        ECIMSBWebfax 2   F211A1797990613
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0306 Outlook
-OL,6,     FNo one showed up to Paul Weiland's
-OL,7,     Fcoming-of-age party, because it
-OL,8,     Ftook place on the same day as
-OL,9,     FEngland's historic 1966 World Cup
-OL,10,     Fwin. Decades later he made a film
-OL,11,     Fabout it.
-OL,12,G0350 Witness History
-OL,13,     FIn 2001, NTV lost its independence
-OL,14,     Fdespite a vigorous protest
-OL,15,     Fcampaign by journalists and staff.
-OL,16,G0400 BBC News
-OL,17,     FThe latest five minute news
-OL,18,     Fbulletin from BBC World Service.
-OL,19,G0406 The Newsroom
-OL,20,     FThe world's Newsroom brings you
-OL,21,     Fglobal events as they happen.
+OL,5,G0350 Witness History
+OL,6,     FIn 2001, NTV lost its independence
+OL,7,     Fdespite a vigorous protest
+OL,8,     Fcampaign by journalists and staff.
+OL,9,G0400 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G0406 The Newsroom
+OL,13,     FThe world's Newsroom brings you
+OL,14,     Fglobal events as they happen.
+OL,15,G0430 BBC News Summary
+OL,16,     FThe latest two minute news summary
+OL,17,     Ffrom BBC World Service.
+OL,18,G0432 13 Minutes: Trouble with Hubble
+OL,19,     FThe Hubble dream is to transform
+OL,20,     Four view of the universe. But
+OL,21,     Fdisaster strikes Nasa.
 OL,23,VppppppppppppppppppppppppppppppppppG3/4
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -81,23 +82,16 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1797988854
+OL,0,        ECIMSBWebfax 2   F211A1797990613
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0430 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0432 13 Minutes: Trouble with Hubble
-OL,9,     FThe Hubble dream is to transform
-OL,10,     Four view of the universe. But
-OL,11,     Fdisaster strikes Nasa.
-OL,12,G0500 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G0506 Newsday
-OL,16,     FLive news, business and sport from
-OL,17,     Faround the world.
+OL,5,G0500 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0506 Newsday
+OL,9,     FLive news, business and sport from
+OL,10,     Faround the world.
 OL,23,VppppppppppppppppppppppppppppppppppG4/4
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
