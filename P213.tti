@@ -2,24 +2,24 @@ PN,21301
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F213A1798132764
+OL,0,        ECIMSBWebfax 2   F213A1798136347
 OL,1,Vzssssss{0Ww;js%7+ js17kjp55 js1
 OL,2,Vupp=wfff5W-.*,%-. *  -.(,%-,*,$V,,,,,,,
 OL,3,V}yyy5CThursday
-OL,5,G1700 Evening Extra
-OL,6,     FAll the day's news and analysis
-OL,7,     Fwith Richard Morgan. Discussing
-OL,8,     Fstories that matter to you and
-OL,9,     Fasking the questions you want
-OL,10,     Fanswered.
-OL,11,G1800 BBC News NI update
-OL,12,     FThe latest national and
-OL,13,     Finternational news.
-OL,14,G1805 Anne-Marie Wallace
-OL,15,     FAnne-Marie, your Christmas fairy,
-OL,16,     Fbrings you an extended Christmas
-OL,17,     Feve show full of fun.
-OL,18,G2000 BBC News NI update
+OL,5,G1805 Anne-Marie Wallace
+OL,6,     FAnne-Marie, your Christmas fairy,
+OL,7,     Fbrings you an extended Christmas
+OL,8,     Feve show full of fun.
+OL,9,G2000 BBC News NI update
+OL,10,     FThe latest national and
+OL,11,     Finternational news.
+OL,12,G2003 Christmas with the McLeans
+OL,13,     FJoin Kerry and Ralph live from
+OL,14,     Ftheir home as they count down to
+OL,15,     Fthe big day with an hour of family
+OL,16,     Ffavourite, sing-a-long Christmas
+OL,17,     Fsongs.
+OL,18,G2100 BBC News NI update
 OL,19,     FThe latest national and
 OL,20,     Finternational news.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
@@ -29,25 +29,24 @@ PN,21302
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F213A1798132764
+OL,0,        ECIMSBWebfax 2   F213A1798136347
 OL,1,Vzssssss{0Ww;js%7+ js17kjp55 js1
 OL,2,Vupp=wfff5W-.*,%-. *  -.(,%-,*,$V,,,,,,,
 OL,3,V}yyy5CThursday
-OL,5,G2003 Christmas with the McLeans
-OL,6,     FJoin Kerry and Ralph live from
-OL,7,     Ftheir home as they count down to
-OL,8,     Fthe big day with an hour of family
-OL,9,     Ffavourite, sing-a-long Christmas
-OL,10,     Fsongs.
-OL,11,G2100 BBC News NI update
-OL,12,     FThe latest national and
-OL,13,     Finternational news.
-OL,14,G2103 Long Player with Steven Rainey
-OL,15,     FChristmas songs from left of the
-OL,16,     Fdial with Steven Rainey.
-OL,17,G2200 BBC News NI update
-OL,18,     FThe latest national and
-OL,19,     Finternational news.
+OL,5,G2103 Long Player with Steven Rainey
+OL,6,     FChristmas songs from left of the
+OL,7,     Fdial with Steven Rainey.
+OL,8,G2200 BBC News NI update
+OL,9,     FThe latest national and
+OL,10,     Finternational news.
+OL,11,G2203 Taylor's Indie Christmas
+OL,12,     FTaylor Johnson takes you dashing
+OL,13,     Fthrough the snow on a sleigh made
+OL,14,     Fof Christmas spirit, nostalgic
+OL,15,     Fmagic and seasonal indie belters!
+OL,16,G2300 BBC News NI update
+OL,17,     FThe latest national and
+OL,18,     Finternational news.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,214,200,300,120,0,100
@@ -55,26 +54,18 @@ PN,21303
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F213A1798132764
+OL,0,        ECIMSBWebfax 2   F213A1798136347
 OL,1,Vzssssss{0Ww;js%7+ js17kjp55 js1
 OL,2,Vupp=wfff5W-.*,%-. *  -.(,%-,*,$V,,,,,,,
 OL,3,V}yyy5CThursday
-OL,5,G2203 Taylor's Indie Christmas
-OL,6,     FTaylor Johnson takes you dashing
-OL,7,     Fthrough the snow on a sleigh made
-OL,8,     Fof Christmas spirit, nostalgic
-OL,9,     Fmagic and seasonal indie belters!
-OL,10,G2300 BBC News NI update
-OL,11,     FThe latest national and
-OL,12,     Finternational news.
-OL,13,G2303 Christmas with the McLeans
-OL,14,     FJoin Kerry and Ralph live from
-OL,15,     Ftheir home for some soothing,
-OL,16,     Fclassic Christmas songs and craic
-OL,17,     Fas they count down to the big day.
-OL,18,G0005 As BBC Radio 5 live
-OL,19,     FBBC Radio Ulster joins BBC Radio 5
-OL,20,     Flive.
+OL,5,G2303 Christmas with the McLeans
+OL,6,     FJoin Kerry and Ralph live from
+OL,7,     Ftheir home for some soothing,
+OL,8,     Fclassic Christmas songs and craic
+OL,9,     Fas they count down to the big day.
+OL,10,G0005 As BBC Radio 5 live
+OL,11,     FBBC Radio Ulster joins BBC Radio 5
+OL,12,     Flive.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,214,200,300,120,0,100
