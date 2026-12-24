@@ -2,7 +2,7 @@ PN,23701
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
@@ -31,7 +31,7 @@ PN,23702
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
@@ -60,7 +60,7 @@ PN,23703
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
@@ -73,15 +73,14 @@ OL,10,G1500 BBC News NI update
 OL,11,     FThe latest national and
 OL,12,     Finternational news.
 OL,13,G1503 Connor Phillips
-OL,14,     FSpend your afternoon with Connor
-OL,15,     FPhillips with great music, craic
-OL,16,     Fand stories to make you smile.
-OL,17,G1600 BBC News NI update
-OL,18,     FThe latest national and
-OL,19,     Finternational news.
-OL,20,G1603 Mobile Disco with Connor Phillips
-OL,21,     FThe biggest anthems to get you
-OL,22,     Fmoving!
+OL,14,     FThe Connor Phillips Christmas Eve
+OL,15,     FParty! Enjoy live music from Niamh
+OL,16,     FNoade and the String Ninjas - plus
+OL,17,     Ffestive fun. It is a party after
+OL,18,     Fall!
+OL,19,G1600 BBC News NI update
+OL,20,     FThe latest national and
+OL,21,     Finternational news.
 OL,23,VppppppppppppppppppppppppppppppppppG3/6
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,238,200,300,120,0,100
@@ -89,26 +88,26 @@ PN,23704
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
-OL,5,G1700 Evening Extra
-OL,6,     FAll the day's news and analysis
-OL,7,     Fwith Richard Morgan. Discussing
-OL,8,     Fstories that matter to you and
-OL,9,     Fasking the questions you want
-OL,10,     Fanswered.
-OL,11,G1800 BBC News NI update
-OL,12,     FThe latest national and
-OL,13,     Finternational news.
-OL,14,G1805 Anne-Marie Wallace
-OL,15,     FAnne-Marie, your Christmas fairy,
-OL,16,     Fbrings you an extended Christmas
-OL,17,     Feve show full of fun.
-OL,18,G2000 BBC News NI update
-OL,19,     FThe latest national and
-OL,20,     Finternational news.
+OL,5,G1603 Mobile Disco with Connor Phillips
+OL,6,     FThe biggest Christmas anthems to
+OL,7,     Fget you moving!
+OL,8,G1700 Evening Extra
+OL,9,     FAll the day's news and analysis
+OL,10,     Fwith Richard Morgan. Discussing
+OL,11,     Fstories that matter to you and
+OL,12,     Fasking the questions you want
+OL,13,     Fanswered.
+OL,14,G1800 BBC News NI update
+OL,15,     FThe latest national and
+OL,16,     Finternational news.
+OL,17,G1805 Anne-Marie Wallace
+OL,18,     FAnne-Marie, your Christmas fairy,
+OL,19,     Fbrings you an extended Christmas
+OL,20,     Feve show full of fun.
 OL,23,VppppppppppppppppppppppppppppppppppG4/6
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,238,200,300,120,0,100
@@ -116,25 +115,28 @@ PN,23705
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
-OL,5,G2003 Christmas with the McLeans
-OL,6,     FJoin Kerry and Ralph live from
-OL,7,     Ftheir home as they count down to
-OL,8,     Fthe big day with an hour of family
-OL,9,     Ffavourite, sing-a-long Christmas
-OL,10,     Fsongs.
-OL,11,G2100 BBC News NI update
-OL,12,     FThe latest national and
-OL,13,     Finternational news.
-OL,14,G2103 Long Player with Steven Rainey
-OL,15,     FChristmas songs from left of the
-OL,16,     Fdial with Steven Rainey.
-OL,17,G2200 BBC News NI update
-OL,18,     FThe latest national and
-OL,19,     Finternational news.
+OL,5,G2000 BBC News NI update
+OL,6,     FThe latest national and
+OL,7,     Finternational news.
+OL,8,G2003 Christmas with the McLeans
+OL,9,     FJoin Kerry and Ralph live from
+OL,10,     Ftheir home as they count down to
+OL,11,     Fthe big day with an hour of family
+OL,12,     Ffavourite, sing-a-long Christmas
+OL,13,     Fsongs.
+OL,14,G2100 BBC News NI update
+OL,15,     FThe latest national and
+OL,16,     Finternational news.
+OL,17,G2103 Long Player with Steven Rainey
+OL,18,     FChristmas songs from left of the
+OL,19,     Fdial with Steven Rainey.
+OL,20,G2200 BBC News NI update
+OL,21,     FThe latest national and
+OL,22,     Finternational news.
 OL,23,VppppppppppppppppppppppppppppppppppG5/6
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,238,200,300,120,0,100
@@ -142,7 +144,7 @@ PN,23706
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F237A1798030205
+OL,0,        ECIMSBWebfax 2   F237A1798073349
 OL,1,Vzssssss{0Ww;js%7+ j 55 js1#7!wsjs%
 OL,2,Vupp=wfff5W-.*,%-. *,%-,(,% % -,* %V,,,,
 OL,3,V}yyy5CThursday
