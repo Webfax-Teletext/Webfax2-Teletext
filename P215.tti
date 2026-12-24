@@ -1,15 +1,151 @@
-PN,21500
-SC,0000
+PN,21501
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F215A1798071559
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
 OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
 OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
-OL,3,V}yyy5CWednesday
+OL,3,V}yyy5CThursday
 OL,5,G2350 Mar Radio Alba
 OL,6,     FTha BBC Radio nan Gaidheal mar BBC
 OL,7,     FRadio Alba. BBC Radio nan Gaidheal
 OL,8,     Fjoins BBC Radio Scotland.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,9,G0800 Aithris na Maidne
+OL,10,     FNaidheachdan ionadail, nC iseanta
+OL,11,     Fis eadar-nC iseanta gach madainn.
+OL,12,     FLocal, national and international
+OL,13,     Fnews each morning.
+OL,14,G0830 Cuairt mu Eilean BheC rnaraigh
+OL,15,     FCuairt mu BheC rnaraigh. A guided
+OL,16,     Ftour of Berneray with the Rev Dr
+OL,17,     FRoddy Macleod, Duncan MacKinnon
+OL,18,     Fand Donald John Macaskill.
+OL,23,VppppppppppppppppppppppppppppppppppG1/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21502
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CThursday
+OL,5,G0900 Naoi gu Deich
+OL,6,     F'S iomadh cuspair a tha fa
+OL,7,     Fchomhair Cathy NicDhomhnaill, is
+OL,8,     Fan Nollaig air fC ire. Cathy
+OL,9,     FMacDonald presents discussions
+OL,10,     Franging from mistletoe to
+OL,11,     FChristmas cookbooks.
+OL,12,G1000 A' Mire ri Moir
+OL,13,     FTha i beachdail, tha i beothail
+OL,14,     Fagus tha i a' feitheamh ribh le
+OL,15,     Ftaghadh ciuil. Morag MacDonald
+OL,16,     Fpresents her great choice of
+OL,17,     Ftraditional Gaelic music.
+OL,18,G1200 Feasgar an-diugh
+OL,19,     FNaidheachdan, comhradh, spors,
+OL,20,     Fceol agus fealla-dhC . News, chat,
+OL,21,     Fsport, music and entertainment.
+OL,23,VppppppppppppppppppppppppppppppppppG2/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21503
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CThursday
+OL,5,G1330 Caithream Ciuil
+OL,6,     FAn dC rna program le blas de gach
+OL,7,     FClC r na Seachdain a nochd air
+OL,8,     FCaithream Ciuil tro 2026. Mairead
+OL,9,     Fbrings us a taste of each Album of
+OL,10,     Fthe Week featured on Caithream
+OL,11,     FCiuil in 2026.
+OL,12,G1530 Sporscast
+OL,13,     FKerry Nic a' Phi ag innse do
+OL,14,     Fdh'Eileen NicDhomhnaill mun iomadh
+OL,15,     Fdubhlan a bha mu coinneamh ann an
+OL,16,     FReis Beinne Rathad an t-Sioda ann
+OL,17,     Fan Kyrgyzstan.
+OL,23,VppppppppppppppppppppppppppppppppppG3/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21504
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CThursday
+OL,5,G1600 Beartas Ghuthan na Nollaige
+OL,6,     FSC r-ghuthan de gach seorsa le
+OL,7,     FMC iri Anna NicUalraig. Program
+OL,8,     Fsonraichte airson na Nollaige.
+OL,9,     FSpecial festive edition of the
+OL,10,     Fshow where Mary Ann Kennedy
+OL,11,     Fcelebrates the human voice.
+OL,12,G1700 Aithris an Fheasgair
+OL,13,     FNaidheachdan nC iseanta is
+OL,14,     Fionadail. Local, national and
+OL,15,     Finternational news.
+OL,16,G1715 Siubhal gu Seachd le Pluto
+OL,17,     FCeol, fealla-dhC  agus suil air
+OL,18,     Fspors ionadail, nC iseanta agus
+OL,19,     Feadar-nC iseanta. Music and
+OL,20,     Fentertainment with Derek Pluto
+OL,21,     FMurray along with his Musical
+OL,22,     FLinks. Tweet @DerekPluto.
+OL,23,VppppppppppppppppppppppppppppppppppG4/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21505
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CThursday
+OL,5,G1900 Rapal
+OL,6,     FMegan NicGill-Fhaolain le orain
+OL,7,     Fdiofraichte Nollaig. A cosy
+OL,8,     Fselection of festive tunes with
+OL,9,     FMegan MacLellan.
+OL,10,G2100 Naoi gu Deich
+OL,11,     F'S iomadh cuspair a tha fa
+OL,12,     Fchomhair Cathy NicDhomhnaill, is
+OL,13,     Fan Nollaig air fC ire. Cathy
+OL,14,     FMacDonald presents discussions
+OL,15,     Franging from mistletoe to
+OL,16,     FChristmas cookbooks.
+OL,23,VppppppppppppppppppppppppppppppppppG5/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,216,200,300,120,0,100
+PN,21506
+SC,0006
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F215A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j#1w{jj#4uzjs5wsj
+OL,2,Vupp=wfff5W-.*,%-. *,%%***,!%** %-,*,$V,
+OL,3,V}yyy5CThursday
+OL,5,G2200 Seinn Moladh agus Gloir
+OL,6,     FA' cur fC ilte air an Nollaig le
+OL,7,     Ftaghadh de laoidhean, orain is
+OL,8,     Fteachdaireachdan sonraichte. A
+OL,9,     Fselection of carols and songs with
+OL,10,     Fspecial spiritual greetings to
+OL,11,     Fwelcome Christmas.
+OL,12,G2300 Mar Radio Alba
+OL,13,     FTha BBC Radio nan Gaidheal mar BBC
+OL,14,     FRadio Alba. BBC Radio nan Gaidheal
+OL,15,     Fjoins BBC Radio Scotland.
+OL,23,VppppppppppppppppppppppppppppppppppG6/6
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,216,200,300,120,0,100

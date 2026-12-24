@@ -1,16 +1,71 @@
-PN,25500
-SC,0000
+PN,25501
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F255A1798075250
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798093318
 OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
 OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
-OL,3,V}yyy5CWednesday
+OL,3,V}yyy5CThursday
+OL,5,G0600 Lorna Bailey at Breakfast
+OL,6,     FBig laughs, big stories, Sky Blues
+OL,7,     Fnews and the music you love.
+OL,8,G0900 Festive Stories
+OL,9,     FHeartwarming stories of people
+OL,10,     Ftravelling home at Christmas time.
+OL,11,G1000 Christmas at Coventry Cathedral
+OL,12,     FBBC CWR hosts a celebration of
+OL,13,     Fcarols and the festive spirit.
+OL,14,G1100 Vic Minett
+OL,15,     FRichard has great stories, great
+OL,16,     Fguests and The Rewind.
+OL,17,G1400 Trish Adudu on BBC CWR
+OL,18,     FMollie brings you great music, the
+OL,19,     Flatest news, big guests and
+OL,20,     Finspirational people.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,256,250,301,140,0,100
+PN,25502
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
+OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1700 Christmas at Coventry Cathedral
+OL,6,     FBBC CWR hosts a celebration of
+OL,7,     Fcarols and the festive spirit.
+OL,8,G1800 The Make a Difference Show
+OL,9,     FJoin Gaby Roslin for a Make a
+OL,10,     FDifference Christmas special.
+OL,11,G2000 Festive Stories
+OL,12,     FHeartwarming stories of people
+OL,13,     Ftravelling home at Christmas time.
+OL,14,G2100 Keeping Faith
+OL,15,     FCelebrate Christmas with carols,
+OL,16,     Fthe Archbishop of Canterbury, Fern
+OL,17,     FBritton and more.
+OL,18,G2200 The Late Show
+OL,19,     FAsma Younus with late-night
+OL,20,     Fconversation, stories and the
+OL,21,     Fsoundtrack to Christmas Eve.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,256,250,301,140,0,100
+PN,25503
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798093318
+OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
+OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
+OL,3,V}yyy5CThursday
 OL,5,G0100 Weekday overnights with BBC Radio
 OL,6,G     5 Live
 OL,7,     FLocal BBC Radio joins BBC Radio 5
 OL,8,     FLive through the night on a
 OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,256,250,301,140,0,100
