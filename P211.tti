@@ -1,14 +1,511 @@
-PN,21100
-SC,0000
+PN,21101
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F211A1798176030
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
-OL,3,V}yyy5CThursday
-OL,5,G0506 Newsday
+OL,3,V}yyy5CFriday
+OL,5,G0606 Newsday
 OL,6,     FLive news, business and sport from
 OL,7,     Faround the world.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,8,G0700 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G0706 Newsday
+OL,12,     FLive news, business and sport from
+OL,13,     Faround the world.
+OL,14,G0800 BBC News
+OL,15,     FThe latest five minute news
+OL,16,     Fbulletin from BBC World Service.
+OL,17,G0806 The Interview
+OL,18,     FAs 2026 draws to a close, this
+OL,19,     Fspecial episode of The Interview
+OL,20,     Fbrings together three of the most
+OL,21,     Fcompelling conversations from
+OL,22,     Facross the year.
+OL,23,VppppppppppppppppppppppppppppppppppG1/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21102
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0830 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0832 Business Daily
+OL,9,     FRahul Tandon and Will Bain are
+OL,10,     Fjoined by Matt Belloni, host of
+OL,11,     F'The Town' podcast to discuss
+OL,12,     Fwhether Robert Pattinson can bring
+OL,13,     Fsuccess to the role of James Bond.
+OL,14,G0850 Witness History
+OL,15,     FIn September 1994, one of the most
+OL,16,     Fsuccessful comedy series of all
+OL,17,     Ftime was broadcast on American
+OL,18,     Ftelevision.
+OL,19,G0900 BBC News
+OL,20,     FThe latest five minute news
+OL,21,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG2/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21103
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0906 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0930 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0932 BBC Inside Science
+OL,12,     FAs El Nino reaches its expected
+OL,13,     Fmaximum, the science and
+OL,14,     Fnear-global impacts of this
+OL,15,     Fextreme weather phenomenon.
+OL,16,G1000 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG3/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21104
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1006 Unexpected Elements
+OL,6,     FThe recently revived festive Welsh
+OL,7,     Ffolk tradition of the Mari Lwyd,
+OL,8,     For the Grey Mare, has us champing
+OL,9,     Fat the bit to explore some horse
+OL,10,     Fscience.
+OL,11,G1100 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G1106 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G1130 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
+OL,20,G1132 The Global Story
+OL,21,     FCan TV shows and movies reshape
+OL,22,     Fthe cities we live in?
+OL,23,VppppppppppppppppppppppppppppppppppG4/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21105
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1200 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1206 Outlook
+OL,9,     FA soldier remembers WW1's
+OL,10,     FChristmas Day truce in 1914, two
+OL,11,     Ffathers united by grief, the
+OL,12,     Fpenpals who met after 42 years of
+OL,13,     Fletters, and an unlikely
+OL,14,     Ffriendship with a flamingo.
+OL,15,G1250 Witness History
+OL,16,     FIn September 1994, one of the most
+OL,17,     Fsuccessful comedy series of all
+OL,18,     Ftime was broadcast on American
+OL,19,     Ftelevision.
+OL,20,G1300 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG5/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21106
+SC,0006
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1306 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G1330 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G1332 Heart and Soul
+OL,12,     FColm Flynn meets Alice and Sheryl
+OL,13,     FCooper to explore the rock star's
+OL,14,     Fjourney through addiction, the
+OL,15,     Ffaith he credits with saving his
+OL,16,     Flife and the marriage that
+OL,17,     Fsustained him.
+OL,18,G1400 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG6/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21107
+SC,0007
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1406 Newshour
+OL,6,     FInterviews, news and analysis of
+OL,7,     Fthe day's global events.
+OL,8,G1500 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G1506 His Majesty The King's Christmas
+OL,12,G     Message
+OL,13,     FHis Majesty the King's Christmas
+OL,14,     FMessage to the Commonwealth.
+OL,15,G1513 The Happy Pod
+OL,16,     FOur happiest stories from 2026,
+OL,17,     Fincluding the man who's saving
+OL,18,     Flives with the surgeon who saved
+OL,19,     Fhis, dads behind pints & ponytails
+OL,20,     Fand the mother using a tattoo to
+OL,21,     Ftalk to her son.
+OL,23,VppppppppppppppppppppppppppppppppppG7/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21108
+SC,0008
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1530 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G1532 World Business Report
+OL,9,     FLuke Wilson looks back on a big
+OL,10,     Fyear for business, money, work and
+OL,11,     Ftech.
+OL,12,G1600 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1606 How has the US-Israel war with...
+OL,16,     F...Iran changed the Middle East?.
+OL,17,     FA vibrant account of the day's
+OL,18,     Fevents with explanation and
+OL,19,     Freaction from those involved.
+OL,20,G1700 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG8/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21109
+SC,0009
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1706 How has the US-Israel war with...
+OL,6,     F...Iran changed the Middle East?.
+OL,7,     FA vibrant account of the day's
+OL,8,     Fevents with explanation and
+OL,9,     Freaction from those involved.
+OL,10,G1800 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G1806 Outlook
+OL,14,     FA soldier remembers WW1's
+OL,15,     FChristmas Day truce in 1914, two
+OL,16,     Ffathers united by grief, the
+OL,17,     Fpenpals who met after 42 years of
+OL,18,     Fletters, and an unlikely
+OL,19,     Ffriendship with a flamingo.
+OL,23,VppppppppppppppppppppppppppppppppppG9/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21110
+SC,0010
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1850 Witness History
+OL,6,     FIn September 1994, one of the most
+OL,7,     Fsuccessful comedy series of all
+OL,8,     Ftime was broadcast on American
+OL,9,     Ftelevision.
+OL,10,G1900 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G1906 The Newsroom
+OL,14,     FThe world's Newsroom brings you
+OL,15,     Fglobal events as they happen.
+OL,16,G1930 BBC News Summary
+OL,17,     FThe latest two minute news summary
+OL,18,     Ffrom BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG10/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21111
+SC,0011
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G1932 Sport Today
+OL,6,     FBBC sports correspondents tell the
+OL,7,     Fstory behind today's top sporting
+OL,8,     Fnews, with interviews and reports
+OL,9,     Ffrom across the world.
+OL,10,G2000 BBC News
+OL,11,     FThe latest five minute news
+OL,12,     Fbulletin from BBC World Service.
+OL,13,G2006 BBC Conversations
+OL,14,     FPeople around the world discuss
+OL,15,     Fits impact on the weather where
+OL,16,     Fthey live.
+OL,17,G2030 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG11/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21112
+SC,0012
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G2032 CrowdScience
+OL,6,     FHow closely have the CrowdScience
+OL,7,     Fteam been listening in 2026? With
+OL,8,     Flots of highlights from the past
+OL,9,     Fyear, it's time to put them to the
+OL,10,     Ftest with our annual end-of-year
+OL,11,     Fquiz.
+OL,12,G2100 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G2106 Newshour
+OL,16,     FInterviews, news and analysis of
+OL,17,     Fthe day's global events.
+OL,18,G2200 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG12/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21113
+SC,0013
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G2206 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G2230 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G2232 World Business Report
+OL,12,     FLuke Wilson looks back on a big
+OL,13,     Fyear for business, money, work and
+OL,14,     Ftech.
+OL,15,G2300 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG13/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21114
+SC,0014
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G2306 The Interview
+OL,6,     FAs 2026 draws to a close, this
+OL,7,     Fspecial episode of The Interview
+OL,8,     Fbrings together three of the most
+OL,9,     Fcompelling conversations from
+OL,10,     Facross the year.
+OL,11,G2330 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G2332 Heart and Soul
+OL,15,     FColm Flynn meets Alice and Sheryl
+OL,16,     FCooper to explore the rock star's
+OL,17,     Fjourney through addiction, the
+OL,18,     Ffaith he credits with saving his
+OL,19,     Flife and the marriage that
+OL,20,     Fsustained him.
+OL,23,VpppppppppppppppppppppppppppppppppG14/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21115
+SC,0015
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0000 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0006 Unexpected Elements
+OL,9,     FThe recently revived festive Welsh
+OL,10,     Ffolk tradition of the Mari Lwyd,
+OL,11,     For the Grey Mare, has us champing
+OL,12,     Fat the bit to explore some horse
+OL,13,     Fscience.
+OL,14,G0100 BBC News
+OL,15,     FThe latest five minute news
+OL,16,     Fbulletin from BBC World Service.
+OL,17,G0106 The Newsroom
+OL,18,     FThe world's Newsroom brings you
+OL,19,     Fglobal events as they happen.
+OL,20,G0130 BBC News Summary
+OL,21,     FThe latest two minute news summary
+OL,22,     Ffrom BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG15/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21116
+SC,0016
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0132 The Global Story
+OL,6,     FCan TV shows and movies reshape
+OL,7,     Fthe cities we live in?
+OL,8,G0200 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G0206 The Newsroom
+OL,12,     FThe world's Newsroom brings you
+OL,13,     Fglobal events as they happen.
+OL,14,G0230 BBC News Summary
+OL,15,     FThe latest two minute news summary
+OL,16,     Ffrom BBC World Service.
+OL,17,G0232 Stumped
+OL,18,     FThe Best of Stumped in 2026,
+OL,19,     Ffeaturing interviews with Smriti
+OL,20,     FMandhana, Mushtaq Ahmed and Ian
+OL,21,     FBishop.
+OL,23,VpppppppppppppppppppppppppppppppppG16/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21117
+SC,0017
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0300 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0306 Outlook
+OL,9,     FA soldier remembers WW1's
+OL,10,     FChristmas Day truce in 1914, two
+OL,11,     Ffathers united by grief, the
+OL,12,     Fpenpals who met after 42 years of
+OL,13,     Fletters, and an unlikely
+OL,14,     Ffriendship with a flamingo.
+OL,15,G0350 Witness History
+OL,16,     FIn September 1994, one of the most
+OL,17,     Fsuccessful comedy series of all
+OL,18,     Ftime was broadcast on American
+OL,19,     Ftelevision.
+OL,20,G0400 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG17/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21118
+SC,0018
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0406 Unexpected Elements
+OL,6,     FThe recently revived festive Welsh
+OL,7,     Ffolk tradition of the Mari Lwyd,
+OL,8,     For the Grey Mare, has us champing
+OL,9,     Fat the bit to explore some horse
+OL,10,     Fscience.
+OL,11,G0500 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G0506 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G0530 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG18/19
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21119
+SC,0019
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798179653
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CFriday
+OL,5,G0532 Inheritance
+OL,6,     F9/10. The Agnelli family hit the
+OL,7,     Fheadlines for all the wrong
+OL,8,     Freasons as the inheritance battle
+OL,9,     Fintensifies.
+OL,10,G0550 More or Less
+OL,11,     FSome of our favourite More or Less
+OL,12,     Fpeople select their numbers of the
+OL,13,     Fyear.
+OL,23,VpppppppppppppppppppppppppppppppppG19/19
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100

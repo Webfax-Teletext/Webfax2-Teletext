@@ -2,121 +2,108 @@ PN,48801
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1798093318
+OL,0,        ECIMSBWebfax 2   F488A1798179654
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CFriday
-OL,5,G0000 Scoth an Deardaoin
-OL,6,     FScoth an Deardaoin
+OL,3,V}yyy5CSaturday
+OL,5,G0100 Scoth na hAoine
+OL,6,     FScoth na hAoine
 OL,7,G0800 Beal Maidine
 OL,8,     FClar ceoil a chur i lathair ag
-OL,9,     FGrainne Ni Dhomhnaill.
-OL,10,G1000 Priomhscealta na Nuachta
-OL,11,     FPriomhscealta na Nuachta.
-OL,12,G1002 Aifreann an Lae
-OL,13,     FAifreann na Nollag a chraoladh beo
-OL,14,     Fo Sheipeal Mhic Dara, An Cheathru
-OL,15,     FRua, Co. na Gaillimhe.
-OL,16,G1100 Realta Orga Riogacha
-OL,17,     FSmaointe, ceol agus iomainn Nollag
-OL,18,     Fleis an tAthair Brian O Fearraigh.
-OL,23,VppppppppppppppppppppppppppppppppppG1/5
+OL,9,     FCaoimhin O Se.
+OL,10,G1000 Cas Ceirnin
+OL,11,     FCeol agus iarratais, a chur i
+OL,12,     Flathair ag Padraig O Braonain.
+OL,13,G1100 An tSeachtain le Mairin Ni Ghadhra
+OL,14,     FSuil siar ar scealta mora nuachta,
+OL,15,     Fpolaitiochta agus cursai reatha na
+OL,16,     Fbliana le Mairin Ni Ghadhra.
+OL,17,G1200 Priomhscealta na Nuachta agus na
+OL,18,G     Gaeltachta
+OL,19,     FPriomhscealta na Nuachta agus na
+OL,20,     FGaeltachta.
+OL,23,VppppppppppppppppppppppppppppppppppG1/4
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
 PN,48802
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1798093318
+OL,0,        ECIMSBWebfax 2   F488A1798179654
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CFriday
-OL,5,G1200 Togha agus Rogha
+OL,3,V}yyy5CSaturday
+OL,5,G1208 Togha agus Rogha
 OL,6,     FCeol agus iarratais a chur i
-OL,7,     Flathair ag Edel Ni Loibhead, beo o
-OL,8,     Fstiuideo Bhaile na nGall i gContae
-OL,9,     FChiarrai.
-OL,10,G1300 Cas Ceirnin
-OL,11,     FCeol agus iarratais, a chur i
-OL,12,     Flathair ag Padraig O Braonain.
-OL,13,G1400 Togha agus Rogha
-OL,14,     FClar iarratais cheoil agus amhrain
-OL,15,     Fa chur i lathair beo o stiuideo
-OL,16,     FChasla gach maidin Domhnaigh.
-OL,23,VppppppppppppppppppppppppppppppppppG2/5
+OL,7,     Flathair ag Slaine Ni Chathallain,
+OL,8,     Fbeo o stiuideo Bhaile na nGall i
+OL,9,     FgContae Chiarrai.
+OL,10,G1300 Priomhscealta na Nuachta agus na
+OL,11,G     Gaeltachta
+OL,12,     FPriomhscealta na Nuachta agus na
+OL,13,     FGaeltachta.
+OL,14,G1320 Togha agus Rogha
+OL,15,     FCeol agus iarratais a chur i
+OL,16,     Flathair ag Slaine Ni Chathallain,
+OL,17,     Fbeo o stiuideo Bhaile na nGall i
+OL,18,     FgContae Chiarrai.
+OL,19,G1400 Sport an tSathairn
+OL,20,     FFaisneis, tuairisci, torthai,
+OL,21,     Fanailis agus trachtaireacht ar
+OL,22,     Fchursai spoirt an tSathairn.
+OL,23,VppppppppppppppppppppppppppppppppppG2/4
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
 PN,48803
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1798093318
+OL,0,        ECIMSBWebfax 2   F488A1798179654
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CFriday
-OL,5,G1500 Caruil na Nollag
-OL,6,     FBeidh caruil thraidisiunta agus
-OL,7,     Fpiosai ceoil speisialta o Chill
-OL,8,     FChainnigh, Conamara, Ciarrai agus
-OL,9,     FDun na nGall le cloisteail - ceol
-OL,10,     Fa chraolfar ar RTE One trathnona
-OL,11,     Finniu.
-OL,12,G1600 An Saoi Focal: Scealta agus taithi
-OL,13,G     Johnny Choil Mhaidhc Ui
-OL,14,G     Choisdealbha
-OL,15,     FSa gclar seo,An Saoi Focal:
-OL,16,     FScealta agus taithi Johnny Choil
-OL,17,     FMhaidhc Ui Choisdealbha, cloisfear
-OL,18,     Fleacht a thug Johnny Choil Mhaidhc
-OL,19,     Fi Rosmuc i 1969 faoi cheird na
-OL,20,     Fscribhneoireachta.
-OL,23,VppppppppppppppppppppppppppppppppppG3/5
+OL,3,V}yyy5CSaturday
+OL,5,G1700 Priomhscealta na Nuachta agus na
+OL,6,G     Gaeltachta
+OL,7,     FPriomhscealta na Nuachta agus na
+OL,8,     FGaeltachta.
+OL,9,G1705 La an Dreoilin - Caint agus
+OL,10,G     Seanchas
+OL,11,     FClar comhra agus seanchais
+OL,12,     Fbunaithe ar abhar cartlainne an
+OL,13,     Fraidio a dheanann cur sios ar La
+OL,14,     Fan Dreoilin, na nosanna agus na
+OL,15,     Fpiseoga a bhain leis an la fado.
+OL,16,G1800 Priomhscealta na Nuachta agus na
+OL,17,G     Gaeltachta
+OL,18,     FPriomhscealta na Nuachta agus na
+OL,19,     FGaeltachta.
+OL,23,VppppppppppppppppppppppppppppppppppG3/4
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
 PN,48804
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1798093318
+OL,0,        ECIMSBWebfax 2   F488A1798179654
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CFriday
-OL,5,G1700 Coisir Cheoil, An tAmhran is Ansa
-OL,6,G     Linn
-OL,7,     FCeolchoirm speisialta le RTE
-OL,8,     FRaidio na Gaeltachta agus
-OL,9,     FCeolfhoireann Coirme RTE, i
-OL,10,     Fgcomhair le ceoltoiri agus grupai
-OL,11,     Fceoil aitheanta, beo o Theach
-OL,12,     FPobail Chriost Ri i nDun na nGall
-OL,13,G1830 An Nollaig - Caint agus Seanchas
-OL,14,     FClar comhra agus seanchais
-OL,15,     Fbunaithe ar abhar cartlainne an
-OL,16,     Fraidio a dheanann cur sios ar An
-OL,17,     FNollaig, na nosanna agus na
-OL,18,     Fpiseoga a bhain leis an la fado.
-OL,23,VppppppppppppppppppppppppppppppppppG4/5
-OL,24,ANext PageBReg Radio CReg SportFShowreel
-FL,489,250,301,140,0,100
-PN,48805
-SC,0005
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F488A1798093318
-OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
-OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
-OL,3,V}yyy5CFriday
-OL,5,G1900 Cuireadh Chun Ceoil
-OL,6,     FIs e an ceoltoir agus an cumadoir
-OL,7,     Faitheanta, Peadar O Riada o Chuil
-OL,8,     FAodha, a chuireann an clar ceoil
-OL,9,     Fseo i lathair.
-OL,10,G2100 Corn Ui Riada
-OL,11,     FPriomhchomortas sean-nois an
-OL,12,     FOireachtais, a chur i lathair o
-OL,13,     FChill Airne, Co. Chiarrai.
-OL,14,G0100 Scoth na hAoine
-OL,15,     FScoth na hAoine
-OL,23,VppppppppppppppppppppppppppppppppppG5/5
+OL,3,V}yyy5CSaturday
+OL,5,G1830 Blas
+OL,6,     FScealta beaga agus mora phobal na
+OL,7,     FGaeilge ar fud an tuaiscirt.
+OL,8,     FLeiriu de chuid BBC Gaeilge
+OL,9,G1900 Ceiliuradh Ceoil
+OL,10,     FCeolchoirm cheiliurtha a chuirfidh
+OL,11,     Ftus le Scoil Samhraidh Willie
+OL,12,     FClancy 2026, beo o Shraid na
+OL,13,     FCathrach i gCo. an Chlair.
+OL,14,G2100 Morchomortas Sean-Nois na mBan
+OL,15,     FMorchomortas Sean-Nois na mBan a
+OL,16,     Fchur i lathair beo o Oireachtas na
+OL,17,     FSamhna i gCill Airne, Co.
+OL,18,     FChiarrai.
+OL,19,G0000 Scoth na Seachtaine
+OL,20,     FScoth na Seachtaine
+OL,23,VppppppppppppppppppppppppppppppppppG4/4
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,489,250,301,140,0,100
