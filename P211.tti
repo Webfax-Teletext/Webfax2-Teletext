@@ -2,27 +2,28 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0932 Americast
-OL,6,     FJoin Americast for insights and
-OL,7,     Fanalysis on what's happening
-OL,8,     Finside Trump's White House.
-OL,9,G1000 BBC News
+OL,5,G1006 Not by the Playbook
+OL,6,     FA look back at some of our
+OL,7,     Ffavourite guests from the year
+OL,8,     Fgone by.
+OL,9,G1100 BBC News
 OL,10,     FThe latest five minute news
 OL,11,     Fbulletin from BBC World Service.
-OL,12,G1006 Not by the Playbook
-OL,13,     FA look back at some of our
-OL,14,     Ffavourite guests from the year
-OL,15,     Fgone by.
-OL,16,G1100 BBC News
-OL,17,     FThe latest five minute news
-OL,18,     Fbulletin from BBC World Service.
-OL,19,G1106 The Newsroom
-OL,20,     FThe world's Newsroom brings you
-OL,21,     Fglobal events as they happen.
+OL,12,G1106 The Newsroom
+OL,13,     FThe world's Newsroom brings you
+OL,14,     Fglobal events as they happen.
+OL,15,G1130 BBC News Summary
+OL,16,     FThe latest two minute news summary
+OL,17,     Ffrom BBC World Service.
+OL,18,G1132 Health Check
+OL,19,     FThe mysterious neurological
+OL,20,     Fcondition is largely reported by
+OL,21,     FUnited States spies, diplomats and
+OL,22,     Ftheir families.
 OL,23,VppppppppppppppppppppppppppppppppppG1/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -30,28 +31,26 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1130 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G1132 Health Check
-OL,9,     FThe mysterious neurological
-OL,10,     Fcondition is largely reported by
-OL,11,     FUnited States spies, diplomats and
-OL,12,     Ftheir families.
-OL,13,G1200 BBC News
-OL,14,     FThe latest five minute news
-OL,15,     Fbulletin from BBC World Service.
-OL,16,G1206 BBC Correspondents' Look Ahead
-OL,17,     FBBC correspondents around the
-OL,18,     Fworld discuss the events set to
-OL,19,     Fshape the next 12 months - from
-OL,20,     Fthe conflicts in Ukraine and the
-OL,21,     FMiddle East, to elections across
-OL,22,     FEurope and Africa.
+OL,5,G1200 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1206 BBC Correspondents' Look Ahead
+OL,9,     FBBC correspondents around the
+OL,10,     Fworld discuss the events set to
+OL,11,     Fshape the next 12 months - from
+OL,12,     Fthe conflicts in Ukraine and the
+OL,13,     FMiddle East, to elections across
+OL,14,     FEurope and Africa.
+OL,15,G1300 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,18,G1306 Newshour
+OL,19,     FInterviews, news and analysis of
+OL,20,     Fthe day's global events.
 OL,23,VppppppppppppppppppppppppppppppppppG2/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -59,26 +58,26 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1300 BBC News
+OL,5,G1400 BBC News
 OL,6,     FThe latest five minute news
 OL,7,     Fbulletin from BBC World Service.
-OL,8,G1306 Newshour
-OL,9,     FInterviews, news and analysis of
-OL,10,     Fthe day's global events.
-OL,11,G1400 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G1406 Sportsworld
-OL,15,     FLive sport from around the world
-OL,16,     Fwith news, interviews and
-OL,17,     Fanalysis.
-OL,18,G1800 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,8,G1406 Sportsworld
+OL,9,     FLive sport from around the world
+OL,10,     Fwith news, interviews and
+OL,11,     Fanalysis.
+OL,12,G1800 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1806 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G1830 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG3/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -86,28 +85,25 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1806 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G1830 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G1832 Inheritance
-OL,12,     F9/10. The Agnelli family hit the
-OL,13,     Fheadlines for all the wrong
-OL,14,     Freasons as the inheritance battle
-OL,15,     Fintensifies.
-OL,16,G1850 Sporting Witness
-OL,17,     FIn the 1960s, political prisoners
-OL,18,     Fin apartheid South Africa fought
-OL,19,     Ffor the right to play football.
-OL,20,     FMarcus Solomon helped build the
-OL,21,     FMakana Football Association on
-OL,22,     FRobben Island.
+OL,5,G1832 Inheritance
+OL,6,     F9/10. The Agnelli family hit the
+OL,7,     Fheadlines for all the wrong
+OL,8,     Freasons as the inheritance battle
+OL,9,     Fintensifies.
+OL,10,G1850 Sporting Witness
+OL,11,     FIn the 1960s, political prisoners
+OL,12,     Fin apartheid South Africa fought
+OL,13,     Ffor the right to play football.
+OL,14,     FMarcus Solomon helped build the
+OL,15,     FMakana Football Association on
+OL,16,     FRobben Island.
+OL,17,G1900 BBC News
+OL,18,     FThe latest five minute news
+OL,19,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG4/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -115,28 +111,28 @@ PN,21105
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G1900 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G1906 The Documentary
-OL,9,     FA tribute to the British film
-OL,10,     Factor Sir Michael Caine, who died
-OL,11,     Fin December 2026 aged 93.
-OL,12,G2000 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G2006 The Arts Hour
-OL,16,     FNikki Bedi chats to Belgium's
-OL,17,     FLukas Dhont about his new
-OL,18,     FOscar-tipped film Coward, a
-OL,19,     Fromantic drama set in World War
-OL,20,     FOne. Plus Denis Villeneuve
-OL,21,     Fdiscusses directing Dune: Part
-OL,22,     FThree.
+OL,5,G1906 The Documentary
+OL,6,     FA tribute to the British film
+OL,7,     Factor Sir Michael Caine, who died
+OL,8,     Fin December 2026 aged 93.
+OL,9,G2000 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G2006 The Arts Hour
+OL,13,     FNikki Bedi chats to Belgium's
+OL,14,     FLukas Dhont about his new
+OL,15,     FOscar-tipped film Coward, a
+OL,16,     Fromantic drama set in World War
+OL,17,     FOne. Plus Denis Villeneuve
+OL,18,     Fdiscusses directing Dune: Part
+OL,19,     FThree.
+OL,20,G2100 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG5/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -144,25 +140,27 @@ PN,21106
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G2100 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G2106 Newshour
-OL,9,     FInterviews, news and analysis of
-OL,10,     Fthe day's global events.
-OL,11,G2200 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G2206 The Newsroom
-OL,15,     FThe world's Newsroom brings you
-OL,16,     Fglobal events as they happen.
-OL,17,G2230 BBC News Summary
-OL,18,     FThe latest two minute news summary
-OL,19,     Ffrom BBC World Service.
+OL,5,G2106 Newshour
+OL,6,     FInterviews, news and analysis of
+OL,7,     Fthe day's global events.
+OL,8,G2200 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G2206 The Newsroom
+OL,12,     FThe world's Newsroom brings you
+OL,13,     Fglobal events as they happen.
+OL,14,G2230 BBC News Summary
+OL,15,     FThe latest two minute news summary
+OL,16,     Ffrom BBC World Service.
+OL,17,G2232 This Is Africa
+OL,18,     FDJ Edu is joined by Nigerian DJ
+OL,19,     Fand producer Aniko, the founder of
+OL,20,     Fthe underground rave series Group
+OL,21,     FTherapy.
 OL,23,VppppppppppppppppppppppppppppppppppG6/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -170,25 +168,27 @@ PN,21107
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G2232 This Is Africa
-OL,6,     FDJ Edu is joined by Nigerian DJ
-OL,7,     Fand producer Aniko, the founder of
-OL,8,     Fthe underground rave series Group
-OL,9,     FTherapy.
-OL,10,G2300 BBC News
-OL,11,     FThe latest five minute news
-OL,12,     Fbulletin from BBC World Service.
-OL,13,G2306 Not by the Playbook
-OL,14,     FA look back at some of our
-OL,15,     Ffavourite guests from the year
-OL,16,     Fgone by.
-OL,17,G0000 BBC News
-OL,18,     FThe latest five minute news
-OL,19,     Fbulletin from BBC World Service.
+OL,5,G2300 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G2306 Not by the Playbook
+OL,9,     FA look back at some of our
+OL,10,     Ffavourite guests from the year
+OL,11,     Fgone by.
+OL,12,G0000 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0006 BBC Conversations
+OL,16,     FPeople around the world discuss
+OL,17,     Fits impact on the weather where
+OL,18,     Fthey live.
+OL,19,G0030 BBC News Summary
+OL,20,     FThe latest two minute news summary
+OL,21,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG7/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -196,27 +196,26 @@ PN,21108
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0006 BBC Conversations
-OL,6,     FPeople around the world discuss
-OL,7,     Fits impact on the weather where
-OL,8,     Fthey live.
-OL,9,G0030 BBC News Summary
-OL,10,     FThe latest two minute news summary
-OL,11,     Ffrom BBC World Service.
-OL,12,G0032 The Documentary
-OL,13,     FBestselling author Juhea Kim
-OL,14,     Fexplores the history of the Korean
-OL,15,     Ftiger through the intertwined
-OL,16,     Fhistories, cultures and landscapes
-OL,17,     Fof East Asia and their possible
-OL,18,     Freturn to Korea.
-OL,19,G0100 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G0032 The Documentary
+OL,6,     FBestselling author Juhea Kim
+OL,7,     Fexplores the history of the Korean
+OL,8,     Ftiger through the intertwined
+OL,9,     Fhistories, cultures and landscapes
+OL,10,     Fof East Asia and their possible
+OL,11,     Freturn to Korea.
+OL,12,G0100 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0106 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G0130 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG8/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -224,28 +223,28 @@ PN,21109
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0106 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0130 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0132 Inheritance
-OL,12,     F9/10. The Agnelli family hit the
-OL,13,     Fheadlines for all the wrong
-OL,14,     Freasons as the inheritance battle
-OL,15,     Fintensifies.
-OL,16,G0150 Sporting Witness
-OL,17,     FIn the 1960s, political prisoners
-OL,18,     Fin apartheid South Africa fought
-OL,19,     Ffor the right to play football.
-OL,20,     FMarcus Solomon helped build the
-OL,21,     FMakana Football Association on
-OL,22,     FRobben Island.
+OL,5,G0132 Inheritance
+OL,6,     F9/10. The Agnelli family hit the
+OL,7,     Fheadlines for all the wrong
+OL,8,     Freasons as the inheritance battle
+OL,9,     Fintensifies.
+OL,10,G0150 Sporting Witness
+OL,11,     FIn the 1960s, political prisoners
+OL,12,     Fin apartheid South Africa fought
+OL,13,     Ffor the right to play football.
+OL,14,     FMarcus Solomon helped build the
+OL,15,     FMakana Football Association on
+OL,16,     FRobben Island.
+OL,17,G0200 BBC News
+OL,18,     FThe latest five minute news
+OL,19,     Fbulletin from BBC World Service.
+OL,20,G0206 The Newsroom
+OL,21,     FThe world's Newsroom brings you
+OL,22,     Fglobal events as they happen.
 OL,23,VppppppppppppppppppppppppppppppppppG9/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -253,27 +252,28 @@ PN,21110
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0200 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0206 The Newsroom
-OL,9,     FThe world's Newsroom brings you
-OL,10,     Fglobal events as they happen.
-OL,11,G0230 BBC News Summary
-OL,12,     FThe latest two minute news summary
-OL,13,     Ffrom BBC World Service.
-OL,14,G0232 Health Check
-OL,15,     FThe mysterious neurological
-OL,16,     Fcondition is largely reported by
-OL,17,     FUnited States spies, diplomats and
-OL,18,     Ftheir families.
-OL,19,G0300 BBC News
-OL,20,     FThe latest five minute news
-OL,21,     Fbulletin from BBC World Service.
+OL,5,G0230 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0232 Health Check
+OL,9,     FThe mysterious neurological
+OL,10,     Fcondition is largely reported by
+OL,11,     FUnited States spies, diplomats and
+OL,12,     Ftheir families.
+OL,13,G0300 BBC News
+OL,14,     FThe latest five minute news
+OL,15,     Fbulletin from BBC World Service.
+OL,16,G0306 BBC Correspondents' Look Ahead
+OL,17,     FBBC correspondents around the
+OL,18,     Fworld discuss the events set to
+OL,19,     Fshape the next 12 months - from
+OL,20,     Fthe conflicts in Ukraine and the
+OL,21,     FMiddle East, to elections across
+OL,22,     FEurope and Africa.
 OL,23,VpppppppppppppppppppppppppppppppppG10/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -281,27 +281,28 @@ PN,21111
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0306 BBC Correspondents' Look Ahead
-OL,6,     FBBC correspondents around the
-OL,7,     Fworld discuss the events set to
-OL,8,     Fshape the next 12 months - from
-OL,9,     Fthe conflicts in Ukraine and the
-OL,10,     FMiddle East, to elections across
-OL,11,     FEurope and Africa.
-OL,12,G0400 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G0406 From Our Own Correspondent
-OL,16,     FTexts from Tehran through a year
-OL,17,     Fof war; secrets and lies emerge in
-OL,18,     FHungary as its secret police files
-OL,19,     Fare opened; Fray Bentos, the
-OL,20,     FUruguayan town whose beef fed the
-OL,21,     Fworld.
+OL,5,G0400 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0406 From Our Own Correspondent
+OL,9,     FTexts from Tehran through a year
+OL,10,     Fof war; secrets and lies emerge in
+OL,11,     FHungary as its secret police files
+OL,12,     Fare opened; Fray Bentos, the
+OL,13,     FUruguayan town whose beef fed the
+OL,14,     Fworld.
+OL,15,G0430 BBC News Summary
+OL,16,     FThe latest two minute news summary
+OL,17,     Ffrom BBC World Service.
+OL,18,G0432 BBC Inside Science
+OL,19,     FAs El Nino reaches its expected
+OL,20,     Fmaximum, the science and
+OL,21,     Fnear-global impacts of this
+OL,22,     Fextreme weather phenomenon.
 OL,23,VpppppppppppppppppppppppppppppppppG11/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -309,27 +310,24 @@ PN,21112
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0430 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G0432 BBC Inside Science
-OL,9,     FAs El Nino reaches its expected
-OL,10,     Fmaximum, the science and
-OL,11,     Fnear-global impacts of this
-OL,12,     Fextreme weather phenomenon.
-OL,13,G0500 BBC News
-OL,14,     FThe latest five minute news
-OL,15,     Fbulletin from BBC World Service.
-OL,16,G0506 The Newsroom
-OL,17,     FThe world's Newsroom brings you
-OL,18,     Fglobal events as they happen.
-OL,19,G0530 BBC News Summary
-OL,20,     FThe latest two minute news summary
-OL,21,     Ffrom BBC World Service.
+OL,5,G0500 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0506 The Newsroom
+OL,9,     FThe world's Newsroom brings you
+OL,10,     Fglobal events as they happen.
+OL,11,G0530 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G0532 Asia Specific
+OL,15,     FDoes Taiwan's year-long military
+OL,16,     Fservice help boost morale and
+OL,17,     Fprepare its soldiers if China
+OL,18,     Fmakes a move?
 OL,23,VpppppppppppppppppppppppppppppppppG12/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -337,22 +335,17 @@ PN,21113
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798278567
+OL,0,        ECIMSBWebfax 2   F211A1798280342
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CSaturday
-OL,5,G0532 Asia Specific
-OL,6,     FDoes Taiwan's year-long military
-OL,7,     Fservice help boost morale and
-OL,8,     Fprepare its soldiers if China
-OL,9,     Fmakes a move?
-OL,10,G0550 Sporting Witness
-OL,11,     FIn the 1960s, political prisoners
-OL,12,     Fin apartheid South Africa fought
-OL,13,     Ffor the right to play football.
-OL,14,     FMarcus Solomon helped build the
-OL,15,     FMakana Football Association on
-OL,16,     FRobben Island.
+OL,5,G0550 Sporting Witness
+OL,6,     FIn the 1960s, political prisoners
+OL,7,     Fin apartheid South Africa fought
+OL,8,     Ffor the right to play football.
+OL,9,     FMarcus Solomon helped build the
+OL,10,     FMakana Football Association on
+OL,11,     FRobben Island.
 OL,23,VpppppppppppppppppppppppppppppppppG13/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
