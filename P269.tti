@@ -1,16 +1,71 @@
-PN,26900
-SC,0000
+PN,26901
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F269A1798334454
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1798352450
 OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
 OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
-OL,3,V}yyy5CSaturday
-OL,5,G0100 Weekend overnights with BBC Radio
+OL,3,V}yyy5CSunday
+OL,5,G0600 Fiona Mills on BBC Radio
+OL,6,G     Lincolnshire
+OL,7,     FFiona has a bright start to your
+OL,8,     Fday with ideas for the weekend.
+OL,9,G1000 Sean Dunderdale on BBC Radio
+OL,10,G     Lincolnshire
+OL,11,     FSean livens up your weekend with
+OL,12,     Fgreat guests, conversation and
+OL,13,     Fmusic.
+OL,14,G1400 The Make a Difference Show
+OL,15,     FMake a Difference Award winners
+OL,16,     Fshare their stories with Take
+OL,17,     FThat.
+OL,18,G1500 The Make a Difference Show
+OL,19,     FGaby Roslin talks to some amazing
+OL,20,     Fpeople making a difference where
+OL,21,     Fwe live.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,270,250,301,140,0,100
+PN,26902
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1798352450
+OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
+OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
+OL,3,V}yyy5CSunday
+OL,5,G1700 The Make a Difference Show
+OL,6,     FMake a Difference Award winners
+OL,7,     Fshare their stories with James
+OL,8,     FBlunt.
+OL,9,G1800 Lincolnshire Farmwatch
+OL,10,     FYour weekly round-up of rural life
+OL,11,     Fin Lincolnshire with Sean
+OL,12,     FDunderdale.
+OL,13,G1900 Tim Walker's Folk
+OL,14,     FThe best folk music from
+OL,15,     FLincolnshire and beyond with Tim
+OL,16,     FWalker.
+OL,17,G2200 The Late Show
+OL,18,     FAsma Younus with late-night
+OL,19,     Fconversation, stories and the
+OL,20,     Fsoundtrack to your night.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,270,250,301,140,0,100
+PN,26903
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F269A1798352450
+OL,1,Vzssssss{0Ww;js%7+ j jjkj+jkj jkjsjz*js
+OL,2,Vupp=wfff5W-.*,%-. *,****.*.*,**(.** *,
+OL,3,V}yyy5CSunday
+OL,5,G0100 Weekday overnights with BBC Radio
 OL,6,G     5 Live
 OL,7,     FLocal BBC Radio joins BBC Radio 5
 OL,8,     FLive through the night on a
-OL,9,     Fweekend.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,9,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,270,250,301,140,0,100
