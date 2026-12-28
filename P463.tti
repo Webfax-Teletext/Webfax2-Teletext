@@ -2,23 +2,28 @@ PN,46301
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1798478468
+OL,0,        ECIMSBWebfax 2   F463A1798482052
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
 OL,3,V}yyy5CMonday
-OL,5,G1705 Oileanach
-OL,6,     FSa tsraith nua seo d'Oileanach,
-OL,7,     Fteann Treasa Bhreathnach isteach
-OL,8,     Far cheithre cinn de na hoileain
-OL,9,     Fsin ata suite amuigh o chosta
-OL,10,     FChonamara i lar na farraige.
-OL,11,G1800 Nuacht a Se
-OL,12,     FAn barr is deireanai nuachta
-OL,13,     Fnaisiunta, idirnaisiunta agus
-OL,14,     Faitiuil.
-OL,15,G1830 Fograi an Lae
-OL,16,     FImeachtai agus fograi na
-OL,17,     FGaeltachta.
+OL,5,G1800 Nuacht a Se
+OL,6,     FAn barr is deireanai nuachta
+OL,7,     Fnaisiunta, idirnaisiunta agus
+OL,8,     Faitiuil.
+OL,9,G1830 Fograi an Lae
+OL,10,     FImeachtai agus fograi na
+OL,11,     FGaeltachta.
+OL,12,G1900 Ceol Binn o na Beanna
+OL,13,     FBeidh feasta ceoil o Chuige
+OL,14,     FChonnacht le cloisteail san
+OL,15,     FgCeolchoirm cheiliurtha ar
+OL,16,     FChomhaltas Ceoiltoiri Eireann 75 a
+OL,17,     Fchraoladh beo o Ionad Mhichael
+OL,18,     FColeman, Co Shligigh.
+OL,19,G2100 An Bothar go Nashville
+OL,20,     FSraith faoi na hamhranaithe is mo
+OL,21,     Fle ra sa cheol tire le Jo Ni
+OL,22,     FCheide.
 OL,23,VppppppppppppppppppppppppppppppppppG1/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,464,250,301,140,0,100
@@ -26,27 +31,16 @@ PN,46302
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F463A1798478468
+OL,0,        ECIMSBWebfax 2   F463A1798482052
 OL,1,Vzssssss{0Ww;"k#js1 w; j#5w{ j#1
 OL,2,Vupp=wfff5W%* * *,$ %* * %%* *,%V,,,,,,,
 OL,3,V}yyy5CMonday
-OL,5,G1900 Ceol Binn o na Beanna
-OL,6,     FBeidh feasta ceoil o Chuige
-OL,7,     FChonnacht le cloisteail san
-OL,8,     FgCeolchoirm cheiliurtha ar
-OL,9,     FChomhaltas Ceoiltoiri Eireann 75 a
-OL,10,     Fchraoladh beo o Ionad Mhichael
-OL,11,     FColeman, Co Shligigh.
-OL,12,G2100 An Bothar go Nashville
-OL,13,     FSraith faoi na hamhranaithe is mo
-OL,14,     Fle ra sa cheol tire le Jo Ni
-OL,15,     FCheide.
-OL,16,G2300 An Taobh Tuathail
-OL,17,     FCeol eagsuil do chach, a chur i
-OL,18,     Flathair ag Cian O Ciobhain. Is
-OL,19,     Fathchraoladh e seo.
-OL,20,G0100 Scoth an Luain
-OL,21,     FScoth an Luain
+OL,5,G2300 An Taobh Tuathail
+OL,6,     FCeol eagsuil do chach, a chur i
+OL,7,     Flathair ag Cian O Ciobhain. Is
+OL,8,     Fathchraoladh e seo.
+OL,9,G0100 Scoth an Luain
+OL,10,     FScoth an Luain
 OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,464,250,301,140,0,100
