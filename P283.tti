@@ -1,16 +1,53 @@
-PN,28300
-SC,0000
+PN,28301
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F283A1798420800
+PS,c008
+OL,0,        ECIMSBWebfax 2   F283A1798438910
 OL,1,Vzssssss{0Ww;js%7+ js"7jkj:js
 OL,2,Vupp=wfff5W-.*,%-. (. %*.***,V(,,,,,,,,,
-OL,3,V}yyy5CSunday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CMonday
+OL,5,G0600 Susan Hanks on BBC Radio Stoke
+OL,6,     FSusan starts the day with all you
+OL,7,     Fneed to know and all the music you
+OL,8,     Flove.
+OL,9,G0900 The Make a Difference Show
+OL,10,     FMake a Difference Award winners
+OL,11,     Fshare their stories with Take
+OL,12,     FThat.
+OL,13,G1000 Paula White
+OL,14,     FPaula takes you into the afternoon
+OL,15,     Fwith your stories and great music.
+OL,16,G1400 Toni McDonald on BBC Radio Stoke
+OL,17,     FWhat you need to know where you
+OL,18,     Flive with Toni.
+OL,19,G1800 Sport at Six
+OL,20,     FLucas Yeomans looks at how the
+OL,21,     F2026/27 campaign is shaping up for
+OL,22,     Four clubs.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,284,250,301,140,0,100
+PN,28302
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F283A1798438910
+OL,1,Vzssssss{0Ww;js%7+ js"7jkj:js
+OL,2,Vupp=wfff5W-.*,%-. (. %*.***,V(,,,,,,,,,
+OL,3,V}yyy5CMonday
+OL,5,G1900 Mya Khan
+OL,6,     FThe soundtrack to Monday night
+OL,7,     Fwith the latest music and
+OL,8,     Fcelebration of Asian culture.
+OL,9,G2200 The Late Show
+OL,10,     FAsma Younus with late-night
+OL,11,     Fconversation, stories and the
+OL,12,     Fsoundtrack to your night.
+OL,13,G0100 Weekday overnights with BBC Radio
+OL,14,G     5 Live
+OL,15,     FLocal BBC Radio joins BBC Radio 5
+OL,16,     FLive through the night on a
+OL,17,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,284,250,301,140,0,100
