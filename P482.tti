@@ -2,7 +2,7 @@ PN,48201
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F482A1798352450
+OL,0,        ECIMSBWebfax 2   F482A1798420800
 OL,1,Vzssssss{0W7cj#55 j#4
 OL,2,Vupp=wfff5W-.*,%-,*,!V,,,,,,,,,,,,,,,,,,
 OL,3,V}yyy5CMonday
@@ -19,10 +19,10 @@ OL,14,     FFame.
 OL,15,G1300 Non-Stop Gold Radio
 OL,16,     FAll Time Classics - Non-Stop! Only
 OL,17,     Fon Gold Radio.
-OL,18,G1600 Kirsty Gallacher
-OL,19,     FKirsty Gallacher plays All Time
-OL,20,     FClassics on Gold Radio Drive,
-OL,21,     Fevery weekday from 4pm!
+OL,18,G1900 Evenings on Gold Radio
+OL,19,     FThe soundtrack to your evening,
+OL,20,     Fwith All Time Classics on Gold
+OL,21,     FRadio.
 OL,23,VppppppppppppppppppppppppppppppppppG1/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,483,250,301,140,0,100
@@ -30,23 +30,19 @@ PN,48202
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F482A1798352450
+OL,0,        ECIMSBWebfax 2   F482A1798420800
 OL,1,Vzssssss{0W7cj#55 j#4
 OL,2,Vupp=wfff5W-.*,%-,*,!V,,,,,,,,,,,,,,,,,,
 OL,3,V}yyy5CMonday
-OL,5,G1900 Evenings on Gold Radio
-OL,6,     FThe soundtrack to your evening,
-OL,7,     Fwith All Time Classics on Gold
-OL,8,     FRadio.
-OL,9,G2200 Late Night Gold Radio
-OL,10,     FUnwind with laid-back All Time
-OL,11,     FClassics on Gold Radio
-OL,12,G0000 Gold Radio Through the Night
-OL,13,     FAll Time Classics through the
-OL,14,     Fnight on Gold Radio.
-OL,15,G0400 Early Morning Gold
-OL,16,     FStart the day with All Time
-OL,17,     FClassics on Gold Radio.
+OL,5,G2200 Late Night Gold Radio
+OL,6,     FUnwind with laid-back All Time
+OL,7,     FClassics on Gold Radio
+OL,8,G0000 Gold Radio Through the Night
+OL,9,     FAll Time Classics through the
+OL,10,     Fnight on Gold Radio.
+OL,11,G0400 Early Morning Gold
+OL,12,     FStart the day with All Time
+OL,13,     FClassics on Gold Radio.
 OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,483,250,301,140,0,100
