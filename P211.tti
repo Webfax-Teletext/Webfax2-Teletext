@@ -2,24 +2,24 @@ PN,21101
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1306 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G1330 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G1332 In the Studio
-OL,12,     FThe nativity scene celebrating the
-OL,13,     Fbirth of Jesus Christ is part of
-OL,14,     Fthe Christian calendar. Tom Raine
-OL,15,     Fexplores why a squatting peasant
-OL,16,     Fis included in Spain's Catalan
-OL,17,     Fregion.
-OL,18,G1400 BBC News
+OL,5,G1332 In the Studio
+OL,6,     FThe nativity scene celebrating the
+OL,7,     Fbirth of Jesus Christ is part of
+OL,8,     Fthe Christian calendar. Tom Raine
+OL,9,     Fexplores why a squatting peasant
+OL,10,     Fis included in Spain's Catalan
+OL,11,     Fregion.
+OL,12,G1400 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1406 Newshour
+OL,16,     FInterviews, news and analysis of
+OL,17,     Fthe day's global events.
+OL,18,G1500 BBC News
 OL,19,     FThe latest five minute news
 OL,20,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG1/13
@@ -29,22 +29,27 @@ PN,21102
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1406 Newshour
-OL,6,     FInterviews, news and analysis of
-OL,7,     Fthe day's global events.
-OL,8,G1500 BBC News
-OL,9,     FThe latest five minute news
-OL,10,     Fbulletin from BBC World Service.
-OL,11,G1506 People Fixing The World
-OL,12,     FCan thinking like animals help us
-OL,13,     Fsolve environmental challenges?
-OL,14,G1530 BBC News Summary
-OL,15,     FThe latest two minute news summary
-OL,16,     Ffrom BBC World Service.
+OL,5,G1506 People Fixing The World
+OL,6,     FCan thinking like animals help us
+OL,7,     Fsolve environmental challenges?
+OL,8,G1530 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G1532 Business Daily
+OL,12,     FEd Butler investigates claims that
+OL,13,     Fone of Europe's most wanted drug
+OL,14,     Fcriminals, Jos Leijdekkers, is in
+OL,15,     FSierra Leone with privileged
+OL,16,     Fstatus. The country's justice
+OL,17,     Fminister responds.
+OL,18,G1550 World Business Express
+OL,19,     FFinance, economy and business news
+OL,20,     Ffrom BBC journalists around the
+OL,21,     Fworld.
 OL,23,VppppppppppppppppppppppppppppppppppG2/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -52,28 +57,27 @@ PN,21103
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1532 Business Daily
-OL,6,     FEd Butler investigates claims that
-OL,7,     Fone of Europe's most wanted drug
-OL,8,     Fcriminals, Jos Leijdekkers, is in
-OL,9,     FSierra Leone with privileged
-OL,10,     Fstatus. The country's justice
-OL,11,     Fminister responds.
-OL,12,G1550 World Business Express
-OL,13,     FFinance, economy and business news
-OL,14,     Ffrom BBC journalists around the
-OL,15,     Fworld.
-OL,16,G1600 BBC News
-OL,17,     FThe latest five minute news
-OL,18,     Fbulletin from BBC World Service.
-OL,19,G1606 Outside Source
-OL,20,     FA vibrant account of the day's
-OL,21,     Fevents with explanation and
-OL,22,     Freaction from those involved.
+OL,5,G1600 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1606 Outside Source
+OL,9,     FA vibrant account of the day's
+OL,10,     Fevents with explanation and
+OL,11,     Freaction from those involved.
+OL,12,G1700 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1706 Outside Source
+OL,16,     FA vibrant account of the day's
+OL,17,     Fevents with explanation and
+OL,18,     Freaction from those involved.
+OL,19,G1800 BBC News
+OL,20,     FThe latest five minute news
+OL,21,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG3/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -81,27 +85,26 @@ PN,21104
 SC,0004
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1700 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G1706 Outside Source
-OL,9,     FA vibrant account of the day's
-OL,10,     Fevents with explanation and
-OL,11,     Freaction from those involved.
-OL,12,G1800 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G1806 Outlook
-OL,16,     FWhen 1970s prohibition closed
-OL,17,     FKarachi's cabaret clubs, musician
-OL,18,     FNizar Lalani refused to stop
-OL,19,     Fplaying. He went on to build a
-OL,20,     Flandmark studio and work with
-OL,21,     FPakistani music icons.
+OL,5,G1806 Outlook
+OL,6,     FWhen 1970s prohibition closed
+OL,7,     FKarachi's cabaret clubs, musician
+OL,8,     FNizar Lalani refused to stop
+OL,9,     Fplaying. He went on to build a
+OL,10,     Flandmark studio and work with
+OL,11,     FPakistani music icons.
+OL,12,G1850 Witness History
+OL,13,     FIn 1982, animation student Nick
+OL,14,     FPark began work on a film that
+OL,15,     Fwould become Wallace & Gromit. He
+OL,16,     Frecalls the seven-year journey
+OL,17,     Ffrom sketchbook to screen.
+OL,18,G1900 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG4/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -109,25 +112,24 @@ PN,21105
 SC,0005
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1850 Witness History
-OL,6,     FIn 1982, animation student Nick
-OL,7,     FPark began work on a film that
-OL,8,     Fwould become Wallace & Gromit. He
-OL,9,     Frecalls the seven-year journey
-OL,10,     Ffrom sketchbook to screen.
-OL,11,G1900 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G1906 The Newsroom
-OL,15,     FThe world's Newsroom brings you
-OL,16,     Fglobal events as they happen.
-OL,17,G1930 BBC News Summary
-OL,18,     FThe latest two minute news summary
-OL,19,     Ffrom BBC World Service.
+OL,5,G1906 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G1930 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G1932 Sport Today
+OL,12,     FBBC sports correspondents tell the
+OL,13,     Fstory behind today's top sporting
+OL,14,     Fnews, with interviews and reports
+OL,15,     Ffrom across the world.
+OL,16,G2000 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG5/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -135,26 +137,27 @@ PN,21106
 SC,0006
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G1932 Sport Today
-OL,6,     FBBC sports correspondents tell the
-OL,7,     Fstory behind today's top sporting
-OL,8,     Fnews, with interviews and reports
-OL,9,     Ffrom across the world.
-OL,10,G2000 BBC News
-OL,11,     FThe latest five minute news
-OL,12,     Fbulletin from BBC World Service.
-OL,13,G2006 Assignment
-OL,14,     FUnearthing one huge diamond in
-OL,15,     F2017 changed everything for one
-OL,16,     FAfrican village. But the lasting
-OL,17,     Flessons were less clear.
-OL,18,G2030 BBC News Summary
-OL,19,     FThe latest two minute news summary
-OL,20,     Ffrom BBC World Service.
+OL,5,G2006 Assignment
+OL,6,     FUnearthing one huge diamond in
+OL,7,     F2017 changed everything for one
+OL,8,     FAfrican village. But the lasting
+OL,9,     Flessons were less clear.
+OL,10,G2030 BBC News Summary
+OL,11,     FThe latest two minute news summary
+OL,12,     Ffrom BBC World Service.
+OL,13,G2032 Tech Life
+OL,14,     FA relentless year in tech has come
+OL,15,     Fto an end. We discuss the stories
+OL,16,     Fwhich defined 2026, plus some of
+OL,17,     Four favourite moments from the
+OL,18,     Fshow.
+OL,19,G2100 BBC News
+OL,20,     FThe latest five minute news
+OL,21,     Fbulletin from BBC World Service.
 OL,23,VppppppppppppppppppppppppppppppppppG6/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -162,28 +165,26 @@ PN,21107
 SC,0007
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G2032 Tech Life
-OL,6,     FA relentless year in tech has come
-OL,7,     Fto an end. We discuss the stories
-OL,8,     Fwhich defined 2026, plus some of
-OL,9,     Four favourite moments from the
-OL,10,     Fshow.
-OL,11,G2100 BBC News
-OL,12,     FThe latest five minute news
-OL,13,     Fbulletin from BBC World Service.
-OL,14,G2106 Newshour
-OL,15,     FInterviews, news and analysis of
-OL,16,     Fthe day's global events.
-OL,17,G2200 BBC News
-OL,18,     FThe latest five minute news
-OL,19,     Fbulletin from BBC World Service.
-OL,20,G2206 The Newsroom
-OL,21,     FThe world's Newsroom brings you
-OL,22,     Fglobal events as they happen.
+OL,5,G2106 Newshour
+OL,6,     FInterviews, news and analysis of
+OL,7,     Fthe day's global events.
+OL,8,G2200 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G2206 The Newsroom
+OL,12,     FThe world's Newsroom brings you
+OL,13,     Fglobal events as they happen.
+OL,14,G2230 BBC News Summary
+OL,15,     FThe latest two minute news summary
+OL,16,     Ffrom BBC World Service.
+OL,17,G2232 World Business Report
+OL,18,     FThe latest business and finance
+OL,19,     Fnews from around the world, on the
+OL,20,     FBBC.
 OL,23,VppppppppppppppppppppppppppppppppppG7/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -191,26 +192,26 @@ PN,21108
 SC,0008
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G2230 BBC News Summary
-OL,6,     FThe latest two minute news summary
-OL,7,     Ffrom BBC World Service.
-OL,8,G2232 World Business Report
-OL,9,     FThe latest business and finance
-OL,10,     Fnews from around the world, on the
-OL,11,     FBBC.
-OL,12,G2300 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G2306 People Fixing The World
-OL,16,     FCan thinking like animals help us
-OL,17,     Fsolve environmental challenges?
-OL,18,G2330 BBC News Summary
-OL,19,     FThe latest two minute news summary
-OL,20,     Ffrom BBC World Service.
+OL,5,G2300 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G2306 People Fixing The World
+OL,9,     FCan thinking like animals help us
+OL,10,     Fsolve environmental challenges?
+OL,11,G2330 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G2332 In the Studio
+OL,15,     FThe nativity scene celebrating the
+OL,16,     Fbirth of Jesus Christ is part of
+OL,17,     Fthe Christian calendar. Tom Raine
+OL,18,     Fexplores why a squatting peasant
+OL,19,     Fis included in Spain's Catalan
+OL,20,     Fregion.
 OL,23,VppppppppppppppppppppppppppppppppppG8/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -218,28 +219,27 @@ PN,21109
 SC,0009
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G2332 In the Studio
-OL,6,     FThe nativity scene celebrating the
-OL,7,     Fbirth of Jesus Christ is part of
-OL,8,     Fthe Christian calendar. Tom Raine
-OL,9,     Fexplores why a squatting peasant
-OL,10,     Fis included in Spain's Catalan
-OL,11,     Fregion.
-OL,12,G0000 BBC News
-OL,13,     FThe latest five minute news
-OL,14,     Fbulletin from BBC World Service.
-OL,15,G0006 The Arts Hour
-OL,16,     FNikki Bedi chats to Belgium's
-OL,17,     FLukas Dhont about his new
-OL,18,     FOscar-tipped film Coward, a
-OL,19,     Fromantic drama set in World War
-OL,20,     FOne. Plus Denis Villeneuve
-OL,21,     Fdiscusses directing Dune: Part
-OL,22,     FThree.
+OL,5,G0000 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0006 The Arts Hour
+OL,9,     FNikki Bedi chats to Belgium's
+OL,10,     FLukas Dhont about his new
+OL,11,     FOscar-tipped film Coward, a
+OL,12,     Fromantic drama set in World War
+OL,13,     FOne. Plus Denis Villeneuve
+OL,14,     Fdiscusses directing Dune: Part
+OL,15,     FThree.
+OL,16,G0100 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
+OL,19,G0106 The Newsroom
+OL,20,     FThe world's Newsroom brings you
+OL,21,     Fglobal events as they happen.
 OL,23,VppppppppppppppppppppppppppppppppppG9/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -247,26 +247,26 @@ PN,21110
 SC,0010
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0100 BBC News
-OL,6,     FThe latest five minute news
-OL,7,     Fbulletin from BBC World Service.
-OL,8,G0106 The Newsroom
-OL,9,     FThe world's Newsroom brings you
-OL,10,     Fglobal events as they happen.
-OL,11,G0130 BBC News Summary
-OL,12,     FThe latest two minute news summary
-OL,13,     Ffrom BBC World Service.
-OL,14,G0132 The Global Story
-OL,15,     FFrom famines to revolutions, El
-OL,16,     FNino has influenced more than just
-OL,17,     Fthe climate.
-OL,18,G0200 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G0130 BBC News Summary
+OL,6,     FThe latest two minute news summary
+OL,7,     Ffrom BBC World Service.
+OL,8,G0132 The Global Story
+OL,9,     FFrom famines to revolutions, El
+OL,10,     FNino has influenced more than just
+OL,11,     Fthe climate.
+OL,12,G0200 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0206 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G0230 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
 OL,23,VpppppppppppppppppppppppppppppppppG10/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -274,26 +274,27 @@ PN,21111
 SC,0011
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0206 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0230 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0232 The Climate Question
-OL,12,     FWhat can ice cores tell us about
-OL,13,     Fthe atmosphere long ago, and how
-OL,14,     Four climate could change in the
-OL,15,     Ffuture? Graihagh Jackson talks to
-OL,16,     Fexperts on ice from Antarctica and
-OL,17,     Fbeyond.
-OL,18,G0300 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G0232 The Climate Question
+OL,6,     FWhat can ice cores tell us about
+OL,7,     Fthe atmosphere long ago, and how
+OL,8,     Four climate could change in the
+OL,9,     Ffuture? Graihagh Jackson talks to
+OL,10,     Fexperts on ice from Antarctica and
+OL,11,     Fbeyond.
+OL,12,G0300 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G0306 Outlook
+OL,16,     FWhen 1970s prohibition closed
+OL,17,     FKarachi's cabaret clubs, musician
+OL,18,     FNizar Lalani refused to stop
+OL,19,     Fplaying. He went on to build a
+OL,20,     Flandmark studio and work with
+OL,21,     FPakistani music icons.
 OL,23,VpppppppppppppppppppppppppppppppppG11/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -301,26 +302,25 @@ PN,21112
 SC,0012
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0306 Outlook
-OL,6,     FWhen 1970s prohibition closed
-OL,7,     FKarachi's cabaret clubs, musician
-OL,8,     FNizar Lalani refused to stop
-OL,9,     Fplaying. He went on to build a
-OL,10,     Flandmark studio and work with
-OL,11,     FPakistani music icons.
-OL,12,G0350 Witness History
-OL,13,     FIn 1982, animation student Nick
-OL,14,     FPark began work on a film that
-OL,15,     Fwould become Wallace & Gromit. He
-OL,16,     Frecalls the seven-year journey
-OL,17,     Ffrom sketchbook to screen.
-OL,18,G0400 BBC News
-OL,19,     FThe latest five minute news
-OL,20,     Fbulletin from BBC World Service.
+OL,5,G0350 Witness History
+OL,6,     FIn 1982, animation student Nick
+OL,7,     FPark began work on a film that
+OL,8,     Fwould become Wallace & Gromit. He
+OL,9,     Frecalls the seven-year journey
+OL,10,     Ffrom sketchbook to screen.
+OL,11,G0400 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G0406 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G0430 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
 OL,23,VpppppppppppppppppppppppppppppppppG12/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
@@ -328,26 +328,20 @@ PN,21113
 SC,0013
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F211A1798550613
+OL,0,        ECIMSBWebfax 2   F211A1798552262
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
 OL,3,V}yyy5CTuesday
-OL,5,G0406 The Newsroom
-OL,6,     FThe world's Newsroom brings you
-OL,7,     Fglobal events as they happen.
-OL,8,G0430 BBC News Summary
-OL,9,     FThe latest two minute news summary
-OL,10,     Ffrom BBC World Service.
-OL,11,G0432 13 Minutes: Trouble with Hubble
-OL,12,     FAstronauts race against the clock
-OL,13,     Fto release the telescope into
-OL,14,     Fspace.
-OL,15,G0500 BBC News
-OL,16,     FThe latest five minute news
-OL,17,     Fbulletin from BBC World Service.
-OL,18,G0506 Newsday
-OL,19,     FLive news, business and sport from
-OL,20,     Faround the world.
+OL,5,G0432 13 Minutes: Trouble with Hubble
+OL,6,     FAstronauts race against the clock
+OL,7,     Fto release the telescope into
+OL,8,     Fspace.
+OL,9,G0500 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G0506 Newsday
+OL,13,     FLive news, business and sport from
+OL,14,     Faround the world.
 OL,23,VpppppppppppppppppppppppppppppppppG13/13
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
