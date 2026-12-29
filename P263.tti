@@ -1,16 +1,75 @@
-PN,26300
-SC,0000
+PN,26301
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F263A1798507413
+PS,c008
+OL,0,        ECIMSBWebfax 2   F263A1798525409
 OL,1,Vzssssss{0Ww;js%7+ jzjjjkkj;jsj;jsjjijs
 OL,2,Vupp=wfff5W-.*,%-. ***.****.*,**(.**&*,
-OL,3,V}yyy5CMonday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CTuesday
+OL,5,G0600 Sally Fairfax
+OL,6,     FSally starts the day with all you
+OL,7,     Fneed to know and all the music you
+OL,8,     Flove.
+OL,9,G0900 The Make a Difference Show
+OL,10,     FMake a Difference Award winners
+OL,11,     Fshare their stories with James
+OL,12,     FBlunt.
+OL,13,G1000 Carla Greene
+OL,14,     FCarla looks at Hull adventurer
+OL,15,     FKarl Bushby's epic walk around the
+OL,16,     Fworld; The Rewind at 1.
+OL,17,G1400 Richard Stead on BBC Radio
+OL,18,G     Humberside
+OL,19,     FEntertainment through the
+OL,20,     Fafternoon and updates on the day's
+OL,21,     Fevents with Richard.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,264,250,301,140,0,100
+PN,26302
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F263A1798525409
+OL,1,Vzssssss{0Ww;js%7+ jzjjjkkj;jsj;jsjjijs
+OL,2,Vupp=wfff5W-.*,%-. ***.****.*,**(.**&*,
+OL,3,V}yyy5CTuesday
+OL,5,G1800 Humberside Sport
+OL,6,     FAs Hull City return to the Premier
+OL,7,     FLeague, owner Acun Ilicali chats
+OL,8,     Fto Mike White.
+OL,9,G1900 Humberside Sport
+OL,10,     FJames Hoggarth previews Hull City
+OL,11,     Fv Leeds United and Grimsby Town v
+OL,12,     FOldham Athletic.
+OL,13,G1925 Humberside Sport Live
+OL,14,     FHull City v Leeds United (FM,
+OL,15,     FFreeview); Grimsby Town v Oldham
+OL,16,     FAthletic {DAB). NOT online.
+OL,17,G2145 Humberside Sport
+OL,18,     FJames Hoggarth has reaction to
+OL,19,     FHull City v Leeds United and
+OL,20,     FGrimsby v Oldham Athletic.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,264,250,301,140,0,100
+PN,26303
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F263A1798525409
+OL,1,Vzssssss{0Ww;js%7+ jzjjjkkj;jsj;jsjjijs
+OL,2,Vupp=wfff5W-.*,%-. ***.****.*,**(.**&*,
+OL,3,V}yyy5CTuesday
+OL,5,G2230 The Late Show
+OL,6,     FAsma Younus with late-night
+OL,7,     Fconversation, stories and the
+OL,8,     Fsoundtrack to your night.
+OL,9,G0100 Weekday overnights with BBC Radio
+OL,10,G     5 Live
+OL,11,     FLocal BBC Radio joins BBC Radio 5
+OL,12,     FLive through the night on a
+OL,13,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,264,250,301,140,0,100

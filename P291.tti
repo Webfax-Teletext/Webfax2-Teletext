@@ -1,16 +1,69 @@
-PN,29100
-SC,0000
+PN,29101
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F291A1798507413
+PS,c008
+OL,0,        ECIMSBWebfax 2   F291A1798525409
 OL,1,Vzssssss{0Ww;js%7+ jzjkj;j:
 OL,2,Vupp=wfff5W-.*,%-. (.*.****V(,,,,,,,,,,,
-OL,3,V}yyy5CMonday
+OL,3,V}yyy5CTuesday
+OL,5,G0600 Gemma Oaten on BBC Radio York
+OL,6,     FGemma starts the day with all you
+OL,7,     Fneed to know and all the music you
+OL,8,     Flove.
+OL,9,G0900 The Make a Difference Show
+OL,10,     FMake a Difference Award winners
+OL,11,     Fshare their stories with James
+OL,12,     FBlunt.
+OL,13,G1000 Daytimes on BBC Radio York
+OL,14,     FGreat North Yorkshire stories,
+OL,15,     Fmid-morning updates and the music
+OL,16,     Fyou love.
+OL,17,G1400 Toby Foster on BBC Radio York
+OL,18,     FThe day's local and national news,
+OL,19,     Fas well as great music and quizzes
+OL,20,     Fwith Toby.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,300,250,301,140,0,100
+PN,29102
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F291A1798525409
+OL,1,Vzssssss{0Ww;js%7+ jzjkj;j:
+OL,2,Vupp=wfff5W-.*,%-. (.*.****V(,,,,,,,,,,,
+OL,3,V}yyy5CTuesday
+OL,5,G1800 BBC Radio York Sport
+OL,6,     FLocal and national sports news and
+OL,7,     Fupdates, plus great music.
+OL,8,G1900 BBC Radio York Sport: Pre-match
+OL,9,     FBuild-up and all the interviews
+OL,10,     Fahead of York City's and Harrogate
+OL,11,     FTown's matches.
+OL,12,G1945 BBC Radio York Sport: Commentary
+OL,13,     FCoverage of Boston United v
+OL,14,     FHarrogate Town in the National
+OL,15,     FLeague. Kick-off at 7.45pm.
+OL,16,G2200 The Late Show
+OL,17,     FAsma Younus with late-night
+OL,18,     Fconversation, stories and the
+OL,19,     Fsoundtrack to your night.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,300,250,301,140,0,100
+PN,29103
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F291A1798525409
+OL,1,Vzssssss{0Ww;js%7+ jzjkj;j:
+OL,2,Vupp=wfff5W-.*,%-. (.*.****V(,,,,,,,,,,,
+OL,3,V}yyy5CTuesday
 OL,5,G0100 Weekday overnights with BBC Radio
 OL,6,G     5 Live
 OL,7,     FLocal BBC Radio joins BBC Radio 5
 OL,8,     FLive through the night on a
 OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,300,250,301,140,0,100

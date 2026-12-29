@@ -2,10 +2,10 @@ PN,23901
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1798438910
+OL,0,        ECIMSBWebfax 2   F239A1798525409
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
+OL,3,V}yyy5CWednesday
 OL,5,G0600 Radio Scotland Breakfast
 OL,6,     FNews from across Scotland and the
 OL,7,     Fworld, plus sport, weather,
@@ -18,6 +18,12 @@ OL,13,G1200 Lunchtime Live
 OL,14,     FNews updates from Scotland and
 OL,15,     Fbeyond, plus all your lunchtime
 OL,16,     Fsport, travel and weather.
+OL,17,G1330 Radio Scotland Afternoons
+OL,18,     FA look back at 2026 with Melanie
+OL,19,     FC, Tiffany, Vanessa Williams and
+OL,20,     FProfessor Brian Cox, plus a
+OL,21,     Fstunning live Radio Scotland
+OL,22,     FSession from Kerr Mercer.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
@@ -25,28 +31,28 @@ PN,23902
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1798438910
+OL,0,        ECIMSBWebfax 2   F239A1798525409
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
-OL,5,G1330 Radio Scotland Afternoons
-OL,6,     FGrant Stott catches up with The
-OL,7,     FProclaimers and Queen's Roger
-OL,8,     FTaylor, enjoys a live session from
-OL,9,     FCallum Beattie and celebrates 50
-OL,10,     Fyears of Saturday morning kids'
-OL,11,     FTV.
-OL,12,G1600 Drivetime
-OL,13,     FBreaking down the day's talking
-OL,14,     Fpoints with comment and opinion,
-OL,15,     Fplus sport, travel and weather.
-OL,16,G1800 Get It On with Bryan Burnett
-OL,17,     FWe're raising a glass to songs
-OL,18,     Fabout drinks! Whether it's Red Red
-OL,19,     FWine, a Tequila Sunrise or a Pina
-OL,20,     FColada, we're serving up a musical
-OL,21,     Fcocktail of your favourite
-OL,22,     Ftipples.
+OL,3,V}yyy5CWednesday
+OL,5,G1600 Drivetime
+OL,6,     FBreaking down the day's talking
+OL,7,     Fpoints with comment and opinion,
+OL,8,     Fplus sport, travel and weather.
+OL,9,G1800 Sportsound
+OL,10,     FScottish Premiership goal action
+OL,11,     Ffrom across the country.
+OL,12,G1945 Sportsound
+OL,13,     FLive football commentary of
+OL,14,     FKilmarnock v Rangers in the
+OL,15,     FScottish Premiership.
+OL,16,G2230 Sportsound
+OL,17,     FScottish Premiership goal action
+OL,18,     Ffrom across the country.
+OL,19,G2300 Up Late
+OL,20,     FThe best company to end the day,
+OL,21,     Fwith lively chat and some of your
+OL,22,     Ffavourite tunes.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
@@ -54,22 +60,12 @@ PN,23903
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F239A1798438910
+OL,0,        ECIMSBWebfax 2   F239A1798525409
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
-OL,3,V}yyy5CTuesday
-OL,5,G2000 Another Country with Ricky Ross
-OL,6,     FFrom The Carter Family and Patsy
-OL,7,     FCline to Beyonce and Ella Langley,
-OL,8,     Fa celebration of the artists and
-OL,9,     Fsongs that changed country music
-OL,10,     Fforever.
-OL,11,G2200 Up Late
-OL,12,     FThe best company to end the day,
-OL,13,     Fwith lively chat and some of your
-OL,14,     Ffavourite tunes.
-OL,15,G0000 As BBC Radio 5 Live
-OL,16,     FJoining Radio 5 Live.
+OL,3,V}yyy5CWednesday
+OL,5,G0000 As BBC Radio 5 Live
+OL,6,     FJoining Radio 5 Live.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,240,200,300,120,0,100
