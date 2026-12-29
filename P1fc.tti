@@ -1,7 +1,7 @@
 PN,1fc00
 SC,0000
 PS,8018
-OL,0,        ECIMSBWebfax 2   F1fcA1798588379
+OL,0,        ECIMSBWebfax 2   F1fcA1798588420
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -13,9 +13,12 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1798588373;
-OL,10,GService: Webfax 2 - 26698 e2ddcc6f9d
-OL,11,FLast Update: 29/12/2026 23:52:53      
+OL,25,1798588420;
+OL,10,GService: Webfax 2 - 26699 cec02a5ae1
+OL,11,FLast Update: 29/12/2026 23:53:40      
 OL,13,AbbcNewsLive                G29/12-23:52
-OL,14,AitvSport/national          G29/12-23:52
-OL,15,AitvSport/westcountry       G29/12-23:52
+OL,14,Ageneric/f1                 G29/12-23:53
+OL,15,Ageneric/lottery            G29/12-23:53
+OL,16,Ageneric/pollen_forecast    G29/12-23:52
+OL,17,AitvSport/national          G29/12-23:52
+OL,18,AitvSport/westcountry       G29/12-23:52
