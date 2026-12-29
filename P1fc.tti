@@ -1,7 +1,7 @@
-PN,1fc01
-SC,0001
-PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1798586997
+PN,1fc00
+SC,0000
+PS,8018
+OL,0,        ECIMSBWebfax 2   F1fcA1798588379
 OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
 OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
 OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
@@ -13,66 +13,9 @@ OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
 OL,9,T##############
 OL,12,D```````````````````````````````````````
 OL,13,D                                       
-OL,25,1798586996;
-OL,10,GService: Webfax 2 - 26697 fdf1f59694
-OL,11,FLast Update: 29/12/2026 23:29:56  G1/3
-OL,13,AbbcNewsLive                G29/12-18:39
-OL,14,CbbcSport/Golf              G28/12-09:33
-OL,15,CbbcSport/Tennis            G27/12-00:00
-OL,16,Cbbc_news_papers            G28/12-00:44
-OL,17,Ccharts/singles             G27/12-02:48
-OL,18,Cgeneric/championship       G27/12-12:17
-OL,19,Ageneric/f1                 G27/12-00:01
-OL,20,Cgeneric/league-one         G27/12-00:01
-OL,21,Cgeneric/league-two         G27/12-04:12
-OL,22,Ageneric/lottery            G27/12-00:01
-OL,23,Ageneric/pollen_forecast    G27/12-00:01
-PN,1fc02
-SC,0002
-PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1798586997
-OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
-OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
-OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
-OL,4,D]W~!  5=85f3 A\T <,,,,,,,,,,,,,,,,,ljjj
-OL,5,D]Wo0  55 5d: G\T 5C Inserter Info Tjjj.
-OL,6,D]W"}0  `4    G\T 5G%%%%%%%%%%%%%%nTjj.
-OL,7,D]W "+//'     G\T 5GVersion: %%%%%VTj.
-OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
-OL,9,T##############
-OL,12,D```````````````````````````````````````
-OL,13,D                                       
-OL,25,1798586996;
-OL,10,GService: Webfax 2 - 26697 fdf1f59694
-OL,11,FLast Update: 29/12/2026 23:29:56  G2/3
-OL,13,Cgeneric/prem_league        G27/12-21:43
-OL,14,CitvSport/border            G27/12-00:00
-OL,15,CitvSport/calendar          G27/12-00:00
-OL,16,CitvSport/channel           G27/12-00:00
-OL,17,CitvSport/granada           G27/12-00:00
-OL,18,CitvSport/london            G27/12-00:00
-OL,19,CitvSport/meridian          G27/12-00:00
-OL,20,AitvSport/national          G27/12-00:00
-OL,21,CitvSport/tyne-tees         G27/12-00:00
-OL,22,CitvSport/utv               G28/12-14:20
-OL,23,CitvSport/wales             G27/12-00:01
-PN,1fc03
-SC,0003
-PS,c018
-OL,0,        ECIMSBWebfax 2   F1fcA1798586997
-OL,1,T||||||||||||||     T<,,,,,,,,,,,,,,,,,l
-OL,2,D]W `x||t     A\   T<,,,,,,,,,,,,,,,,,lj
-OL,3,D]W`?!  "%    A\  T<,,,,,,,,,,,,,,,,,ljj
-OL,4,D]W~!  5=85f3 A\T <,,,,,,,,,,,,,,,,,ljjj
-OL,5,D]Wo0  55 5d: G\T 5C Inserter Info Tjjj.
-OL,6,D]W"}0  `4    G\T 5G%%%%%%%%%%%%%%nTjj.
-OL,7,D]W "+//'     G\T 5GVersion: %%%%%VTj.
-OL,8,T]G  Indium    \T -,,,,,,,,,,,,,,,,,.
-OL,9,T##############
-OL,12,D```````````````````````````````````````
-OL,13,D                                       
-OL,25,1798586996;
-OL,10,GService: Webfax 2 - 26697 fdf1f59694
-OL,11,FLast Update: 29/12/2026 23:29:56  G3/3
-OL,13,AitvSport/westcountry       G27/12-00:00
-OL,14,CiNMS/comments.json         G27/12-00:01
+OL,25,1798588373;
+OL,10,GService: Webfax 2 - 26698 e2ddcc6f9d
+OL,11,FLast Update: 29/12/2026 23:52:53      
+OL,13,AbbcNewsLive                G29/12-23:52
+OL,14,AitvSport/national          G29/12-23:52
+OL,15,AitvSport/westcountry       G29/12-23:52
