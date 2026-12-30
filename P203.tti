@@ -1,11 +1,11 @@
-PN,20300
-SC,0000
+PN,20301
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F203A1798592000
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
 OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
 OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
-OL,3,V}yyy5CTuesday
+OL,3,V}yyy5CWednesday
 OL,5,G0030 Through the Night
 OL,6,     FThe Radio France Philharmonic
 OL,7,     FOrchestra perform music by
@@ -13,6 +13,136 @@ OL,8,     FMieczyslaw Weinberg and
 OL,9,     FShostakovich, including Weinberg's
 OL,10,     FThe Golden Key and Shostakovich's
 OL,11,     Fsecond piano concerto.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,12,G0630 Breakfast
+OL,13,     FLinton Stephens presents Radio 3's
+OL,14,     FBreakfast show. To get in touch,
+OL,15,     Femail 3breakfast@bbc.co.uk.
+OL,16,G0930 Essential Classics
+OL,17,     FGeorgia Mann plays the best in
+OL,18,     Fclassical music for your morning,
+OL,19,     Fwith discoveries and surprises
+OL,20,     Frubbing shoulders with familiar
+OL,21,     Ffavourites.
+OL,23,VppppppppppppppppppppppppppppppppppG1/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,204,200,300,120,0,100
+PN,20302
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G1300 Classical Live
+OL,6,     FElizabeth Alker with a 'Classical
+OL,7,     FNew Year' celebrating the elegance
+OL,8,     Fand brilliance of the 18th Century
+OL,9,     Falongside dazzling performances
+OL,10,     Ffrom Radio 3 New Generation
+OL,11,     FArtists.
+OL,12,G1500 Choral Evensong
+OL,13,     FFrom St Salvator's Chapel, St
+OL,14,     FAndrews, with traditional hymns
+OL,15,     Fand carols for the Christmas
+OL,16,     Fseason.
+OL,23,VppppppppppppppppppppppppppppppppppG2/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,204,200,300,120,0,100
+PN,20303
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G1600 Composer of the Week:...
+OL,6,     F...Beethoven: Private Papers. 3/5.
+OL,7,     FDonald Macleod looks at the great
+OL,8,     Fpsychological crisis that befell
+OL,9,     FBeethoven in his early 30s, and
+OL,10,     Fthe extraordinary letter to
+OL,11,     Fposterity he penned as a result.
+OL,12,G1700 Words and Music
+OL,13,     FChristine Bottomley and David
+OL,14,     FHounslow read Tolstoy and
+OL,15,     FShakespeare before snuggling down
+OL,16,     Fwith Paddington for today's
+OL,17,     Fbear-themed delight. Music from
+OL,18,     FElgar, Coates and Cavalli.
+OL,23,VppppppppppppppppppppppppppppppppppG3/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,204,200,300,120,0,100
+PN,20304
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G1815 New Generation Artists
+OL,6,     FThe brilliant young jazz pianist
+OL,7,     FSultan Stevenson pays tribute to
+OL,8,     FJohn Coltrane, and the tenor
+OL,9,     FSantiago Sanchez sings some of the
+OL,10,     Fpassionate love songs of Carlos
+OL,11,     FGuastavino.
+OL,12,G1930 Radio 3 in Concert
+OL,13,     FFrom the Philharmonie Berlin,
+OL,14,     FKirill Petrenko and the Berlin
+OL,15,     FPhilharmonic perform music by
+OL,16,     FRichard Strauss. Vikingur Olafsson
+OL,17,     Fperforms Brahms's Piano Concerto
+OL,18,     FNo 1 in D minor.
+OL,23,VppppppppppppppppppppppppppppppppppG4/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,204,200,300,120,0,100
+PN,20305
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G2115 Talking Music
+OL,6,     FSir Antonio Pappano joins Kate
+OL,7,     FMolleson to reflect on his musical
+OL,8,     Flife, influences and love of
+OL,9,     Fperformance.
+OL,10,G2200 Night Tracks
+OL,11,     FHannah Peel presents an
+OL,12,     Fadventurous, immersive soundtrack
+OL,13,     Ffor late-night listening, from
+OL,14,     Fclassical to contemporary and
+OL,15,     Feverything in between.
+OL,16,G2330 'Round Midnight
+OL,17,     FAll this week, there's another
+OL,18,     Fchance to hear some of Soweto's
+OL,19,     Fconversations with jazz legends.
+OL,20,     FTonight, multi-Grammy
+OL,21,     Faward-winning vocalist Dee Dee
+OL,22,     FBridgewater.
+OL,23,VppppppppppppppppppppppppppppppppppG5/6
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,204,200,300,120,0,100
+PN,20306
+SC,0006
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F203A1798611860
+OL,1,Vzssssss{0Ww;js%7+ js%w{j#457k bs5
+OL,2,Vupp=wfff5W-.*,%-. * %%**,!%-. (,%V,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G0030 Through the Night
+OL,6,     FAt the Schubertiade Schwarzenberg
+OL,7,     Ffestival, the Javus Quartett
+OL,8,     Fperformed Haydn's String Quartet
+OL,9,     FNo 81, Schubert's Quartettsatz in
+OL,10,     FC minor and Mendelssohn's String
+OL,11,     FQuartet No 6.
+OL,23,VppppppppppppppppppppppppppppppppppG6/6
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,204,200,300,120,0,100

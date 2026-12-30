@@ -1,16 +1,54 @@
-PN,25200
-SC,0000
+PN,25201
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F252A1798593864
+PS,c008
+OL,0,        ECIMSBWebfax 2   F252A1798611860
 OL,1,Vzssssss{0Ww;js%7+ j;j;jjs"7jkj
 OL,2,Vupp=wfff5W-.*,%-. *.***(. %*.*,V(,,,,,,
-OL,3,V}yyy5CTuesday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CWednesday
+OL,5,G0600 Joe Sims
+OL,6,     FA proper Bristol breakfast, waking
+OL,7,     Fyou up with a smile every morning.
+OL,8,G0900 The Make a Difference Show
+OL,9,     FMelanie C joins Gaby Roslin and
+OL,10,     Fsome of the winners of the BBC
+OL,11,     FMake a Difference Awards.
+OL,12,G1000 Joe Lemer
+OL,13,     FJoe brings you great stories,
+OL,14,     Fextended interviews, and breaking
+OL,15,     Fnews.
+OL,16,G1400 Claire Carter on BBC Radio Bristol
+OL,17,     FClaire brings you music, news,
+OL,18,     Ftravel and sport for your weekday
+OL,19,     Fafternoon.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,253,250,301,140,0,100
+PN,25202
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F252A1798611860
+OL,1,Vzssssss{0Ww;js%7+ j;j;jjs"7jkj
+OL,2,Vupp=wfff5W-.*,%-. *.***(. %*.*,V(,,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G1800 The Make a Difference Show
+OL,6,     FMelanie C joins Gaby Roslin and
+OL,7,     Fsome of the winners of the BBC
+OL,8,     FMake a Difference Awards.
+OL,9,G1900 Daniel Pascoe
+OL,10,     FDaniel's here with evening
+OL,11,     Fconversation, updates, the music
+OL,12,     Fyou love and fun.
+OL,13,G2200 The Late Show
+OL,14,     FAsma Younus with late-night
+OL,15,     Fconversation, stories and the
+OL,16,     Fsoundtrack to your night.
+OL,17,G0100 Weekday overnights with BBC Radio
+OL,18,G     5 Live
+OL,19,     FLocal BBC Radio joins BBC Radio 5
+OL,20,     FLive through the night on a
+OL,21,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,253,250,301,140,0,100

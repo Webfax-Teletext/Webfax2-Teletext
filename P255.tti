@@ -1,16 +1,72 @@
-PN,25500
-SC,0000
+PN,25501
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F255A1798593864
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798611859
 OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
 OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
-OL,3,V}yyy5CTuesday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CWednesday
+OL,5,G0600 Andrew Easton on BBC CWR
+OL,6,     FAndrew starts the day with all you
+OL,7,     Fneed to know and all the music you
+OL,8,     Flove.
+OL,9,G0900 The Make a Difference Show
+OL,10,     FMelanie C joins Gaby Roslin and
+OL,11,     Fsome of the winners of the BBC
+OL,12,     FMake a Difference Awards.
+OL,13,G1000 Roisin McCourt
+OL,14,     FRoisin has great stories, great
+OL,15,     Fguests and The Rewind.
+OL,16,G1400 Trish Adudu on BBC CWR
+OL,17,     FTrish Adudu brings you great
+OL,18,     Fmusic, the latest news, big guests
+OL,19,     Fand inspirational people.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,256,250,301,140,0,100
+PN,25502
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798611859
+OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
+OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G1800 The Make a Difference Show
+OL,6,     FMelanie C joins Gaby Roslin and
+OL,7,     Fsome of the winners of the BBC
+OL,8,     FMake a Difference Awards.
+OL,9,G1900 Coventry City
+OL,10,     FBuild-up and interviews ahead of
+OL,11,     FCoventry City's match.
+OL,12,G1930 Sky Blues Live
+OL,13,     FCoventry City v Brentford in the
+OL,14,     FPremier League. Kick-off at
+OL,15,     F7.30pm. NOT online.
+OL,16,G2130 Coventry City
+OL,17,     FReports, reaction and the phone-in
+OL,18,     Ffollowing today's action. Call
+OL,19,     F0800 75 65 200.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,256,250,301,140,0,100
+PN,25503
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F255A1798611859
+OL,1,Vzssssss{0Ww;js%7+ j+jjjj;
+OL,2,Vupp=wfff5W-.*,%-. *.*..**V(,,,,,,,,,,,,
+OL,3,V}yyy5CWednesday
+OL,5,G2230 The Late Show
+OL,6,     FAsma Younus with late-night
+OL,7,     Fconversation, stories and the
+OL,8,     Fsoundtrack to your night.
+OL,9,G0100 Weekday overnights with BBC Radio
+OL,10,G     5 Live
+OL,11,     FLocal BBC Radio joins BBC Radio 5
+OL,12,     FLive through the night on a
+OL,13,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,256,250,301,140,0,100
