@@ -2,7 +2,7 @@ PN,21601
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F216A1798633443
+OL,0,        ECIMSBWebfax 2   F216A1798634992
 OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
 OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
 OL,3,V}yyy5CWednesday
@@ -19,49 +19,36 @@ OL,14,     F03700 100 110 Text 81012.
 OL,15,G1700 Radio Wales Drive
 OL,16,     FEverything you need to know as you
 OL,17,     Fhead home.
-OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,18,G1830 Country Focus
+OL,19,     FIfan Jones Evans and the team
+OL,20,     Fcelebrate the wonderful world of
+OL,21,     FWelsh cheese.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,217,200,300,120,0,100
 PN,21602
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F216A1798633443
+OL,0,        ECIMSBWebfax 2   F216A1798634992
 OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
 OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
 OL,3,V}yyy5CWednesday
-OL,5,G1830 Country Focus
-OL,6,     FProgramme serving everyone living
-OL,7,     Fin the countryside and tackling
-OL,8,     Fthe issues affecting them. With
-OL,9,     Frural, farming and environmental
-OL,10,     Fnews.
-OL,11,G1900 Country with Bronwen Lewis
-OL,12,     FBronwen Lewis looks back at her
-OL,13,     Fhighlights of 2026.
-OL,14,G2200 Nathan Sussex
-OL,15,     FNathan is in for Eleri with great
-OL,16,     Fmusic and chat. Call 03700 100 110
-OL,17,     FText 81012 or via X
-OL,18,     F@bbcradiowales.
-OL,19,G0000 Relax with Radio Wales
-OL,20,     FRelax, unwind and chill out with
-OL,21,     Fan hour of classic and
-OL,22,     Fcontemporary tunes.
-OL,23,VppppppppppppppppppppppppppppppppppG2/3
-OL,24,ANext Page BNat Radio CNat Sport FRewind
-FL,217,200,300,120,0,100
-PN,21603
-SC,0003
-CT,8,T
-PS,c008
-OL,0,        ECIMSBWebfax 2   F216A1798633443
-OL,1,Vzssssss{0Ww;js%7+ j 5jjs55 js1ws
-OL,2,Vupp=wfff5W-.*,%-. *,-.* %-,*,$,.V(,,,,,
-OL,3,V}yyy5CWednesday
-OL,5,G0100 As BBC Radio 5 Live
-OL,6,     FSee listings for BBC Radio 5 Live
-OL,7,     Fon BBC Sounds.
-OL,23,VppppppppppppppppppppppppppppppppppG3/3
+OL,5,G1900 Country with Bronwen Lewis
+OL,6,     FBronwen Lewis looks back at her
+OL,7,     Fhighlights of 2026.
+OL,8,G2200 Nathan Sussex
+OL,9,     FNathan is in for Eleri with great
+OL,10,     Fmusic and chat. Call 03700 100 110
+OL,11,     FText 81012 or via X
+OL,12,     F@bbcradiowales.
+OL,13,G0000 Relax with Radio Wales
+OL,14,     FRelax, unwind and chill out with
+OL,15,     Fan hour of classic and
+OL,16,     Fcontemporary tunes.
+OL,17,G0100 As BBC Radio 5 Live
+OL,18,     FSee listings for BBC Radio 5 Live
+OL,19,     Fon BBC Sounds.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,217,200,300,120,0,100
