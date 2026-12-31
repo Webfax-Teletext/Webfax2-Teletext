@@ -1,11 +1,11 @@
-PN,21700
-SC,0000
+PN,21701
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F217A1798696395
+PS,c008
+OL,0,        ECIMSBWebfax 2   F217A1798698115
 OL,1,Vzssssss{0Ww;js%7+ j#%uzj#7kjs%5j
 OL,2,Vupp=wfff5W-.*,%-. *,%,.* %** %-.V(,,,,,
-OL,3,V}yyy5CWednesday
+OL,3,V}yyy5CThursday
 OL,5,G0530 John Hardy
 OL,6,     FCerddoriaeth a chwmniaeth ben
 OL,7,     Fbore, gyda bwletinau newyddion,
@@ -13,6 +13,106 @@ OL,8,     Fchwaraeon, tywydd a thraffig.
 OL,9,     FHefyd, y bwletin amaeth dyddiol,
 OL,10,     Fyn ogystal a golwg ar y papurau.
 OL,11,     FEarly breakfast show.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,12,G0800 Dros Frecwast
+OL,13,     FY newyddion diweddaraf yng Nghymru
+OL,14,     Fa thu hwnt, gyda Kate Crockett.
+OL,15,     FThe latest news in Wales and
+OL,16,     Fbeyond, presented by Kate
+OL,17,     FCrockett.
+OL,23,VppppppppppppppppppppppppppppppppppG1/5
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,218,200,300,120,0,100
+PN,21702
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F217A1798698115
+OL,1,Vzssssss{0Ww;js%7+ j#%uzj#7kjs%5j
+OL,2,Vupp=wfff5W-.*,%-. *,%,.* %** %-.V(,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G0900 Aled Hughes
+OL,6,     FStraeon cyfredol, cerddoriaeth, a
+OL,7,     Fholi'r cwestiynau sydd ar feddwl
+OL,8,     Fpawb gyda Geth a Ger yn sedd Aled
+OL,9,     FHughes. Topical stories and music
+OL,10,     Fwith Geth and Ger sitting in for
+OL,11,     FAled Hughes.
+OL,12,G1100 Bore Cothi
+OL,13,     FCroeso cynnes dros baned gyda Shan
+OL,14,     FCothi. A warm welcome over a cuppa
+OL,15,     Fwith Shan Cothi.
+OL,16,G1300 Dros Ginio
+OL,17,     FTrin a thrafod Cymru a'r byd, gan
+OL,18,     Fgodi'r pynciau a gofyn y
+OL,19,     Fcwestiynau sy'n bwysig i chi.
+OL,20,     FDiscussing Wales and the world.
+OL,23,VppppppppppppppppppppppppppppppppppG2/5
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,218,200,300,120,0,100
+PN,21703
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F217A1798698115
+OL,1,Vzssssss{0Ww;js%7+ j#%uzj#7kjs%5j
+OL,2,Vupp=wfff5W-.*,%-. *,%,.* %** %-.V(,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1400 Ifan Jones Evans
+OL,6,     FDigon o gerddoriaeth, chwerthin a
+OL,7,     Fsgwrsio, gyda Marc Griffiths yn
+OL,8,     Fsedd Ifan Jones Evans. Music and
+OL,9,     Fchat with Marc Griffiths sitting
+OL,10,     Fin for Ifan Jones Evans.
+OL,11,G1700 Newyddion y Flwyddyn
+OL,12,     FAlun Thomas a'i westeion yn trafod
+OL,13,     Frhai o ddigwyddiadau 2026. Alun
+OL,14,     FThomas and guests discuss some of
+OL,15,     Fthe events of 2026.
+OL,16,G1800 Ifan Davies
+OL,17,     FRhai o uchafbwyntiau rhaglen Ifan
+OL,18,     FDavies yn 2026. Ifan's highlights
+OL,19,     Ffrom 2026.
+OL,23,VppppppppppppppppppppppppppppppppppG3/5
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,218,200,300,120,0,100
+PN,21704
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F217A1798698115
+OL,1,Vzssssss{0Ww;js%7+ j#%uzj#7kjs%5j
+OL,2,Vupp=wfff5W-.*,%-. *,%,.* %** %-.V(,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G2000 Siart Ifan Davies
+OL,6,     FTybed pa ganeuon sydd wedi cael eu
+OL,7,     Fchwarae amlaf ar y rhaglen eleni?
+OL,8,     FIfan's most played songs of the
+OL,9,     Fyear.
+OL,10,G2100 Nos Galan gyda Terwyn
+OL,11,     FCerddoriaeth a hwyl wrth ddathlu'r
+OL,12,     Fflwyddyn newydd. Music, fun and
+OL,13,     FNew Year celebrations.
+OL,14,G0030 Gweler BBC World Service
+OL,15,     FMae Radio Cymru'n ymuno a'r BBC
+OL,16,     FWorld Service dros nos. Radio
+OL,17,     FCymru joins the BBC World Service
+OL,18,     Fovernight.
+OL,23,VppppppppppppppppppppppppppppppppppG4/5
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,218,200,300,120,0,100
+PN,21705
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F217A1798698115
+OL,1,Vzssssss{0Ww;js%7+ j#%uzj#7kjs%5j
+OL,2,Vupp=wfff5W-.*,%-. *,%,.* %** %-.V(,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G0530 Ffion Emyr
+OL,6,     FCerddoriaeth ar gyfer bore Calan
+OL,7,     Fyng nghwmni Ffion Emyr. Music for
+OL,8,     FNew Year's morning with Ffion
+OL,9,     FEmyr.
+OL,23,VppppppppppppppppppppppppppppppppppG5/5
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,218,200,300,120,0,100

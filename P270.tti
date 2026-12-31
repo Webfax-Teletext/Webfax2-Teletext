@@ -1,16 +1,57 @@
-PN,27000
-SC,0000
+PN,27001
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F270A1798680299
+PS,c008
+OL,0,        ECIMSBWebfax 2   F270A1798698115
 OL,1,Vzssssss{0Ww;js%7+ j jkjkjijkjk
 OL,2,Vupp=wfff5W-.*,%-. *,*.***&*.**V(,,,,,,,
-OL,3,V}yyy5CWednesday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CThursday
+OL,5,G0600 Jim Davis
+OL,6,     FHave your say on the New Year's
+OL,7,     FEve morning news with Jim.
+OL,8,G0900 The Make a Difference Show
+OL,9,     FGaby Roslin shares highlights from
+OL,10,     Four Make a Difference Award
+OL,11,     FWinners specials.
+OL,12,G1000 Eddie Nestor
+OL,13,     FNew Year's Eve guests and stories
+OL,14,     Fin London mixed with great music
+OL,15,     Fand your calls.
+OL,16,G1400 Shay Kaur Grewal
+OL,17,     FCelebrating Londoners and a recap
+OL,18,     Fof the New Year's Eve news.
+OL,19,G1800 The Make a Difference Show
+OL,20,     FMake a Difference Award winners
+OL,21,     Fshare their stories with Take
+OL,22,     FThat.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,271,250,301,140,0,100
+PN,27002
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F270A1798698115
+OL,1,Vzssssss{0Ww;js%7+ j jkjkjijkjk
+OL,2,Vupp=wfff5W-.*,%-. *,*.***&*.**V(,,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1900 The Make a Difference Show
+OL,6,     FGaby Roslin respins the fantastic
+OL,7,     Fstars of screen, theatre and music
+OL,8,     Ffrom 2026.
+OL,9,G2100 The Make a Difference Show
+OL,10,     FMake a Difference Award winners
+OL,11,     Fshare their stories with James
+OL,12,     FBlunt.
+OL,13,G2200 The Late Show
+OL,14,     FDean Jackson takes you into 2027
+OL,15,     Fwith the soundtrack to your New
+OL,16,     FYear's Eve.
+OL,17,G0100 Weekday overnights with BBC Radio
+OL,18,G     5 Live
+OL,19,     FLocal BBC Radio joins BBC Radio 5
+OL,20,     FLive through the night on a
+OL,21,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,271,250,301,140,0,100

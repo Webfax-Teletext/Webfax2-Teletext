@@ -1,16 +1,73 @@
-PN,25900
-SC,0000
+PN,25901
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F259A1798680299
+PS,c008
+OL,0,        ECIMSBWebfax 2   F259A1798698115
 OL,1,Vzssssss{0Ww;js%7+ jsjsjsjs*:
 OL,2,Vupp=wfff5W-.*,%-. *,(.(.*,**V(,,,,,,,,,
-OL,3,V}yyy5CWednesday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CThursday
+OL,5,G0600 Ian Wyatt
+OL,6,     FIan starts the day with all you
+OL,7,     Fneed to know and all the music you
+OL,8,     Flove.
+OL,9,G0900 The Make a Difference Show
+OL,10,     FGaby Roslin shares highlights from
+OL,11,     Four Make a Difference Award
+OL,12,     FWinners specials.
+OL,13,G1000 Jake Peach
+OL,14,     FJake takes you into the afternoon
+OL,15,     Fwith your stories and great music.
+OL,16,G1400 BBC Essex Special
+OL,17,     FFans, players and legends relive
+OL,18,     Fone of the greatest nights in
+OL,19,     FSouthend United's history.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,260,250,301,140,0,100
+PN,25902
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F259A1798698115
+OL,1,Vzssssss{0Ww;js%7+ jsjsjsjs*:
+OL,2,Vupp=wfff5W-.*,%-. *,(.(.*,**V(,,,,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G1500 Afternoons on BBC Essex
+OL,6,     FFascinating guests, the news of
+OL,7,     Fthe day and all the music you
+OL,8,     Flove.
+OL,9,G1800 The Make a Difference Show
+OL,10,     FMake a Difference Award winners
+OL,11,     Fshare their stories with Take
+OL,12,     FThat.
+OL,13,G1900 The Make a Difference Show
+OL,14,     FGaby Roslin respins the fantastic
+OL,15,     Fstars of screen, theatre and music
+OL,16,     Ffrom 2026.
+OL,17,G2100 The Make a Difference Show
+OL,18,     FMake a Difference Award winners
+OL,19,     Fshare their stories with James
+OL,20,     FBlunt.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,260,250,301,140,0,100
+PN,25903
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F259A1798698115
+OL,1,Vzssssss{0Ww;js%7+ jsjsjsjs*:
+OL,2,Vupp=wfff5W-.*,%-. *,(.(.*,**V(,,,,,,,,,
+OL,3,V}yyy5CThursday
+OL,5,G2200 The Late Show
+OL,6,     FDean Jackson takes you into 2027
+OL,7,     Fwith the soundtrack to your New
+OL,8,     FYear's Eve.
+OL,9,G0100 Weekday overnights with BBC Radio
+OL,10,G     5 Live
+OL,11,     FLocal BBC Radio joins BBC Radio 5
+OL,12,     FLive through the night on a
+OL,13,     Fweekday.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,260,250,301,140,0,100
