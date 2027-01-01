@@ -1,16 +1,53 @@
-PN,28700
-SC,0000
+PN,28701
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F287A1798766665
+PS,c008
+OL,0,        ECIMSBWebfax 2   F287A1798784549
 OL,1,Vzssssss{0Ww;js%7+ "7jsjsjs
 OL,2,Vupp=wfff5W-.*,%-.  %*,*,(.V(,,,,,,,,,,,
-OL,3,V}yyy5CThursday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CFriday
+OL,5,G0600 Steffen Peddie on BBC Radio Tees
+OL,6,     FSteffen eases you into New Year's
+OL,7,     FDay with your stories and all the
+OL,8,     Fmusic you love.
+OL,9,G1000 Simon Logan on BBC Radio Tees
+OL,10,     FSimon takes you into the afternoon
+OL,11,     Fwith your stories and great music.
+OL,12,G1400 BBC Radio Tees Sport: Pre-match
+OL,13,     FPaul Addison with all the build-up
+OL,14,     Fand interviews ahead of
+OL,15,     FMiddlesbrough's match.
+OL,16,G1500 BBC Radio Tees Sport: Commentary
+OL,17,     FMiddlesbrough v Preston in the
+OL,18,     FChampionship (95FM, DAB & Freeview
+OL,19,     F714, Not Online).
+OL,20,G1700 BBC Radio Tees Sport: Post-match
+OL,21,     FMatch reaction and interviews
+OL,22,     Ffollowing today's game.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,288,250,301,140,0,100
+PN,28702
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F287A1798784549
+OL,1,Vzssssss{0Ww;js%7+ "7jsjsjs
+OL,2,Vupp=wfff5W-.*,%-.  %*,*,(.V(,,,,,,,,,,,
+OL,3,V}yyy5CFriday
+OL,5,G1800 Rachel Teate
+OL,6,     FEmma's here with great music and
+OL,7,     Fconversation for your New Year's
+OL,8,     FDay evening.
+OL,9,G2200 Late Night Jo
+OL,10,     FJo Good with late-night
+OL,11,     Fconversation, amazing stories and
+OL,12,     Fthe soundtrack to your night.
+OL,13,G0100 Weekend overnights with BBC Radio
+OL,14,G     5 Live
+OL,15,     FLocal BBC Radio joins BBC Radio 5
+OL,16,     FLive through the night on a
+OL,17,     Fweekend.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,288,250,301,140,0,100

@@ -1,16 +1,57 @@
-PN,28500
-SC,0000
+PN,28501
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F285A1798766665
+PS,c008
+OL,0,        ECIMSBWebfax 2   F285A1798784548
 OL,1,Vzssssss{0Ww;js%7+ jsjjj;j;jsjz
 OL,2,Vupp=wfff5W-.*,%-. (.*.*****,(.V(,,,,,,,
-OL,3,V}yyy5CThursday
-OL,5,G0100 Weekday overnights with BBC Radio
-OL,6,G     5 Live
-OL,7,     FLocal BBC Radio joins BBC Radio 5
-OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CFriday
+OL,5,G0600 Danny Pike
+OL,6,     FDanny brings you the perfect start
+OL,7,     Fto New Year's Day 2027 in Surrey.
+OL,8,G1000 Sarah Gorrell
+OL,9,     FSarah eases you through New Year's
+OL,10,     FDay 2027, and celebrates life
+OL,11,     Fwhere you live.
+OL,12,G1400 Total Sport - Sussex & Surrey:
+OL,13,G     Build-up
+OL,14,     FAll the pre-match build-up for our
+OL,15,     Flocal teams ahead of today's
+OL,16,     Fmatches.
+OL,17,G1455 Total Sport - Sussex & Surrey:
+OL,18,G     Commentary
+OL,19,     FCoverage of Swindon Town v Crawley
+OL,20,     FTown in League Two. Kick-off at
+OL,21,     F3pm. NOT online.
+OL,23,VppppppppppppppppppppppppppppppppppG1/2
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,286,250,301,140,0,100
+PN,28502
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F285A1798784548
+OL,1,Vzssssss{0Ww;js%7+ jsjjj;j;jsjz
+OL,2,Vupp=wfff5W-.*,%-. (.*.*****,(.V(,,,,,,,
+OL,3,V}yyy5CFriday
+OL,5,G1700 Total Sport - Sussex & Surrey:
+OL,6,G     Reaction
+OL,7,     FManagers, players and fans
+OL,8,     Freaction to Brighton & Hove Albion
+OL,9,     Fand our other matches.
+OL,10,G1800 Kamilah McInnis
+OL,11,     FGreat music, good vibes and
+OL,12,     Fstories from our African and
+OL,13,     FCaribbean communities.
+OL,14,G2200 Late Night Jo
+OL,15,     FJo Good with late-night
+OL,16,     Fconversation, amazing stories and
+OL,17,     Fthe soundtrack to your night.
+OL,18,G0100 Weekend overnights with BBC Radio
+OL,19,G     5 Live
+OL,20,     FLocal BBC Radio joins BBC Radio 5
+OL,21,     FLive through the night on a
+OL,22,     Fweekend.
+OL,23,VppppppppppppppppppppppppppppppppppG2/2
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,286,250,301,140,0,100

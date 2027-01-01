@@ -1,16 +1,72 @@
-PN,28200
-SC,0000
+PN,28201
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F282A1798766665
+PS,c008
+OL,0,        ECIMSBWebfax 2   F282A1798784549
 OL,1,Vzssssss{0Ww;js%7+ jsjkjkkjsj;jsjs"7
 OL,2,Vupp=wfff5W-.*,%-. (.*.****,**(.*, %V,,,
-OL,3,V}yyy5CThursday
-OL,5,G0100 Weekday overnights with BBC Radio
+OL,3,V}yyy5CFriday
+OL,5,G0600 Graham Rogers on BBC Radio
+OL,6,G     Somerset
+OL,7,     FGraham eases you into New Year's
+OL,8,     FDay 2027 with updates, great music
+OL,9,     Fand conversation.
+OL,10,G1000 Luke Knight on BBC Radio Somerset
+OL,11,     FLuke takes you through your New
+OL,12,     FYear's Day with mid-morning
+OL,13,     Fupdates, music and chat.
+OL,14,G1400 BBC Radio Bristol Sport: Pre-match
+OL,15,     FLocal sporting features, and all
+OL,16,     Fthe pre-match build-up ahead of
+OL,17,     Ftoday's matches.
+OL,18,G1500 BBC Radio Bristol Sport
+OL,19,     FBristol City v West Ham United in
+OL,20,     Fthe Championship. Kick-off at 3pm.
+OL,21,     FNOT online.
+OL,23,VppppppppppppppppppppppppppppppppppG1/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,283,250,301,140,0,100
+PN,28202
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F282A1798784549
+OL,1,Vzssssss{0Ww;js%7+ jsjkjkkjsj;jsjs"7
+OL,2,Vupp=wfff5W-.*,%-. (.*.****,**(.*, %V,,,
+OL,3,V}yyy5CFriday
+OL,5,G1700 BBC Radio Bristol Sport:
+OL,6,G     Post-match
+OL,7,     FAll the post-match reaction and
+OL,8,     Finterviews from your local team.
+OL,9,     FCall 08000 855 949.
+OL,10,G1800 The Make a Difference Show
+OL,11,     FMelanie C joins Gaby Roslin and
+OL,12,     Fsome of the winners of the BBC
+OL,13,     FMake a Difference Awards.
+OL,14,G1900 Kevin Philemon
+OL,15,     FShowcasing and celebrating the
+OL,16,     Fbest of black in the west with
+OL,17,     Fmusic and conversation.
+OL,18,G2200 Late Night Jo
+OL,19,     FJo Good with late-night
+OL,20,     Fconversation, amazing stories and
+OL,21,     Fthe soundtrack to your night.
+OL,23,VppppppppppppppppppppppppppppppppppG2/3
+OL,24,ANext PageBReg Radio CReg SportFShowreel
+FL,283,250,301,140,0,100
+PN,28203
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F282A1798784549
+OL,1,Vzssssss{0Ww;js%7+ jsjkjkkjsj;jsjs"7
+OL,2,Vupp=wfff5W-.*,%-. (.*.****,**(.*, %V,,,
+OL,3,V}yyy5CFriday
+OL,5,G0100 Weekend overnights with BBC Radio
 OL,6,G     5 Live
 OL,7,     FLocal BBC Radio joins BBC Radio 5
 OL,8,     FLive through the night on a
-OL,9,     Fweekday.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,9,     Fweekend.
+OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext PageBReg Radio CReg SportFShowreel
 FL,283,250,301,140,0,100
