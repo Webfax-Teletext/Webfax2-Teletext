@@ -2,23 +2,28 @@ PN,21401
 SC,0001
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1798871104
+OL,0,        ECIMSBWebfax 2   F214A1798872679
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G0000 As BBC Radio 5 Live
-OL,6,     FJoining Radio 5 Live.
-OL,7,G0630 Out of Doors
-OL,8,     FMark Stephen and Rachel Stewart
-OL,9,     Fspend a day exploring Peterhead,
-OL,10,     Fthe largest town in Aberdeenshire.
-OL,11,G0800 Life Tracks
-OL,12,     FSharleen Spiteri traces her life
-OL,13,     Fthrough music, from Northern soul
-OL,14,     Fand Motown to reggae, rock and
-OL,15,     FScottish favourites, featuring
-OL,16,     FMarvin Gaye, Fleetwood Mac and
-OL,17,     Fmore.
+OL,5,G0630 Out of Doors
+OL,6,     FMark Stephen and Rachel Stewart
+OL,7,     Fspend a day exploring Peterhead,
+OL,8,     Fthe largest town in Aberdeenshire.
+OL,9,G0800 Life Tracks
+OL,10,     FSharleen Spiteri traces her life
+OL,11,     Fthrough music, from Northern soul
+OL,12,     Fand Motown to reggae, rock and
+OL,13,     FScottish favourites, featuring
+OL,14,     FMarvin Gaye, Fleetwood Mac and
+OL,15,     Fmore.
+OL,16,G0900 The Saturday Show
+OL,17,     FAmy and Steven kick-start the new
+OL,18,     Fyear with actor Mark Bonnar, comic
+OL,19,     FKate Hammer and pundit Scott
+OL,20,     FAllan. Plus plenty of laughs and
+OL,21,     Ftop tunes to kick-start your
+OL,22,     FSaturday morning.
 OL,23,VppppppppppppppppppppppppppppppppppG1/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -26,27 +31,26 @@ PN,21402
 SC,0002
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1798871104
+OL,0,        ECIMSBWebfax 2   F214A1798872679
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G0900 The Saturday Show
-OL,6,     FAmy and Steven kick-start the new
-OL,7,     Fyear with actor Mark Bonnar, comic
-OL,8,     FKate Hammer and pundit Scott
-OL,9,     FAllan. Plus plenty of laughs and
-OL,10,     Ftop tunes to kick-start your
-OL,11,     FSaturday morning.
-OL,12,G1130 Sportsound
-OL,13,     FLive football commentary of Dundee
-OL,14,     Fv Dundee United in the Scottish
-OL,15,     FPremiership.
-OL,16,G1430 Sportsound
-OL,17,     FScottish Premiership goal action
-OL,18,     Ffrom across the country.
-OL,19,G1730 Off the Ball
-OL,20,     FThe most petty and ill-informed
-OL,21,     Ffootball show on radio.
+OL,5,G1130 Sportsound
+OL,6,     FLive football commentary of Dundee
+OL,7,     Fv Dundee United in the Scottish
+OL,8,     FPremiership.
+OL,9,G1430 Sportsound
+OL,10,     FScottish Premiership goal action
+OL,11,     Ffrom across the country.
+OL,12,G1730 Off the Ball
+OL,13,     FThe most petty and ill-informed
+OL,14,     Ffootball show on radio.
+OL,15,G1900 Take the Floor
+OL,16,     FFor the very best in traditional
+OL,17,     Fmusic, join Gary Innes for Take
+OL,18,     Fthe Floor. We share a special
+OL,19,     Fshow, marking the 40th anniversary
+OL,20,     Fof The Occasionals.
 OL,23,VppppppppppppppppppppppppppppppppppG2/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
@@ -54,27 +58,21 @@ PN,21403
 SC,0003
 CT,8,T
 PS,c008
-OL,0,        ECIMSBWebfax 2   F214A1798871104
+OL,0,        ECIMSBWebfax 2   F214A1798872679
 OL,1,Vzssssss{0Ww;js%7+ js17+j#5#7!5 js57kj#4
 OL,2,Vupp=wfff5W-.*,%-. (,%-.*,% % -,* %%**,!
 OL,3,V}yyy5CSaturday
-OL,5,G1900 Take the Floor
-OL,6,     FFor the very best in traditional
-OL,7,     Fmusic, join Gary Innes for Take
-OL,8,     Fthe Floor. We share a special
-OL,9,     Fshow, marking the 40th anniversary
-OL,10,     Fof The Occasionals.
-OL,11,G2100 Piping Sounds
-OL,12,     FEwen Henderson with a selection
-OL,13,     Ffrom the 2026 Glenfiddich Piping
-OL,14,     FChampionship held at Blair Castle,
-OL,15,     Fincluding this year's winner,
-OL,16,     FAlasdair Henderson.
-OL,17,G2200 Roddy Hart's Mix Tape
-OL,18,     FRoddy Hart with a mix of classic
-OL,19,     Ftracks and new discoveries.
-OL,20,G0000 As BBC Radio 5 Live
-OL,21,     FJoining Radio 5 Live.
+OL,5,G2100 Piping Sounds
+OL,6,     FEwen Henderson with a selection
+OL,7,     Ffrom the 2026 Glenfiddich Piping
+OL,8,     FChampionship held at Blair Castle,
+OL,9,     Fincluding this year's winner,
+OL,10,     FAlasdair Henderson.
+OL,11,G2200 Roddy Hart's Mix Tape
+OL,12,     FRoddy Hart with a mix of classic
+OL,13,     Ftracks and new discoveries.
+OL,14,G0000 As BBC Radio 5 Live
+OL,15,     FJoining Radio 5 Live.
 OL,23,VppppppppppppppppppppppppppppppppppG3/3
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,215,200,300,120,0,100
