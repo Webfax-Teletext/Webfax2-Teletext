@@ -1,15 +1,393 @@
-PN,21100
-SC,0000
+PN,21101
+SC,0001
 CT,8,T
-PS,8008
-OL,0,        ECIMSBWebfax 2   F211A1798869200
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
 OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
 OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
-OL,3,V}yyy5CFriday
-OL,5,G0550 More or Less
-OL,6,     FA few More or Less friends of the
-OL,7,     Fprogramme set out their numbers of
-OL,8,     Fthe year.
-OL,23,Vppppppppppppppppppppppppppppppppppppppp
+OL,3,V}yyy5CSaturday
+OL,5,G0606 Weekend
+OL,6,     FA review of the week with the
+OL,7,     Flatest news.
+OL,8,G0700 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G0706 Weekend
+OL,12,     FA review of the week with the
+OL,13,     Flatest news.
+OL,14,G0800 BBC News
+OL,15,     FThe latest five minute news
+OL,16,     Fbulletin from BBC World Service.
+OL,17,G0806 Weekend
+OL,18,     FA review of the week with the
+OL,19,     Flatest news.
+OL,20,G0900 BBC News
+OL,21,     FThe latest five minute news
+OL,22,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG1/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21102
+SC,0002
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0906 BBC Conversations
+OL,6,     FWhy age is no barrier if you're
+OL,7,     Fdetermined to succeed.
+OL,8,G0930 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0932 Americast
+OL,12,     FJoin Americast for insights and
+OL,13,     Fanalysis on what's happening
+OL,14,     Finside Trump's White House.
+OL,15,G1000 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG2/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21103
+SC,0003
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G1006 Not by the Playbook
+OL,6,     F"Some are born weird, some achieve
+OL,7,     Fit, others have weirdness thrust
+OL,8,     Fupon them." wrote former jockey
+OL,9,     Fand author Dick Francis. We
+OL,10,     Fcelebrating some truly
+OL,11,     Funforgettable characters.
+OL,12,G1100 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1106 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G1130 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG3/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21104
+SC,0004
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G1132 Health Check
+OL,6,     FHow our genes, experiences and
+OL,7,     Fculture influence our character.
+OL,8,G1200 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G1206 Artists at Work
+OL,12,     FWe will be joined by V. E Schwab
+OL,13,     Fto discuss her novel The Invisible
+OL,14,     FLife of Addie LaRue.
+OL,15,G1300 BBC News
+OL,16,     FThe latest five minute news
+OL,17,     Fbulletin from BBC World Service.
+OL,18,G1306 Newshour
+OL,19,     FInterviews, news and analysis of
+OL,20,     Fthe day's global events.
+OL,23,VppppppppppppppppppppppppppppppppppG4/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21105
+SC,0005
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G1400 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G1406 Sportsworld
+OL,9,     FLive sport from around the world
+OL,10,     Fwith news, interviews and
+OL,11,     Fanalysis.
+OL,12,G1800 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G1806 The Newsroom
+OL,16,     FThe world's Newsroom brings you
+OL,17,     Fglobal events as they happen.
+OL,18,G1830 BBC News Summary
+OL,19,     FThe latest two minute news summary
+OL,20,     Ffrom BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG5/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21106
+SC,0006
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G1832 Inheritance
+OL,6,     F10/10. As John Elkann launches
+OL,7,     FFiat into a bold new era, the
+OL,8,     Finheritance dispute with his
+OL,9,     Fmother spirals into something much
+OL,10,     Fbigger.
+OL,11,G1850 Sporting Witness
+OL,12,     FIn 1980, Nigeria hosted the Africa
+OL,13,     FCup of Nations. The Green Eagles'
+OL,14,     Fnational team was under immense
+OL,15,     Fpressure to perform.
+OL,16,G1900 BBC News
+OL,17,     FThe latest five minute news
+OL,18,     Fbulletin from BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG6/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21107
+SC,0007
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G1906 Artists at Work
+OL,6,     FA glittery showcase featuring the
+OL,7,     FBBC new generation artists
+OL,8,     Fperforming classics by Mozart,
+OL,9,     FChopin, Puccini and Prokofiev.
+OL,10,     FPresented by Katie Derham.
+OL,11,G2000 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G2006 The Arts Hour
+OL,15,     FHost Daliso Chaponda presents 'The
+OL,16,     FArts Hour's annual international
+OL,17,     Fcomedy show', introducing six of
+OL,18,     Fthe best comedians from across the
+OL,19,     Fworld performing with a live
+OL,20,     Faudience.
+OL,23,VppppppppppppppppppppppppppppppppppG7/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21108
+SC,0008
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G2100 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G2106 Newshour
+OL,9,     FInterviews, news and analysis of
+OL,10,     Fthe day's global events.
+OL,11,G2200 BBC News
+OL,12,     FThe latest five minute news
+OL,13,     Fbulletin from BBC World Service.
+OL,14,G2206 The Newsroom
+OL,15,     FThe world's Newsroom brings you
+OL,16,     Fglobal events as they happen.
+OL,17,G2230 BBC News Summary
+OL,18,     FThe latest two minute news summary
+OL,19,     Ffrom BBC World Service.
+OL,23,VppppppppppppppppppppppppppppppppppG8/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21109
+SC,0009
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G2232 This Is Africa
+OL,6,     FThis is Africa kicks off 2027 by
+OL,7,     Ftaking stock of the journey that
+OL,8,     Fmusic from Africa has been on -
+OL,9,     Fand hears about the artists
+OL,10,     Findustry figures have got their
+OL,11,     Feyes on.
+OL,12,G2300 BBC News
+OL,13,     FThe latest five minute news
+OL,14,     Fbulletin from BBC World Service.
+OL,15,G2306 Not by the Playbook
+OL,16,     F"Some are born weird, some achieve
+OL,17,     Fit, others have weirdness thrust
+OL,18,     Fupon them." wrote former jockey
+OL,19,     Fand author Dick Francis. We
+OL,20,     Fcelebrating some truly
+OL,21,     Funforgettable characters.
+OL,23,VppppppppppppppppppppppppppppppppppG9/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21110
+SC,0010
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0000 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0006 BBC Conversations
+OL,9,     FWhy age is no barrier if you're
+OL,10,     Fdetermined to succeed.
+OL,11,G0030 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G0032 The Documentary
+OL,15,     FA new generation of clowns is
+OL,16,     Freinventing one of the oldest
+OL,17,     Fforms of comedy.
+OL,18,G0100 BBC News
+OL,19,     FThe latest five minute news
+OL,20,     Fbulletin from BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG10/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21111
+SC,0011
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0106 The Newsroom
+OL,6,     FThe world's Newsroom brings you
+OL,7,     Fglobal events as they happen.
+OL,8,G0130 BBC News Summary
+OL,9,     FThe latest two minute news summary
+OL,10,     Ffrom BBC World Service.
+OL,11,G0132 Inheritance
+OL,12,     F10/10. As John Elkann launches
+OL,13,     FFiat into a bold new era, the
+OL,14,     Finheritance dispute with his
+OL,15,     Fmother spirals into something much
+OL,16,     Fbigger.
+OL,17,G0150 Sporting Witness
+OL,18,     FIn 1980, Nigeria hosted the Africa
+OL,19,     FCup of Nations. The Green Eagles'
+OL,20,     Fnational team was under immense
+OL,21,     Fpressure to perform.
+OL,23,VpppppppppppppppppppppppppppppppppG11/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21112
+SC,0012
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0200 BBC News
+OL,6,     FThe latest five minute news
+OL,7,     Fbulletin from BBC World Service.
+OL,8,G0206 The Newsroom
+OL,9,     FThe world's Newsroom brings you
+OL,10,     Fglobal events as they happen.
+OL,11,G0230 BBC News Summary
+OL,12,     FThe latest two minute news summary
+OL,13,     Ffrom BBC World Service.
+OL,14,G0232 Health Check
+OL,15,     FHow our genes, experiences and
+OL,16,     Fculture influence our character.
+OL,17,G0300 BBC News
+OL,18,     FThe latest five minute news
+OL,19,     Fbulletin from BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG12/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21113
+SC,0013
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0306 Artists at Work
+OL,6,     FWe will be joined by V. E Schwab
+OL,7,     Fto discuss her novel The Invisible
+OL,8,     FLife of Addie LaRue.
+OL,9,G0400 BBC News
+OL,10,     FThe latest five minute news
+OL,11,     Fbulletin from BBC World Service.
+OL,12,G0406 From Our Own Correspondent
+OL,13,     FAmid high prices and a soaring
+OL,14,     Fmilitary death toll, more Russians
+OL,15,     Fexpress doubts about war; cloth
+OL,16,     Fbags against plastic waste in
+OL,17,     FAfghanistan; ageing powerfully in
+OL,18,     Fthe Netherlands.
+OL,19,G0430 BBC News Summary
+OL,20,     FThe latest two minute news summary
+OL,21,     Ffrom BBC World Service.
+OL,23,VpppppppppppppppppppppppppppppppppG13/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21114
+SC,0014
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0432 BBC Inside Science
+OL,6,     FWhat does 2027 have in store for
+OL,7,     Fscience?
+OL,8,G0500 BBC News
+OL,9,     FThe latest five minute news
+OL,10,     Fbulletin from BBC World Service.
+OL,11,G0506 The Newsroom
+OL,12,     FThe world's Newsroom brings you
+OL,13,     Fglobal events as they happen.
+OL,14,G0530 BBC News Summary
+OL,15,     FThe latest two minute news summary
+OL,16,     Ffrom BBC World Service.
+OL,17,G0532 Asia Specific
+OL,18,     FThe Iran war. A tech scandal. And
+OL,19,     Fa superpower showdown. 2026 threw
+OL,20,     Fa lot at Asia, so what's coming in
+OL,21,     F2027?
+OL,23,VpppppppppppppppppppppppppppppppppG14/15
+OL,24,ANext Page BNat Radio CNat Sport FRewind
+FL,212,200,300,120,0,100
+PN,21115
+SC,0015
+CT,8,T
+PS,c008
+OL,0,        ECIMSBWebfax 2   F211A1798871103
+OL,1,Vzssssss{0Ww;js%7+ j 5jj#5w;j  7i js1
+OL,2,Vupp=wfff5W-.*,%-. *,-.*,%%**,$-& (,%V,,
+OL,3,V}yyy5CSaturday
+OL,5,G0550 Sporting Witness
+OL,6,     FIn 1980, Nigeria hosted the Africa
+OL,7,     FCup of Nations. The Green Eagles'
+OL,8,     Fnational team was under immense
+OL,9,     Fpressure to perform.
+OL,23,VpppppppppppppppppppppppppppppppppG15/15
 OL,24,ANext Page BNat Radio CNat Sport FRewind
 FL,212,200,300,120,0,100
